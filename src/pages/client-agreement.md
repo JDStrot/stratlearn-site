@@ -35,7 +35,6 @@ The Client decides what personal information goes into the Service and why (the 
 - PINs and passwords are hashed. PIN sign-in locks after 5 wrong tries.
 - Secret keys are kept on the server only, and access to production systems is limited to named STRATLEARN staff.
 - Manager actions are recorded in an activity log the Client can download.
-- Daily database backups.
 
 ## 5. Subprocessors
 
