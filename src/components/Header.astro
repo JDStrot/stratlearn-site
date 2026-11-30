@@ -16,6 +16,7 @@ const links = [
     </a>
     <nav aria-label="Main">
       {links.map((l) => <a href={l.href}>{l.label}</a>)}
+      <a href="https://learn.stratlearn.co" class="btn btn-ghost nav-cta nav-login" aria-label="Log in to STRATLEARN Learning">Log in</a>
       <a href={cta} class="btn btn-primary nav-cta">Let's talk</a>
     </nav>
   </div>
@@ -31,8 +32,15 @@ const links = [
   nav a:not(.btn) { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; color: var(--plum); text-decoration: none; }
   nav a:not(.btn):hover { color: var(--violet); }
   .nav-cta { padding: .75rem 1.2rem .65rem; font-size: .75rem; }
+  .nav-login { margin-right: -.8rem; }
   @media (max-width: 860px) {
     nav a:not(.btn) { display: none; }
     .brand img { width: 150px; }
+    nav { gap: 1rem; }
+    .nav-login { margin-right: 0; }
+  }
+  @media (max-width: 400px) {
+    .brand img { width: 120px; }
+    .nav-cta { padding: .65rem .9rem .55rem; }
   }
 </style>
