@@ -1,0 +1,84 @@
+---
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import PackSection from '../../components/PackSection.astro';
+import CallBand from '../../components/CallBand.astro';
+import { packBySlug } from '../../packs';
+import { LINKS } from '../../lottie';
+const gym = packBySlug('fitness-and-gyms');
+const roles = [
+  { title: 'Trainers', body: 'Client screening, anatomy, injury prevention, emergencies, boundaries and inclusive coaching.' },
+  { title: 'Front desk', body: 'Tours and trials, sales without pressure, cancellations, billing and keeping new members.' },
+  { title: 'Floor and facility staff', body: 'Equipment checks, pool and sauna safety, locker room rules, child watch and cleaning.' },
+  { title: 'Shift leads', body: 'Running a shift, clear expectations, feedback that lands and handling an injury report.' },
+];
+---
+<Base
+  title="Lottie Courses for gyms"
+  description="Short courses in English and Spanish for gym trainers, front desk and floor staff. Five minutes a course, on their phones. Try Screening New Clients free."
+  image="/lottie/course-art-anatomy-basics-trainers.jpg"
+>
+  <Header />
+  <main id="main">
+    <section class="gym-hero">
+      <div class="wrap gym-grid">
+        <div>
+          <a class="back" href="/courses"><span aria-hidden="true">←</span> Lottie Courses</a>
+          <span class="eyebrow">Fitness and Gyms</span>
+          <h1>Train your front desk, trainers and floor staff in 5 minutes a course.</h1>
+          <p class="lead">Short, game-style courses on their phones, in English and Spanish. Each role gets its own learning path. You see who's done and who's late.</p>
+          <div class="ctas">
+            <a href={gym.sample.href} class="btn btn-primary">Try a sample course</a>
+            <a href={LINKS.call} class="btn btn-ghost" target="_blank" rel="noopener">Book a call</a>
+          </div>
+          <p class="small">Free sample: <a href={gym.sample.href}>{gym.sample.title}</a>. No sign-in needed.</p>
+        </div>
+        <figure class="art">
+          <img src="/lottie/course-art-anatomy-basics-trainers.jpg" alt="Anatomy Basics for Trainers course artwork" width="800" height="411" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="roles">
+      <div class="wrap">
+        <ul class="role-grid">
+          {roles.map((r) => <li><h2>{r.title}</h2><p>{r.body}</p></li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="gym-paths">
+      <div class="wrap">
+        <span class="eyebrow">The Fitness and Gyms pack</span>
+        <h2 class="paths-title">Learning paths for every role.</h2>
+        <PackSection pack={gym} showHeader={false} headingLevel="h3" />
+        <p class="also">Need harassment, safety or people skills too? <a href={`${LINKS.packs}#workplace-essentials`}>See every pack</a>.</p>
+      </div>
+    </section>
+
+    <CallBand headline="Want to see if it fits your gym?" body="Book a 30-minute call with Jesse. We will look at your roles and set up the right paths for your trainers, front desk and floor staff." secondary={{ label: 'Try a sample course', href: gym.sample.href }} />
+  </main>
+  <Footer />
+</Base>
+<style>
+  .gym-hero { padding: clamp(3rem, 7vw, 5.5rem) 0 3rem; background: radial-gradient(50rem 28rem at 100% 0%, rgba(197,168,245,.4), transparent 60%); }
+  .gym-grid { display: grid; gap: 2.5rem; align-items: center; }
+  .back { display: inline-block; margin-bottom: 1.4rem; font-family: var(--caps); font-weight: 600; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; }
+  h1 { font-size: clamp(2.3rem, 5.4vw, 3.8rem); }
+  .lead { font-size: 1.18rem; color: var(--muted); max-width: 36rem; margin: 1.2rem 0 1.8rem; }
+  .ctas { display: flex; flex-wrap: wrap; gap: .8rem; }
+  .small { color: var(--muted); font-size: .95rem; margin-top: 1rem; }
+  .art { margin: 0; }
+  .art img { width: 100%; height: auto; border-radius: 20px; box-shadow: 0 40px 70px -35px rgba(64,2,101,.5); }
+  .roles { padding: 1rem 0 3rem; }
+  .role-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+  .role-grid li { background: var(--mist); border-radius: 18px; padding: 1.4rem; }
+  .role-grid h2 { font-size: 1.5rem; }
+  .role-grid p { color: var(--muted); margin: .5rem 0 0; }
+  .gym-paths { padding: clamp(3rem, 7vw, 5rem) 0; background: var(--mist); }
+  .paths-title { margin-bottom: 1.8rem; }
+  .also { color: var(--muted); margin-top: 1.4rem; }
+  @media (min-width: 720px) { .role-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 961px) { .gym-grid { grid-template-columns: 1.1fr 1fr; gap: 4rem; } .role-grid { grid-template-columns: repeat(4, 1fr); } }
+</style>

@@ -1,0 +1,47 @@
+---
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import PackSection from '../../components/PackSection.astro';
+import CallBand from '../../components/CallBand.astro';
+import { packs, COURSE_COUNT } from '../../packs';
+---
+<Base
+  title="Course packs · Lottie Courses"
+  description={`${COURSE_COUNT} short courses in English and Spanish, in ${packs.length} packs with role-based learning paths. Try a free sample course from every pack.`}
+  image="/lottie/course-art-find-your-leadership-style.jpg"
+>
+  <Header />
+  <main id="main">
+    <section class="packs-hero">
+      <div class="wrap">
+        <a class="back" href="/courses"><span aria-hidden="true">←</span> Lottie Courses</a>
+        <span class="eyebrow">Course packs</span>
+        <h1>Every pack, every path. Try one free.</h1>
+        <p class="lead">{COURSE_COUNT} courses in {packs.length} packs. Each pack has learning paths by role, so every worker gets the right courses in the right order. Every course is in English and Spanish, and most take 5 to 8 minutes.</p>
+        <p class="small">Pick a pack to try a sample course. No sign-in needed. Courses are built around the training topics OSHA and many states require.</p>
+        <nav class="jump" aria-label="Jump to a pack">
+          {packs.map((p) => <a href={`#${p.slug}`}>{p.name}</a>)}
+        </nav>
+      </div>
+    </section>
+    <div class="wrap pack-stack">
+      {packs.map((p) => <PackSection pack={p} />)}
+      <p class="more-soon">More industry packs are on the way, like hotels, warehouse, child care and healthcare support.</p>
+    </div>
+    <CallBand />
+  </main>
+  <Footer />
+</Base>
+<style>
+  .packs-hero { padding: clamp(3rem, 7vw, 5.5rem) 0 2rem; background: radial-gradient(50rem 28rem at 100% 0%, rgba(197,168,245,.4), transparent 60%); }
+  .back { display: inline-block; margin-bottom: 1.4rem; font-family: var(--caps); font-weight: 600; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; }
+  h1 { font-size: clamp(2.4rem, 6vw, 4rem); max-width: 48rem; }
+  .lead { font-size: 1.18rem; color: var(--muted); max-width: 42rem; margin: 1.2rem 0 .6rem; }
+  .small { color: var(--muted); font-size: .95rem; max-width: 42rem; }
+  .jump { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.6rem; }
+  .jump a { background: #fff; border: 1px solid var(--line); color: var(--plum); border-radius: 999px; padding: .5rem .9rem; font-size: .92rem; font-weight: 500; text-decoration: none; }
+  .jump a:hover { border-color: var(--violet); }
+  .pack-stack { display: grid; gap: 1.5rem; padding-top: 1rem; padding-bottom: clamp(4rem, 8vw, 6rem); }
+  .more-soon { color: var(--muted); text-align: center; margin: 1rem 0 0; }
+</style>
