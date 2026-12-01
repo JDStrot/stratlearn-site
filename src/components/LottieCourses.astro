@@ -368,16 +368,16 @@ const ext2 = secondCta.external ? { target: '_blank', rel: 'noopener' } : {};
   .eyebrow.light { color: var(--lilac); }
   .how-sub { color: #d9cdf0; font-size: 1.15rem; max-width: 40rem; margin: 1rem 0 2.5rem; }
   .how-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.2rem; }
-  .how-step { background: rgba(255,255,255,.06); border: 1px solid rgba(197,168,245,.22); border-radius: 20px; padding: 1.4rem; display: grid; gap: .5rem; align-content: start; }
+  .how-step { background: var(--mist); border-radius: 20px; padding: 1.4rem; display: grid; gap: .5rem; align-content: start; box-shadow: 0 30px 60px -35px rgba(0,0,0,.55); }
   .how-media { display: flex; justify-content: center; align-items: flex-start; height: 300px; overflow: hidden; margin-bottom: .6rem; }
   .how-media.is-character { align-items: center; }
   .how-media .character { max-height: 220px; width: auto; }
   .how-media .phone.small { width: 210px; }
   .how-media.is-screen { height: auto; }
   .how-media .screen { width: 100%; height: auto; border-radius: 12px; box-shadow: 0 30px 60px -30px rgba(0,0,0,.6); }
-  .how-n { font-family: var(--caps); font-weight: 700; font-size: .75rem; letter-spacing: .16em; color: var(--plum); background: var(--lilac); border-radius: 999px; width: 1.9rem; height: 1.9rem; display: grid; place-items: center; }
-  .how-step h3 { color: #fff; font-size: 1.5rem; }
-  .how-step p { color: #d9cdf0; margin: 0; }
+  .how-n { font-family: var(--caps); font-weight: 700; font-size: .75rem; letter-spacing: .16em; color: #fff; background: var(--plum); border-radius: 999px; width: 1.9rem; height: 1.9rem; display: grid; place-items: center; }
+  .how-step h3 { color: var(--plum); font-size: 1.5rem; }
+  .how-step p { color: var(--muted); margin: 0; }
   .how-more { list-style: none; padding: 0; margin: 2.5rem 0; display: grid; gap: 1.2rem 2rem; }
   .how-more h3 { color: #fff; font-size: 1.3rem; margin-bottom: .3rem; }
   .how-more p { color: #d9cdf0; margin: 0; }
@@ -465,8 +465,11 @@ const ext2 = secondCta.external ? { target: '_blank', rel: 'noopener' } : {};
     .how-step.is-wide { grid-column: 1 / -1; }
   }
   @media (min-width: 961px) {
-    .how-step.is-wide { grid-template-columns: 1.5fr 1fr; column-gap: 2.5rem; align-items: center; }
-    .how-step.is-wide .how-media { grid-row: 1 / span 3; margin: 0; }
+    .how-step.is-wide { grid-template-columns: 1.5fr 1fr; grid-template-rows: 1fr auto auto auto 1fr; column-gap: 2.5rem; row-gap: .5rem; }
+    .how-step.is-wide .how-media { grid-column: 1; grid-row: 1 / -1; margin: 0; align-self: center; }
+    .how-step.is-wide .how-n { grid-column: 2; grid-row: 2; }
+    .how-step.is-wide h3 { grid-column: 2; grid-row: 3; }
+    .how-step.is-wide p { grid-column: 2; grid-row: 4; }
     .proof { grid-template-columns: repeat(4, 1fr); padding: 2rem 2.4rem; }
     .features { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: repeat(2, 1fr); overflow: visible; margin: 0; padding: 0; }
     .course-row { grid-auto-columns: 44%; padding: 0 24px 1rem; }
