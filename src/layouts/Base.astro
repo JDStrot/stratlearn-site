@@ -1,7 +1,8 @@
 ---
 import { SITE } from '../site';
-interface Props { title?: string; description?: string; image?: string }
-const { title, description = SITE.description, image = '/brand/logo-tagline.png' } = Astro.props;
+// iconDir: folder in public/ holding favicon.ico, icon-192.png and apple-touch-icon.png ('' = STRATLEARN S)
+interface Props { title?: string; description?: string; image?: string; iconDir?: string }
+const { title, description = SITE.description, image = '/brand/logo-tagline.png', iconDir = '' } = Astro.props;
 const fullTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} · ${SITE.tagline}`;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 ---
@@ -13,9 +14,9 @@ const canonical = new URL(Astro.url.pathname, SITE.url).href;
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" href={`${iconDir}/favicon.ico`} sizes="48x48" />
+    <link rel="icon" href={`${iconDir}/icon-192.png`} type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href={`${iconDir}/apple-touch-icon.png`} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
