@@ -29,7 +29,7 @@ export const lottieIntro = {
 };
 
 export const proof = [
-  { big: '300+', small: 'courses, live now' },
+  { big: '300+', small: 'courses' },
   { big: '2', small: 'languages in every course (EN | ES)' },
   { big: '5–8 min', small: 'per course' },
   { big: '31', small: 'packs with role-based paths' },
