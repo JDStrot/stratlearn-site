@@ -137,7 +137,10 @@ const ext2 = secondCta.external ? { target: '_blank', rel: 'noopener' } : {};
         </div>
         <div>
           <p>{freePreview.body}</p>
-          <a href={LINKS.freeCourse} class="btn btn-primary">Start the free course</a>
+          <div class="lc-ctas">
+            <a href={LINKS.freeCourse} class="btn btn-primary">Start the free course</a>
+            <a href={LINKS.packs} class="btn btn-ghost">More free courses by industry</a>
+          </div>
         </div>
       </div>
       <a href={LINKS.freeCourse} class="preview-phones" aria-label="Start the free course: Find Your Leadership Style">
@@ -177,10 +180,16 @@ const ext2 = secondCta.external ? { target: '_blank', rel: 'noopener' } : {};
         </li>
       ))}
     </ul>
+    {full && (
+      <div class="wrap lc-more">
+        <a href={LINKS.packs} class="btn btn-primary">Try a free course from your industry</a>
+        <a href={LINKS.packs} class="lc-more-link">See all {PACK_COUNT} packs <span aria-hidden="true">→</span></a>
+      </div>
+    )}
     {!full && (
       <div class="wrap lc-more">
+        <a href={LINKS.packs} class="btn btn-primary">Try a free course from your industry</a>
         <a href="/courses" class="btn btn-ghost">Explore Lottie Courses</a>
-        <a href={LINKS.packs} class="lc-more-link">See every pack and try a course <span aria-hidden="true">→</span></a>
       </div>
     )}
   </section>
