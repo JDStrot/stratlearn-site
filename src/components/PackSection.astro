@@ -1,0 +1,97 @@
+---
+// One course pack: name, one-line description, sample course button, and courses grouped by learning path.
+// Paths show as tabs when JavaScript runs, and as a plain list of paths when it doesn't.
+import type { Pack } from '../packs';
+import { packCourseCount } from '../packs';
+interface Props { pack: Pack; headingLevel?: 'h2' | 'h3'; showHeader?: boolean }
+const { pack, headingLevel = 'h2', showHeader = true } = Astro.props;
+const H = headingLevel;
+const PathH = headingLevel === 'h2' ? 'h3' : 'h4';
+const id = (i: number) => `${pack.slug}-path-${i}`;
+---
+<section id={pack.slug} class="pack" data-pack>
+  {showHeader && (
+    <div class="pack-head">
+      <div>
+        <H class="pack-name">{pack.name}</H>
+        <p class="pack-blurb">{pack.blurb}</p>
+        <span class="pack-meta">{packCourseCount(pack)} courses · {pack.paths.length} learning {pack.paths.length === 1 ? 'path' : 'paths'}</span>
+      </div>
+      <a class="btn btn-primary" href={pack.sample.href}>Try a sample course</a>
+    </div>
+  )}
+  {showHeader && <p class="sample-line">Free sample: <a href={pack.sample.href}>{pack.sample.title}</a>. No sign-in needed.</p>}
+  {pack.paths.length > 1 && (
+    <div class="path-tabs" role="tablist" aria-label={`${pack.name} learning paths`} hidden>
+      {pack.paths.map((p, i) => (
+        <button type="button" role="tab" id={`${id(i)}-tab`} aria-controls={id(i)} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>
+          {p.name} <span>{p.courses.length}</span>
+        </button>
+      ))}
+    </div>
+  )}
+  <div class="paths">
+    {pack.paths.map((p, i) => (
+      <div class="path" id={id(i)} role={pack.paths.length > 1 ? 'tabpanel' : undefined} aria-labelledby={pack.paths.length > 1 ? `${id(i)}-tab` : undefined}>
+        <PathH class="path-name">{p.name} <span>({p.courses.length})</span></PathH>
+        <ul class="course-list">
+          {p.courses.map((c) => <li class={c === pack.sample.title ? 'is-sample' : ''}>{c}{c === pack.sample.title && <a href={pack.sample.href} class="try">Try free</a>}</li>)}
+        </ul>
+      </div>
+    ))}
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-pack]').forEach((pack) => {
+    const list = pack.querySelector<HTMLElement>('.path-tabs');
+    if (!list) return;
+    const tabs = [...list.querySelectorAll<HTMLButtonElement>('[role=tab]')];
+    const panels = tabs.map((t) => pack.querySelector<HTMLElement>('#' + t.getAttribute('aria-controls'))!);
+    const show = (i: number, focus = false) => {
+      tabs.forEach((t, j) => { t.setAttribute('aria-selected', String(i === j)); t.tabIndex = i === j ? 0 : -1; });
+      panels.forEach((p, j) => { p.hidden = i !== j; });
+      if (focus) tabs[i].focus();
+    };
+    list.hidden = false;
+    pack.classList.add('has-tabs');
+    show(0);
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => show(i));
+      t.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') show((i + 1) % tabs.length, true);
+        if (e.key === 'ArrowLeft') show((i - 1 + tabs.length) % tabs.length, true);
+      });
+    });
+  });
+</script>
+
+<style>
+  .pack { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.4rem, 4vw, 2.4rem); scroll-margin-top: 96px; }
+  .pack-head { display: grid; gap: 1.2rem; align-items: start; }
+  .pack-name { font-size: clamp(1.9rem, 4vw, 2.6rem); }
+  .pack-blurb { color: var(--muted); font-size: 1.08rem; margin: .6rem 0 .6rem; max-width: 40rem; }
+  .pack-meta { font-family: var(--caps); font-weight: 600; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--violet); }
+  .pack-head .btn { justify-self: start; }
+  .sample-line { color: var(--muted); font-size: .92rem; margin: .9rem 0 1.4rem; }
+  .path-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.2rem; }
+  .path-tabs button { font: inherit; font-family: var(--caps); font-weight: 600; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; border: 1.5px solid var(--line); background: var(--paper); color: var(--plum); border-radius: 999px; padding: .6rem .95rem .5rem; cursor: pointer; }
+  .path-tabs button span { color: var(--muted); margin-left: .25rem; }
+  .path-tabs button[aria-selected='true'] { background: var(--plum); border-color: var(--plum); color: #fff; }
+  .path-tabs button[aria-selected='true'] span { color: var(--lilac); }
+  .path + .path { margin-top: 1.4rem; }
+  .has-tabs .path + .path { margin-top: 0; }
+  .path-name { font-family: var(--caps); font-weight: 600; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--plum); margin: 0 0 .7rem; }
+  .path-name span { color: var(--muted); margin-left: .3rem; }
+  .has-tabs .path-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .course-list { list-style: none; padding: 0; margin: 0; columns: 1; column-gap: 2rem; }
+  .course-list li { break-inside: avoid; padding: .45rem 0 .45rem 1.4rem; position: relative; border-bottom: 1px solid var(--line); font-size: .98rem; }
+  .course-list li::before { content: '✦'; position: absolute; left: 0; top: .5rem; color: var(--lilac); font-size: .8rem; }
+  .course-list li.is-sample { font-weight: 600; color: var(--plum); }
+  .try { margin-left: .6rem; font-family: var(--caps); font-weight: 600; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: #fff; background: var(--violet); border-radius: 999px; padding: .25rem .55rem .2rem; text-decoration: none; white-space: nowrap; }
+  @media (min-width: 720px) {
+    .pack-head { grid-template-columns: 1fr auto; }
+    .course-list { columns: 2; }
+  }
+  @media (min-width: 1000px) { .course-list { columns: 3; } }
+</style>

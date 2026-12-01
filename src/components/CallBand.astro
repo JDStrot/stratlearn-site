@@ -1,0 +1,37 @@
+---
+// Closing band used on the Lottie Courses pages: Book a call (Jesse's Calendly), plus a free course.
+import { LINKS } from '../lottie';
+interface Props { headline?: string; body?: string; secondary?: { label: string; href: string } }
+const {
+  headline = 'Want to see if it fits your team?',
+  body = 'Book a 30-minute call with Jesse. We will look at your roles and pick the right packs and paths together.',
+  secondary = { label: 'Try a free course', href: LINKS.freeCourse },
+} = Astro.props;
+---
+<section class="call-band">
+  <div class="wrap call-inner">
+    <img src="/lottie/lottie-pearl.png" alt="" width="440" height="393" loading="lazy" />
+    <div>
+      <h2>{headline}</h2>
+      <p>{body}</p>
+      <div class="call-ctas">
+        <a href={LINKS.call} class="btn btn-light" target="_blank" rel="noopener">Book a call</a>
+        <a href={secondary.href} class="btn btn-ghost-light">{secondary.label}</a>
+      </div>
+      <p class="call-small">Already a customer? <a href={LINKS.login}>Log in</a> · <a href={LINKS.help}>Worker help</a></p>
+    </div>
+  </div>
+</section>
+<style>
+  .call-band { padding: clamp(4rem, 9vw, 6.5rem) 0; background: linear-gradient(135deg, var(--plum), #2a0143 70%); color: #efe7ff; }
+  .call-inner { display: grid; gap: 2rem; align-items: center; }
+  .call-inner img { width: min(220px, 55vw); justify-self: center; }
+  .call-band h2 { color: #fff; }
+  .call-band p { color: #d9cdf0; font-size: 1.12rem; max-width: 36rem; margin: 1rem 0 1.6rem; }
+  .call-ctas { display: flex; flex-wrap: wrap; gap: .8rem; }
+  .btn-ghost-light { border-color: var(--lilac); color: #fff; background: transparent; }
+  .btn-ghost-light:hover { background: var(--lilac); color: var(--plum); }
+  .call-band .call-small { font-size: .92rem; margin: 1.4rem 0 0; }
+  .call-band a:not(.btn) { color: var(--lilac); }
+  @media (min-width: 861px) { .call-inner { grid-template-columns: 260px 1fr; gap: 4rem; } }
+</style>

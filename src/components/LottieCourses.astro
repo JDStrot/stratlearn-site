@@ -1,11 +1,12 @@
 ---
 // Lottie Courses section. variant "home" = overview on the homepage, "full" = the /courses page.
-import { lottieIntro, proof, features, lottie, meetLottie, pricing, freePreview, previewShots, courses, packs, platform, closing } from '../lottie';
+import { lottieIntro, proof, features, lottie, meetLottie, friends, pricing, freePreview, previewShots, courses, packsIntro, howItWorks, faq, closing, mainCta, LINKS } from '../lottie';
+import { packs, packCourseCount } from '../packs';
 interface Props { variant?: 'home' | 'full' }
 const { variant = 'home' } = Astro.props;
 const full = variant === 'full';
-const packsHref = full ? '#packs' : '/courses#packs';
 const HeadingTag = full ? 'h1' : 'h2';
+const ext = mainCta.external ? { target: '_blank', rel: 'noopener' } : {};
 ---
 <div class="lottie">
   <!-- 1. Headline block -->
@@ -16,9 +17,13 @@ const HeadingTag = full ? 'h1' : 'h2';
         <HeadingTag class="lc-h">{lottieIntro.headline}</HeadingTag>
         <p class="lc-sub">{lottieIntro.subhead}</p>
         <div class="lc-ctas">
-          <a href="/preview" class="btn btn-primary">Try a free course</a>
-          <a href={packsHref} class="btn btn-ghost">See the industry packs</a>
+          <a href={mainCta.href} class="btn btn-primary" {...ext}>{mainCta.label}</a>
+          <a href={LINKS.freeCourse} class="btn btn-ghost">Try a free course</a>
         </div>
+        <p class="lc-links">
+          <a href={LINKS.packs}>See every pack and try a course <span aria-hidden="true">→</span></a>
+          <a href={LINKS.login}>Already a customer? Log in <span aria-hidden="true">→</span></a>
+        </p>
       </div>
       <div class="lc-intro-media">
         <figure class="device phone">
@@ -36,6 +41,46 @@ const HeadingTag = full ? 'h1' : 'h2';
       </ul>
     </div>
   </section>
+
+  {full && (
+    <section id="how-it-works" class="section lc-how">
+      <div class="wrap">
+        <span class="eyebrow light">Live at learn.stratlearn.co</span>
+        <h2>{howItWorks.headline}</h2>
+        <p class="how-sub">{howItWorks.sub}</p>
+        <ol class="how-steps">
+          {howItWorks.steps.map((s, i) => (
+            <li class={`how-step ${s.wide ? 'is-wide' : ''}`}>
+              <div class={`how-media ${s.character ? 'is-character' : s.wide ? 'is-screen' : 'is-phone'}`}>
+                {s.character ? (
+                  <img class="character" src={s.image.src} alt={s.image.alt} width="440" height="376" loading="lazy" />
+                ) : s.wide ? (
+                  <img class="screen" src={s.image.src} alt={s.image.alt} width="1280" height="800" loading="lazy" />
+                ) : (
+                  <figure class="device phone small"><img src={s.image.src} alt={s.image.alt} width="390" height="844" loading="lazy" /></figure>
+                )}
+              </div>
+              <span class="how-n">{i + 1}</span>
+              <h3>{s.title}</h3>
+              <p>{s.body}</p>
+            </li>
+          ))}
+        </ol>
+        <ul class="how-more">
+          {howItWorks.more.map((m) => (
+            <li>
+              <h3>{m.title}</h3>
+              <p>{m.body} {m.href && <a href={m.href}>{m.link} <span aria-hidden="true">→</span></a>}</p>
+            </li>
+          ))}
+        </ul>
+        <div class="lc-ctas">
+          <a href={mainCta.href} class="btn btn-light" {...ext}>{mainCta.label}</a>
+          <a href={LINKS.login} class="btn btn-ghost-light">Log in</a>
+        </div>
+      </div>
+    </section>
+  )}
 
   {full && (
   <section class="section soft lc-why">
@@ -69,13 +114,18 @@ const HeadingTag = full ? 'h1' : 'h2';
           <span class="eyebrow">{meetLottie.eyebrow}</span>
           <h2>{meetLottie.headline}</h2>
           {meetLottie.body.map((p) => <p>{p}</p>)}
+          <ul class="friends" aria-label="Lottie's pond friends">
+            {friends.map((f) => (
+              <li><img src={f.src} alt="" width="160" height="160" loading="lazy" /><span><strong>{f.name}</strong> {f.kind}</span></li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
   )}
 
   {full && (
-  <section id="free-course" class={`section lc-preview ${full ? 'soft' : ''}`}>
+  <section id="free-course" class="section lc-preview soft">
     <div class="wrap">
       <div class="preview-head">
         <div>
@@ -84,10 +134,10 @@ const HeadingTag = full ? 'h1' : 'h2';
         </div>
         <div>
           <p>{freePreview.body}</p>
-          <a href="/preview" class="btn btn-primary">Start the free course</a>
+          <a href={LINKS.freeCourse} class="btn btn-primary">Start the free course</a>
         </div>
       </div>
-      <a href="/preview" class="preview-phones" aria-label="Start the free course: Find Your Leadership Style">
+      <a href={LINKS.freeCourse} class="preview-phones" aria-label="Start the free course: Find Your Leadership Style">
         {previewShots.map((img) => (
           <figure class="device phone small"><img src={img.src} alt={img.alt} width="520" height="1125" loading="lazy" /></figure>
         ))}
@@ -112,13 +162,14 @@ const HeadingTag = full ? 'h1' : 'h2';
         <li class="course-card">
           <div class="course-art">
             <img src={c.image.src} alt={c.image.alt} width="800" height="410" loading="lazy" />
-            {c.free && <span class="free-tag">Free preview</span>}
+            {(c.free || c.sample) && <span class="free-tag">{c.free ? 'Free preview' : 'Free sample'}</span>}
           </div>
           <div class="course-body">
             <span class="course-meta">{c.category} · {c.time}</span>
             <h3>{c.title}</h3>
             <p>{c.synopsis}</p>
-            {c.free && <a class="card-link" href="/preview">Play it free <span aria-hidden="true">→</span></a>}
+            {c.free && <a class="card-link" href={LINKS.freeCourse}>Play it free <span aria-hidden="true">→</span></a>}
+            {c.sample && <a class="card-link" href={c.sample}>Try it free <span aria-hidden="true">→</span></a>}
           </div>
         </li>
       ))}
@@ -126,38 +177,35 @@ const HeadingTag = full ? 'h1' : 'h2';
     {!full && (
       <div class="wrap lc-more">
         <a href="/courses" class="btn btn-ghost">Explore Lottie Courses</a>
+        <a href={LINKS.packs} class="lc-more-link">See every pack and try a course <span aria-hidden="true">→</span></a>
       </div>
     )}
   </section>
 
   {full && (
     <section id="packs" class="section soft lc-packs">
-      <div class="wrap split">
-        <div>
-          <span class="eyebrow">Industry packs</span>
-          <h2>{packs.headline}</h2>
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <span class="eyebrow">Course packs</span>
+            <h2>{packsIntro.headline}</h2>
+          </div>
+          <div>
+            <p class="split-p">{packsIntro.body}</p>
+            <p class="packs-note">{packsIntro.note}</p>
+          </div>
         </div>
-        <div>
-          <p class="split-p">{packs.body}</p>
-          <ul class="chips">{packs.chips.map((c) => <li>{c}</li>)}</ul>
-          <a href="/courses?topic=Lottie%20Courses#contact" class="btn btn-primary">See all 25 packs</a>
-        </div>
-      </div>
-    </section>
-  )}
-
-  {full && (
-    <section class="section lc-platform">
-      <div class="wrap split">
-        <div>
-          <span class="soon">Coming soon</span>
-          <h2>{platform.headline}</h2>
-          <p class="split-p light">{platform.body}</p>
-        </div>
-        <div>
-          <ul class="platform-list">{platform.items.map((i) => <li>{i}</li>)}</ul>
-          <a href="/courses?topic=Platform%20early%20list#contact" class="btn btn-light">Join the early list</a>
-        </div>
+        <ul class="pack-grid">
+          {packs.map((p) => (
+            <li class="pack-tile">
+              <h3><a href={`${LINKS.packs}#${p.slug}`}>{p.name}</a></h3>
+              <p>{p.blurb}</p>
+              <span class="pack-meta">{packCourseCount(p)} courses · {p.paths.length} {p.paths.length === 1 ? 'path' : 'paths'}</span>
+              <a class="card-link" href={p.sample.href}>Try a sample: {p.sample.title} <span aria-hidden="true">→</span></a>
+            </li>
+          ))}
+        </ul>
+        <a href={LINKS.packs} class="btn btn-primary">See every pack and try a course</a>
       </div>
     </section>
   )}
@@ -170,39 +218,66 @@ const HeadingTag = full ? 'h1' : 'h2';
           <h2>{pricing.headline}</h2>
           <p>{pricing.sub}</p>
         </div>
-        <div class="founding">
+        <article class="lead-plan">
           <div>
-            <span class="soon">{pricing.founding.label}</span>
-            <p>{pricing.founding.text}</p>
+            <span class="soon">Founding price</span>
+            <h3>{pricing.lead.name}</h3>
+            <p class="lead-note">{pricing.lead.note}</p>
+            <div class="plan-price light"><strong>{pricing.lead.price}</strong><s aria-label={`Normal price ${pricing.lead.was}`}>{pricing.lead.was}</s><span>{pricing.lead.unit}</span></div>
           </div>
-          <a href={`/courses?topic=${encodeURIComponent(pricing.founding.topic)}#contact`} class="btn btn-light">{pricing.founding.cta}</a>
-        </div>
+          <div>
+            <ul>{pricing.lead.items.map((i) => <li>{i}</li>)}</ul>
+            <a href={mainCta.href} class="btn btn-light" {...ext}>{mainCta.label}</a>
+          </div>
+        </article>
+        <p class="founding-note">{pricing.foundingNote} Bigger team? Pay per worker:</p>
         <div class="plans">
           {pricing.plans.map((p) => (
-            <article class={`plan ${p.featured ? 'featured' : ''}`}>
-              {p.featured && <span class="plan-flag">Most popular</span>}
+            <article class="plan">
               <h3>{p.name}</h3>
-              <div class="plan-price"><strong>{p.price}</strong><span>{p.unit}</span></div>
+              <div class="plan-price"><strong>{p.price}</strong>{p.was && <s aria-label={`Normal price ${p.was}`}>{p.was}</s>}<span>{p.unit}</span></div>
               <p class="plan-note">{p.note}</p>
               <ul>{p.items.map((i) => <li>{i}</li>)}</ul>
-              <a href={`/courses?topic=${encodeURIComponent(p.topic)}#contact`} class={`btn ${p.featured ? 'btn-primary' : 'btn-ghost'}`}>{p.cta}</a>
+              <a href={LINKS.call} target="_blank" rel="noopener" class="btn btn-ghost">Book a call</a>
             </article>
           ))}
         </div>
         <ul class="extras">
           {pricing.extras.map((e) => <li>{e}</li>)}
         </ul>
-        <a href="/preview" class="extras-link">Try the free course first <span aria-hidden="true">→</span></a>
+        <a href={LINKS.freeCourse} class="extras-link">Try the free course first <span aria-hidden="true">→</span></a>
       </div>
     </section>
   )}
 
   {full && (
-    <section class="section soft lc-closing">
+    <section id="faq" class="section soft lc-faq">
+      <div class="wrap faq-grid">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>Quick answers.</h2>
+        </div>
+        <div class="faq-list">
+          {faq.map((f) => (
+            <details>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {full && (
+    <section class="section lc-closing">
       <div class="wrap closing">
         <img src="/lottie/lottie-golden-pearl.png" alt="" width="440" height="376" loading="lazy" />
         <h2>{closing.headline}</h2>
-        <a href="/preview" class="btn btn-primary">Try a free course</a>
+        <div class="lc-ctas center">
+          <a href={mainCta.href} class="btn btn-primary" {...ext}>{mainCta.label}</a>
+          <a href={LINKS.freeCourse} class="btn btn-ghost">Try a free course</a>
+        </div>
       </div>
     </section>
   )}
@@ -278,10 +353,58 @@ const HeadingTag = full ? 'h1' : 'h2';
   .chips { list-style: none; padding: 0; margin: 1.2rem 0 2rem; display: flex; flex-wrap: wrap; gap: .5rem; }
   .chips li { background: #fff; color: var(--plum); border-radius: 999px; padding: .5rem .9rem; font-size: .92rem; font-weight: 500; }
 
-  /* Platform (coming soon) */
-  .lc-platform { background: linear-gradient(135deg, var(--plum), #2a0143 70%); color: #efe7ff; }
-  .lc-platform h2 { color: #fff; margin-top: .9rem; }
-  .split-p.light { color: #d9cdf0; margin-top: 1rem; }
+  .lc-links { display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; margin: 1.4rem 0 0; }
+  .lc-links a, .lc-more-link { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; color: var(--violet); text-decoration: none; }
+  .lc-more { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; }
+  .center { justify-content: center; }
+
+  /* How it works (live platform) */
+  .lc-how { background: linear-gradient(135deg, var(--plum), #2a0143 70%); color: #efe7ff; }
+  .lc-how h2 { color: #fff; }
+  .eyebrow.light { color: var(--lilac); }
+  .how-sub { color: #d9cdf0; font-size: 1.15rem; max-width: 40rem; margin: 1rem 0 2.5rem; }
+  .how-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.2rem; }
+  .how-step { background: rgba(255,255,255,.06); border: 1px solid rgba(197,168,245,.22); border-radius: 20px; padding: 1.4rem; display: grid; gap: .5rem; align-content: start; }
+  .how-media { display: flex; justify-content: center; align-items: flex-start; height: 300px; overflow: hidden; margin-bottom: .6rem; }
+  .how-media.is-character { align-items: center; }
+  .how-media .character { max-height: 220px; width: auto; }
+  .how-media .phone.small { width: 210px; }
+  .how-media.is-screen { height: auto; }
+  .how-media .screen { width: 100%; height: auto; border-radius: 12px; box-shadow: 0 30px 60px -30px rgba(0,0,0,.6); }
+  .how-n { font-family: var(--caps); font-weight: 700; font-size: .75rem; letter-spacing: .16em; color: var(--plum); background: var(--lilac); border-radius: 999px; width: 1.9rem; height: 1.9rem; display: grid; place-items: center; }
+  .how-step h3 { color: #fff; font-size: 1.5rem; }
+  .how-step p { color: #d9cdf0; margin: 0; }
+  .how-more { list-style: none; padding: 0; margin: 2.5rem 0; display: grid; gap: 1.2rem 2rem; }
+  .how-more h3 { color: #fff; font-size: 1.3rem; margin-bottom: .3rem; }
+  .how-more p { color: #d9cdf0; margin: 0; }
+  .how-more a { color: var(--lilac); }
+  .btn-ghost-light { border-color: var(--lilac); color: #fff; background: transparent; }
+  .btn-ghost-light:hover { background: var(--lilac); color: var(--plum); }
+
+  /* Pond friends */
+  .friends { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem .8rem; }
+  .friends li { display: grid; justify-items: center; text-align: center; gap: .3rem; font-size: .88rem; color: var(--muted); }
+  .friends img { width: 72px; height: 72px; object-fit: contain; }
+  .friends strong { color: var(--plum); }
+  @media (min-width: 720px) { .friends { grid-template-columns: repeat(6, 1fr); } }
+
+  /* Pack tiles */
+  .packs-note { color: var(--muted); font-size: .95rem; }
+  .pack-grid { list-style: none; padding: 0; margin: 2rem 0; display: grid; gap: 1rem; }
+  .pack-tile { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 1.4rem 1.5rem; display: flex; flex-direction: column; gap: .5rem; }
+  .pack-tile h3 { font-size: 1.5rem; }
+  .pack-tile h3 a { color: inherit; text-decoration: none; }
+  .pack-tile p { color: var(--muted); margin: 0; flex: 1; }
+  .pack-meta { font-family: var(--caps); font-weight: 600; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+
+  /* FAQ */
+  .faq-grid { display: grid; gap: 1.5rem; }
+  .faq-list details { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.2rem; margin-bottom: .7rem; }
+  .faq-list summary { cursor: pointer; font-weight: 600; color: var(--plum); font-size: 1.08rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+  .faq-list summary::-webkit-details-marker { display: none; }
+  .faq-list summary::after { content: '+'; color: var(--violet); font-weight: 700; }
+  .faq-list details[open] summary::after { content: '–'; }
+  .faq-list p { color: var(--muted); margin: .7rem 0 0; }
   .soon { display: inline-block; background: var(--lilac); color: var(--plum); font-family: var(--caps); font-weight: 700; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; padding: .5rem .85rem .4rem; border-radius: 999px; }
   .platform-list { list-style: none; padding: 0; margin: 0 0 2rem; display: grid; gap: .8rem; font-size: 1.08rem; }
   .platform-list li { padding-left: 1.8rem; position: relative; }
@@ -290,9 +413,16 @@ const HeadingTag = full ? 'h1' : 'h2';
   /* Pricing */
   .pricing-head { max-width: 44rem; margin-bottom: 2rem; }
   .pricing-head p { color: var(--muted); font-size: 1.1rem; margin-top: 1rem; }
-  .founding { display: grid; gap: 1rem; align-items: center; background: var(--plum); color: #efe7ff; border-radius: 20px; padding: 1.4rem 1.6rem; margin-bottom: 1.5rem; }
-  .founding p { margin: .7rem 0 0; font-size: 1.1rem; color: #fff; }
-  .founding .btn { justify-self: start; }
+  .lead-plan { display: grid; gap: 1.5rem; background: var(--plum); color: #efe7ff; border-radius: 20px; padding: 1.8rem 1.6rem; }
+  .lead-plan h3 { color: #fff; font-size: 2.2rem; margin-top: .9rem; }
+  .lead-note { color: var(--lilac); margin: .3rem 0 0; }
+  .lead-plan ul { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: .55rem; }
+  .lead-plan li { padding-left: 1.5rem; position: relative; }
+  .lead-plan li::before { content: '✦'; position: absolute; left: 0; color: var(--lilac); font-size: .85rem; top: .1rem; }
+  .founding-note { color: var(--muted); margin: 1.5rem 0 1rem; }
+  .plan-price s { color: var(--muted); font-size: 1.2rem; }
+  .plan-price.light strong { color: #fff; font-size: 3.4rem; }
+  .plan-price.light s, .plan-price.light span { color: #cbbbe8; }
   .plans { display: grid; grid-template-columns: 1fr; gap: 1rem; }
   .plan { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 1.6rem 1.5rem; display: flex; flex-direction: column; }
   .plan.featured { border: 2px solid var(--violet); box-shadow: 0 30px 60px -35px rgba(64,2,101,.45); }
@@ -323,19 +453,28 @@ const HeadingTag = full ? 'h1' : 'h2';
 
   @media (min-width: 720px) {
     .plans { grid-template-columns: repeat(2, 1fr); }
-    .founding { grid-template-columns: 1fr auto; }
-    .founding .btn { justify-self: end; }
+    .lead-plan { grid-template-columns: 1fr 1fr; align-items: center; padding: 2.2rem 2.4rem; }
+    .pack-grid, .how-more { grid-template-columns: repeat(2, 1fr); }
+    .how-steps { grid-template-columns: repeat(3, 1fr); }
+    .how-step.is-wide { grid-column: 1 / -1; }
+  }
+  @media (min-width: 961px) {
+    .how-step.is-wide { grid-template-columns: 1.5fr 1fr; column-gap: 2.5rem; align-items: center; }
+    .how-step.is-wide .how-media { grid-row: 1 / span 3; margin: 0; }
     .proof { grid-template-columns: repeat(4, 1fr); padding: 2rem 2.4rem; }
     .features { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: repeat(2, 1fr); overflow: visible; margin: 0; padding: 0; }
     .course-row { grid-auto-columns: 44%; padding: 0 24px 1rem; }
   }
   @media (min-width: 1100px) {
-    .plans { grid-template-columns: repeat(4, 1fr); }
+    .plans { grid-template-columns: repeat(3, 1fr); }
+    .pack-grid, .how-more { grid-template-columns: repeat(3, 1fr); }
   }
   @media (min-width: 961px) {
     .lc-intro-grid { grid-template-columns: 1fr 1.1fr; gap: 4rem; }
     .lc-phone-only { display: none; }
     .features { grid-template-columns: repeat(4, 1fr); }
+    .faq-grid { grid-template-columns: 1fr 1.6rem 2fr; }
+    .faq-grid > :last-child { grid-column: 3; }
     .preview-head, .split { grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items: end; }
     .split { align-items: start; }
     .course-row { max-width: calc(var(--wrap) + 48px); margin: 0 auto; grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); grid-auto-columns: auto; overflow: visible; gap: 1.25rem; }
