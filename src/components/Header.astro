@@ -31,7 +31,7 @@ const links = [
   nav { display: flex; align-items: center; gap: 1.8rem; }
   nav a:not(.btn) { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; color: var(--plum); text-decoration: none; }
   nav a:not(.btn):hover { color: var(--violet); }
-  .nav-cta { padding: .75rem 1.2rem .65rem; font-size: .75rem; }
+  .nav-cta { padding: .75rem 1.2rem .65rem; font-size: .75rem; white-space: nowrap; }
   .nav-login { margin-right: -.8rem; }
   @media (max-width: 860px) {
     nav a:not(.btn) { display: none; }
@@ -39,8 +39,15 @@ const links = [
     nav { gap: 1rem; }
     .nav-login { margin-right: 0; }
   }
-  @media (max-width: 400px) {
-    .brand img { width: 120px; }
-    .nav-cta { padding: .65rem .9rem .55rem; }
+  @media (max-width: 560px) {
+    .nav-inner { height: 64px; gap: .75rem; }
+    .brand img { width: 130px; }
+    nav { gap: .5rem; }
+    .nav-cta { padding: .6rem .9rem .5rem; font-size: .68rem; letter-spacing: .1em; border-width: 1.5px; }
+  }
+  @media (max-width: 370px) {
+    .brand img { width: 112px; }
+    nav { gap: .4rem; }
+    .nav-cta { padding: .55rem .75rem .45rem; font-size: .64rem; letter-spacing: .08em; }
   }
 </style>
