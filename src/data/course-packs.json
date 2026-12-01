@@ -1,0 +1,2846 @@
+[
+ {
+  "slug": "workplace-essentials",
+  "name": "Workplace Essentials",
+  "blurb": "Harassment, workplace violence, core OSHA safety, conduct and cyber. For every team.",
+  "sample": {
+   "title": "Slips, Trips and Falls",
+   "href": "/samples/slips-trips-falls"
+  },
+  "paths": [
+   {
+    "name": "Core",
+    "courses": [
+     "Harassment Prevention",
+     "California Harassment Prevention for Employees",
+     "California Harassment Prevention for Supervisors",
+     "New York Harassment Prevention",
+     "New York City Harassment Prevention",
+     "Illinois Harassment Prevention",
+     "Connecticut Harassment Prevention",
+     "Harassment Prevention Yearly Refresher",
+     "Workplace Violence and De-escalation",
+     "California Workplace Violence Prevention",
+     "New York Retail Workplace Violence Prevention",
+     "Your Safety Rights and OSHA",
+     "Hazard Communication",
+     "Emergency Action Plans",
+     "Fire Safety",
+     "Slips, Trips and Falls",
+     "Safe Lifting and Ergonomics",
+     "Personal Protective Equipment",
+     "Bloodborne Pathogens",
+     "Code of Conduct and Ethics",
+     "Cybersecurity and Phishing",
+     "Data Privacy Basics"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "safety-respect-and-people-skills",
+  "name": "Safety, Respect and People Skills",
+  "blurb": "More safety topics, respect and HR basics, and everyday people skills. Pick a path, or a few courses, for any team.",
+  "sample": {
+   "title": "Active Listening",
+   "href": "/samples/active-listening"
+  },
+  "paths": [
+   {
+    "name": "Safety",
+    "courses": [
+     "Electrical Safety",
+     "Lockout/Tagout",
+     "Heat Illness Prevention",
+     "First Aid and CPR Awareness",
+     "Ladder Safety",
+     "Hearing Conservation",
+     "Respiratory Protection",
+     "Walking-Working Surfaces and Fall Protection",
+     "Forklift and Powered Truck Safety",
+     "Spill Response and Cleanup",
+     "Hand and Power Tools",
+     "Office and Computer Ergonomics",
+     "Severe Weather and Natural Disasters",
+     "Working Alone Safely",
+     "Active Shooter Response",
+     "Infection Prevention and Hand Hygiene"
+    ]
+   },
+   {
+    "name": "Respect and HR",
+    "courses": [
+     "Unconscious Bias and Fair Treatment",
+     "Words Matter: Inclusive Language",
+     "Disability Etiquette and Accessibility",
+     "Respecting Religion and Beliefs at Work",
+     "Workplace Bullying",
+     "Bystander Intervention",
+     "Digital Harassment and Remote Respect",
+     "Mental Health: Taking Care of You",
+     "Stress and Anxiety: Quick Coping Tools",
+     "Passwords and Multi-Factor Authentication",
+     "Social Engineering and Tailgating",
+     "Deepfake and Voice Clone Scams",
+     "New Hire Orientation",
+     "Drugs, Alcohol and Fentanyl at Work",
+     "Retaliation and Speaking Up",
+     "Reasonable Accommodations"
+    ]
+   },
+   {
+    "name": "People skills",
+    "courses": [
+     "Active Listening",
+     "Working Out a Conflict With a Coworker",
+     "Time Management and Showing Up Ready",
+     "Teamwork on a Busy Shift",
+     "Solving Problems on the Spot",
+     "Writing Clear Texts and Emails at Work",
+     "Taking Feedback",
+     "Owning a Mistake",
+     "Calling Out and Showing Up",
+     "Talking to Your Boss",
+     "Your First Job, Decoded",
+     "Burnout and Bad Days"
+    ]
+   },
+   {
+    "name": "Life and work skills",
+    "courses": [
+     "English at Work",
+     "Spanish at Work",
+     "Using AI Tools at Work",
+     "Group Chat Drama",
+     "Inclusion and Working Across Generations",
+     "Respect, Boundaries and Harassment"
+    ]
+   },
+   {
+    "name": "Cyber safety",
+    "courses": [
+     "Safe Phone and Public Wi-Fi Use",
+     "Ransomware and Reporting Security Incidents"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "fitness-and-gyms",
+  "name": "Fitness and Gyms",
+  "blurb": "Role paths for trainers, front desk and facility staff, plus shift leads.",
+  "sample": {
+   "title": "Screening New Clients",
+   "href": "/samples/screening-new-clients"
+  },
+  "paths": [
+   {
+    "name": "Trainers",
+    "courses": [
+     "Screening New Clients",
+     "Anatomy Basics for Trainers",
+     "Coaching Beginners and Members with Disabilities",
+     "Preventing Client Injuries",
+     "Emergency Response for Fitness Pros",
+     "Spotting Overtraining and Rhabdo",
+     "Concussion and Head Injury Response",
+     "Scope of Practice for Fitness Pros",
+     "Hands-On Cues and Touch Consent",
+     "Inclusive Coaching for Every Body",
+     "Professional Boundaries for Fitness Pros",
+     "Body-Positive Talk at the Gym",
+     "Eating Disorder Warning Signs and How to Refer",
+     "Training Older Adults",
+     "Training Pregnant and Postpartum Clients",
+     "Social Media Do’s and Don’ts for Trainers",
+     "Building Your Client Base as a Personal Trainer"
+    ]
+   },
+   {
+    "name": "Trainers add-ons",
+    "courses": [
+     "First Aid and CPR Awareness",
+     "Bloodborne Pathogens"
+    ]
+   },
+   {
+    "name": "Anatomy",
+    "courses": [
+     "Anatomy Basics for Trainers",
+     "Lower Body Anatomy",
+     "Upper Body and Shoulder Anatomy",
+     "Core and Spine",
+     "Joints and Movement",
+     "Posture and Muscle Balance",
+     "Heart and Lungs During Exercise"
+    ]
+   },
+   {
+    "name": "Group classes",
+    "courses": [
+     "Cueing and Class Design",
+     "Teaching to the Beat",
+     "Music Licensing Basics for Fitness Classes"
+    ]
+   },
+   {
+    "name": "Front desk",
+    "courses": [
+     "Gym Tours, Trials and First Visits",
+     "Membership Sales Without the Pressure",
+     "Handling Cancellations and Freezes",
+     "Billing Disputes and Refunds",
+     "Keeping New Members Past 90 Days",
+     "Body-Positive Talk at the Gym",
+     "Customer Service Basics",
+     "When a Customer Goes Off",
+     "Card Payment Safety"
+    ]
+   },
+   {
+    "name": "Front desk add-ons",
+    "courses": [
+     "Data Privacy Basics",
+     "Calming Upset People Across Languages",
+     "Cybersecurity and Phishing",
+     "First Aid and CPR Awareness"
+    ]
+   },
+   {
+    "name": "Facility",
+    "courses": [
+     "Gym Equipment and Floor Safety",
+     "Equipment Checks and Repair Reports",
+     "Pool, Hot Tub and Sauna Safety",
+     "Locker Room Privacy and Phone Rules",
+     "Kids’ Club and Child Watch Safety",
+     "Opening and Closing the Gym Alone",
+     "Gym Cleaning and Sanitation"
+    ]
+   },
+   {
+    "name": "Facility add-ons",
+    "courses": [
+     "First Aid and CPR Awareness",
+     "Bloodborne Pathogens",
+     "Cleaning and Chemical Safety",
+     "Slips, Trips and Falls",
+     "Fire Safety",
+     "Electrical Safety",
+     "Safe Lifting and Ergonomics",
+     "Workplace Violence and De-escalation",
+     "Active Shooter Response"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "restaurant-and-food-service",
+  "name": "Restaurant and Food Service",
+  "blurb": "Food safety, kitchen safety, alcohol service and pay basics for crews, plus shift leads.",
+  "sample": {
+   "title": "Food Safety and Allergens",
+   "href": "/samples/food-safety-allergens"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Food Safety and Allergens",
+     "Handwashing, Gloves and Working Sick",
+     "Food Allergy Orders",
+     "Kitchen Knife and Burn Safety",
+     "Slips, Trips and Falls",
+     "Cleaning and Chemical Safety",
+     "Fire Safety",
+     "Checking IDs and Serving Alcohol Responsibly",
+     "When a Customer Goes Off",
+     "Wage and Hour Basics"
+    ]
+   },
+   {
+    "name": "Crew add-ons",
+    "courses": [
+     "Serving Alcohol Responsibly",
+     "Fryer and Hot Oil Safety",
+     "Cooling, Reheating and Hot Holding",
+     "Dish Room Safety",
+     "Serving Floor Safety",
+     "Greeting and Seating Guests",
+     "Behind the Bar Safety",
+     "Espresso Bar and Hot Drink Safety",
+     "Takeout and Delivery Orders",
+     "Drive-Thru Safety",
+     "Tips and Tip Pools",
+     "Keeping Pests Out",
+     "Catering and Event Food Safety",
+     "Food Truck Safety",
+     "Safe Lifting and Ergonomics",
+     "Heat Illness Prevention",
+     "First Aid and CPR Awareness",
+     "Card Payment Safety",
+     "Customer Service Basics",
+     "Calming Upset People Across Languages",
+     "Calling Out and Showing Up",
+     "Your First Job, Decoded",
+     "Security and Theft Awareness"
+    ]
+   },
+   {
+    "name": "Illinois",
+    "courses": [
+     "Illinois Harassment Prevention for Restaurants and Bars"
+    ]
+   },
+   {
+    "name": "DC tipped workers",
+    "courses": [
+     "DC Harassment Prevention for Tipped Workers"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "retail",
+  "name": "Retail",
+  "blurb": "Customer service, theft and payment safety, and store safety, plus shift leads.",
+  "sample": {
+   "title": "Customer Service Basics",
+   "href": "/samples/customer-service-basics"
+  },
+  "paths": [
+   {
+    "name": "Core",
+    "courses": [
+     "Customer Service Basics",
+     "When a Customer Goes Off",
+     "Security and Theft Awareness",
+     "Card Payment Safety",
+     "Checking IDs and Serving Alcohol Responsibly",
+     "Safe Lifting and Ergonomics",
+     "Slips, Trips and Falls",
+     "Emergency Action Plans"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Loading Dock and Pallet Jack Safety",
+     "Ladder Safety",
+     "Workplace Violence and De-escalation",
+     "Active Shooter Response",
+     "Cybersecurity and Phishing",
+     "Social Engineering and Tailgating",
+     "Wage and Hour Basics",
+     "Calling Out and Showing Up",
+     "Phones, Socials and Work"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "New York Retail Workplace Violence Prevention",
+     "California Workplace Violence Prevention"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Cybersecurity for Managers and Shift Leads",
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "employee-wellbeing",
+  "name": "Employee Wellbeing",
+  "blurb": "For every employee, in any industry. Start with Essentials, then pick a path for mind, body, money or work-life balance.",
+  "sample": {
+   "title": "Mental Health: Taking Care of You",
+   "href": "/samples/mental-health-basics"
+  },
+  "paths": [
+   {
+    "name": "Essentials",
+    "courses": [
+     "Mental Health: Taking Care of You",
+     "Stress and Anxiety: Quick Coping Tools",
+     "Sleep, Shift Work and Mental Health",
+     "Eating Well on Any Shift",
+     "Moving More at Work",
+     "Money Stress: Getting Back on Track",
+     "Using Your Benefits and EAP",
+     "Helping a Coworker Who’s Struggling"
+    ]
+   },
+   {
+    "name": "Essentials add-ons",
+    "courses": [
+     "Burnout and Bad Days",
+     "Screen Time and Digital Balance",
+     "Loneliness and Connection at Work",
+     "Grief and Loss at Work",
+     "Balancing Work and Caregiving",
+     "Drugs, Alcohol and Fentanyl at Work"
+    ]
+   },
+   {
+    "name": "Mind and mood",
+    "courses": [
+     "Mental Health: Taking Care of You",
+     "Stress and Anxiety: Quick Coping Tools",
+     "Burnout and Bad Days",
+     "Grief and Loss at Work",
+     "Loneliness and Connection at Work",
+     "Screen Time and Digital Balance",
+     "Helping a Coworker Who’s Struggling",
+     "Using Your Benefits and EAP"
+    ]
+   },
+   {
+    "name": "Mind and mood add-ons",
+    "courses": [
+     "Sleep, Shift Work and Mental Health",
+     "Workplace Bullying",
+     "Saying No, Boundaries and Conflict",
+     "Drugs, Alcohol and Fentanyl at Work",
+     "Reasonable Accommodations",
+     "Talking to Your Boss"
+    ]
+   },
+   {
+    "name": "Body and energy",
+    "courses": [
+     "Eating Well on Any Shift",
+     "Moving More at Work",
+     "Sleep, Shift Work and Mental Health",
+     "Office and Computer Ergonomics",
+     "Safe Lifting and Ergonomics",
+     "Screen Time and Digital Balance",
+     "Drugs, Alcohol and Fentanyl at Work"
+    ]
+   },
+   {
+    "name": "Body and energy add-ons",
+    "courses": [
+     "Heat Illness Prevention",
+     "Cold Stress",
+     "Stress and Anxiety: Quick Coping Tools",
+     "First Aid and CPR Awareness",
+     "Burnout and Bad Days"
+    ]
+   },
+   {
+    "name": "Money and benefits",
+    "courses": [
+     "Money Basics",
+     "Money Stress: Getting Back on Track",
+     "Using Your Benefits and EAP",
+     "Side Hustles and Your First Tax Return",
+     "Renting, Credit and Avoiding Scams",
+     "How to Fill Out Work Forms",
+     "Building Your Résumé and Asking for a Raise"
+    ]
+   },
+   {
+    "name": "Money and benefits add-ons",
+    "courses": [
+     "Wage and Hour Basics",
+     "Deepfake and Voice Clone Scams",
+     "Getting Promoted",
+     "Balancing Work and Caregiving"
+    ]
+   },
+   {
+    "name": "Work-life balance",
+    "courses": [
+     "Balancing Work and Caregiving",
+     "Screen Time and Digital Balance",
+     "Saying No, Boundaries and Conflict",
+     "Time Management and Showing Up Ready",
+     "Calling Out and Showing Up",
+     "Talking to Your Boss",
+     "Burnout and Bad Days"
+    ]
+   },
+   {
+    "name": "Work-life balance add-ons",
+    "courses": [
+     "Reasonable Accommodations",
+     "Phones, Socials and Work",
+     "Working Out a Conflict With a Coworker",
+     "Retaliation and Speaking Up",
+     "Loneliness and Connection at Work"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Helping a Coworker Who’s Struggling",
+     "Reasonable Accommodations",
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "warehouse-and-delivery",
+  "name": "Warehouse and Delivery",
+  "blurb": "Pickers, packers, equipment operators, dock crews and delivery drivers. Pick a path for each job.",
+  "sample": {
+   "title": "Your Safety Rights and OSHA",
+   "href": "/samples/osha-rights"
+  },
+  "paths": [
+   {
+    "name": "Pickers and packers",
+    "courses": [
+     "Your Safety Rights and OSHA",
+     "Working Around Forklifts",
+     "Safe Lifting and Ergonomics",
+     "Conveyor Safety",
+     "Pallet Racking Safety",
+     "Box Cutter Safety",
+     "Slips, Trips and Falls",
+     "Damaged and Leaking Packages",
+     "Warehouse Quotas and Your Rights",
+     "Emergency Action Plans"
+    ]
+   },
+   {
+    "name": "Pickers and packers add-ons",
+    "courses": [
+     "Heat Illness Prevention",
+     "Cold Stress",
+     "Hazard Communication",
+     "Personal Protective Equipment",
+     "Pallet Jacks and Carts",
+     "Lithium Battery Safety in Stores",
+     "Housekeeping and Clear Exits",
+     "Fire Safety",
+     "First Aid and CPR Awareness",
+     "Sleep, Shift Work and Mental Health",
+     "Workplace Violence and De-escalation"
+    ]
+   },
+   {
+    "name": "Equipment and dock",
+    "courses": [
+     "Your Safety Rights and OSHA",
+     "Forklift and Powered Truck Safety",
+     "Forklift Battery Charging",
+     "Loading Dock and Pallet Jack Safety",
+     "Unloading Trailers and Containers",
+     "Pallet Racking Safety",
+     "Pallet Jacks and Carts",
+     "Struck-By and Caught-In Hazards",
+     "Lockout/Tagout",
+     "Personal Protective Equipment"
+    ]
+   },
+   {
+    "name": "Equipment and dock add-ons",
+    "courses": [
+     "Forklift Yearly Refresher",
+     "Conveyor Safety",
+     "Working Around Forklifts",
+     "Aerial and Scissor Lifts",
+     "Machine Guarding",
+     "Heat Illness Prevention",
+     "Cold Stress",
+     "Hazard Communication",
+     "Hearing Conservation",
+     "Spill Response and Cleanup",
+     "Compressed Gas Cylinders",
+     "Hazmat General Awareness (DOT)"
+    ]
+   },
+   {
+    "name": "Delivery drivers",
+    "courses": [
+     "Driver and Vehicle Safety",
+     "Last-Mile Delivery Safety",
+     "Safe Lifting and Ergonomics",
+     "Dog Bites and Field Safety",
+     "Cargo Loading and Securing",
+     "Heat Illness Prevention",
+     "Working Alone Safely",
+     "Damaged and Leaking Packages",
+     "Severe Weather and Natural Disasters"
+    ]
+   },
+   {
+    "name": "Delivery drivers add-ons",
+    "courses": [
+     "Cold Stress",
+     "Slips, Trips and Falls",
+     "When a Customer Goes Off",
+     "Security and Theft Awareness",
+     "Robbery Response",
+     "First Aid and CPR Awareness",
+     "Pallet Jacks and Carts",
+     "Loading Dock and Pallet Jack Safety",
+     "Hazmat General Awareness (DOT)",
+     "Lithium Battery Safety in Stores",
+     "Sleep, Shift Work and Mental Health"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "California Workplace Violence Prevention",
+     "Injury and Illness Prevention Program (California IIPP)"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Forklift and Lift Evaluator Kit",
+     "Reasonable Suspicion Training for Supervisors (DOT)",
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "healthcare-support",
+  "name": "Healthcare Support",
+  "blurb": "CNAs, aides, home care, dietary and environmental services.",
+  "sample": {
+   "title": "Infection Prevention and Hand Hygiene",
+   "href": "/samples/infection-prevention"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Infection Prevention and Hand Hygiene",
+     "Bloodborne Pathogens",
+     "HIPAA Basics",
+     "Safe Lifting and Ergonomics",
+     "Workplace Violence and De-escalation",
+     "Mandated Reporter Training for Health Care Workers",
+     "Slips, Trips and Falls",
+     "Fire Safety"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Mandated Reporter Training for Home Care and Senior Care Workers",
+     "Emergency Action Plans",
+     "Hazard Communication",
+     "Cleaning and Chemical Safety",
+     "First Aid and CPR Awareness",
+     "Sleep, Shift Work and Mental Health",
+     "Burnout and Bad Days",
+     "Helping a Coworker Who’s Struggling",
+     "Data Privacy Basics"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "hotels-and-hospitality",
+  "name": "Hotels and Hospitality",
+  "blurb": "Housekeeping, laundry, front desk, bell, valet, maintenance, pool and banquet staff. Pick a path for each job.",
+  "sample": {
+   "title": "Housekeeping Injury Prevention",
+   "href": "/samples/housekeeping-injury-prevention"
+  },
+  "paths": [
+   {
+    "name": "Housekeeping",
+    "courses": [
+     "Housekeeping Injury Prevention",
+     "Entering Guest Rooms Safely",
+     "Panic Buttons and Guest Harassment",
+     "Human Trafficking Awareness",
+     "Cleaning and Chemical Safety",
+     "Bloodborne Pathogens",
+     "Bed Bugs: Spot and Report",
+     "Hotel Laundry Safety",
+     "Slips, Trips and Falls",
+     "Fire Safety"
+    ]
+   },
+   {
+    "name": "Housekeeping add-ons",
+    "courses": [
+     "Sharps and Needlestick Safety",
+     "Infection Prevention and Hand Hygiene",
+     "Safe Lifting and Ergonomics",
+     "Hazard Communication",
+     "Personal Protective Equipment",
+     "Working Alone Safely",
+     "Emergency Action Plans",
+     "Heat Illness Prevention",
+     "Calming Upset People Across Languages",
+     "Helping a Coworker Who’s Struggling"
+    ]
+   },
+   {
+    "name": "Front desk",
+    "courses": [
+     "Room Keys and Guest Privacy",
+     "Human Trafficking Awareness",
+     "Accessible Rooms and Service Animals",
+     "Customer Service Basics",
+     "When a Customer Goes Off",
+     "Handling a Complaint",
+     "Card Payment Safety",
+     "Social Engineering and Tailgating",
+     "Valet and Bell Desk Safety",
+     "Fire Safety"
+    ]
+   },
+   {
+    "name": "Front desk add-ons",
+    "courses": [
+     "Cash Handling Basics",
+     "Data Privacy Basics",
+     "Robbery Response",
+     "Working Alone Safely",
+     "Workplace Violence and De-escalation",
+     "Active Shooter Response",
+     "Calming Upset People Across Languages",
+     "Emergency Action Plans",
+     "First Aid and CPR Awareness",
+     "Severe Weather and Natural Disasters",
+     "Safe Lifting and Ergonomics",
+     "Driver and Vehicle Safety",
+     "Disability Etiquette and Accessibility"
+    ]
+   },
+   {
+    "name": "Engineering and pool",
+    "courses": [
+     "Lockout/Tagout",
+     "Electrical Safety",
+     "Ladder Safety",
+     "Hand and Power Tools",
+     "Pool, Hot Tub and Sauna Safety",
+     "Hazard Communication",
+     "Entering Guest Rooms Safely",
+     "Panic Buttons and Guest Harassment",
+     "Working Alone Safely",
+     "Fire Safety"
+    ]
+   },
+   {
+    "name": "Engineering and pool add-ons",
+    "courses": [
+     "Hot Work and Welding Safety",
+     "Compressed Gas Cylinders",
+     "Respiratory Protection",
+     "Asbestos Awareness for Cleaning and Maintenance",
+     "Walking-Working Surfaces and Fall Protection",
+     "Aerial and Scissor Lifts",
+     "Spill Response and Cleanup",
+     "Severe Weather and Natural Disasters",
+     "Bloodborne Pathogens",
+     "Safe Lifting and Ergonomics",
+     "Personal Protective Equipment",
+     "Bed Bugs: Spot and Report"
+    ]
+   },
+   {
+    "name": "Banquets",
+    "courses": [
+     "Banquet Setup and Teardown",
+     "Food Safety and Allergens",
+     "Catering and Event Food Safety",
+     "Checking IDs and Serving Alcohol Responsibly",
+     "Kitchen Knife and Burn Safety",
+     "Safe Lifting and Ergonomics",
+     "Slips, Trips and Falls",
+     "Customer Service Basics",
+     "Fire Safety"
+    ]
+   },
+   {
+    "name": "Banquets add-ons",
+    "courses": [
+     "Serving Alcohol Responsibly",
+     "Behind the Bar Safety",
+     "Bystander Intervention",
+     "Big Sale Days and Crowds",
+     "Emergency Action Plans",
+     "Active Shooter Response",
+     "Workplace Violence and De-escalation",
+     "First Aid and CPR Awareness",
+     "Cleaning and Chemical Safety",
+     "Calming Upset People Across Languages",
+     "Heat Illness Prevention"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "Human Trafficking Awareness for Hotels and Motels (California)"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "manufacturing",
+  "name": "Manufacturing",
+  "blurb": "Line operators, maintenance, material handlers and team leads.",
+  "sample": {
+   "title": "Lockout/Tagout",
+   "href": "/samples/lockout-tagout"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Your Safety Rights and OSHA",
+     "Lockout/Tagout",
+     "Machine Guarding",
+     "Hazard Communication",
+     "Personal Protective Equipment",
+     "Hearing Conservation",
+     "Electrical Safety",
+     "Forklift and Powered Truck Safety"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Respiratory Protection",
+     "Confined Spaces",
+     "Walking-Working Surfaces and Fall Protection",
+     "Ladder Safety",
+     "Slips, Trips and Falls",
+     "Heat Illness Prevention",
+     "Fire Safety",
+     "First Aid and CPR Awareness",
+     "Safe Lifting and Ergonomics"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "cleaning-and-facilities",
+  "name": "Cleaning and Facilities",
+  "blurb": "Janitorial, custodial, porters and building maintenance.",
+  "sample": {
+   "title": "Cleaning and Chemical Safety",
+   "href": "/samples/cleaning-chemical-safety"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Cleaning and Chemical Safety",
+     "Hazard Communication",
+     "Infection Prevention and Hand Hygiene",
+     "Bloodborne Pathogens",
+     "Slips, Trips and Falls",
+     "Ladder Safety",
+     "Safe Lifting and Ergonomics",
+     "Electrical Safety"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Personal Protective Equipment",
+     "Respiratory Protection",
+     "Lockout/Tagout",
+     "Walking-Working Surfaces and Fall Protection",
+     "Heat Illness Prevention",
+     "Security and Theft Awareness",
+     "Social Engineering and Tailgating",
+     "Calming Upset People Across Languages",
+     "Sleep, Shift Work and Mental Health"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "child-care-and-youth-programs",
+  "name": "Child Care and Youth Programs",
+  "blurb": "Child care staff, camp counselors, coaches and after-school teams.",
+  "sample": {
+   "title": "Mandated Reporter Training for Child Care Providers",
+   "href": "/samples/mandated-reporter-childcare"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Mandated Reporter Training for Child Care Providers",
+     "Infection Prevention and Hand Hygiene",
+     "First Aid and CPR Awareness",
+     "Food Safety and Allergens",
+     "Emergency Action Plans",
+     "Bloodborne Pathogens",
+     "Fire Safety",
+     "Safe Lifting and Ergonomics"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Mandated Reporter Training for Coaches and Youth Workers",
+     "Workplace Violence and De-escalation",
+     "Active Shooter Response",
+     "Helping a Coworker Who’s Struggling",
+     "Burnout and Bad Days",
+     "Data Privacy Basics",
+     "Customer Service Basics",
+     "Calming Upset People Across Languages",
+     "Heat Illness Prevention"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "transportation-and-delivery",
+  "name": "Transportation and Delivery",
+  "blurb": "Delivery drivers, route drivers, helpers and dispatch.",
+  "sample": {
+   "title": "Driver and Vehicle Safety",
+   "href": "/samples/driver-vehicle-safety"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Driver and Vehicle Safety",
+     "Cargo Loading and Securing",
+     "Safe Lifting and Ergonomics",
+     "Dog Bites and Field Safety",
+     "Working Alone Safely",
+     "Heat Illness Prevention",
+     "Severe Weather and Natural Disasters",
+     "Hazmat General Awareness (DOT)"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Last-Mile Delivery Safety",
+     "Loading Dock and Pallet Jack Safety",
+     "Forklift and Powered Truck Safety",
+     "Pallet Jacks and Carts",
+     "Cold Stress",
+     "Slips, Trips and Falls",
+     "When a Customer Goes Off",
+     "Security and Theft Awareness",
+     "First Aid and CPR Awareness",
+     "Sleep, Shift Work and Mental Health"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Reasonable Suspicion Training for Supervisors (DOT)",
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "senior-living-and-home-care",
+  "name": "Senior Living and Home Care",
+  "blurb": "Caregivers, aides, med techs, dietary, housekeeping and home care workers.",
+  "sample": {
+   "title": "Resident Rights and Abuse Prevention",
+   "href": "/samples/resident-rights-abuse-prevention"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Resident Rights and Abuse Prevention",
+     "Dementia Care Basics",
+     "Safe Patient Handling",
+     "Preventing Resident Falls",
+     "Infection Prevention and Hand Hygiene",
+     "Bloodborne Pathogens",
+     "Mandated Reporter Training for Home Care and Senior Care Workers",
+     "HIPAA Basics"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Sharps and Needlestick Safety",
+     "Working Alone Safely",
+     "Dog Bites and Field Safety",
+     "Food Safety and Allergens",
+     "Cleaning and Chemical Safety",
+     "Emergency Action Plans",
+     "Fire Safety",
+     "First Aid and CPR Awareness",
+     "Burnout and Bad Days"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "construction",
+  "name": "Construction",
+  "blurb": "Laborers, trades, equipment operators and site leads.",
+  "sample": {
+   "title": "Walking-Working Surfaces and Fall Protection",
+   "href": "/samples/fall-protection"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Your Safety Rights and OSHA",
+     "Walking-Working Surfaces and Fall Protection",
+     "Struck-By and Caught-In Hazards",
+     "Scaffold Safety",
+     "Ladder Safety",
+     "Electrical Safety",
+     "Trenching and Excavation Safety",
+     "Silica and Lead Awareness"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Hand and Power Tools",
+     "Aerial and Scissor Lifts",
+     "Hot Work and Welding Safety",
+     "Compressed Gas Cylinders",
+     "Heat Illness Prevention",
+     "Hearing Conservation",
+     "Respiratory Protection",
+     "Personal Protective Equipment",
+     "First Aid and CPR Awareness"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "Injury and Illness Prevention Program (California IIPP)"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Forklift and Lift Evaluator Kit",
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "property-maintenance",
+  "name": "Property Maintenance",
+  "blurb": "Maintenance techs, porters, make-ready crews and building engineers.",
+  "sample": {
+   "title": "Hand and Power Tools",
+   "href": "/samples/hand-power-tools"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Hand and Power Tools",
+     "Ladder Safety",
+     "Electrical Safety",
+     "Lockout/Tagout",
+     "Asbestos Awareness for Cleaning and Maintenance",
+     "Hazard Communication",
+     "Working Alone Safely",
+     "Housekeeping and Clear Exits"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Spill Response and Cleanup",
+     "Hot Work and Welding Safety",
+     "Aerial and Scissor Lifts",
+     "Confined Spaces",
+     "Walking-Working Surfaces and Fall Protection",
+     "Slips, Trips and Falls",
+     "Safe Lifting and Ergonomics",
+     "Mower and Trimmer Safety",
+     "Dog Bites and Field Safety"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "landscaping-and-grounds",
+  "name": "Landscaping and Grounds",
+  "blurb": "Landscape crews, groundskeepers, tree and irrigation workers.",
+  "sample": {
+   "title": "Mower and Trimmer Safety",
+   "href": "/samples/mower-trimmer-safety"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Mower and Trimmer Safety",
+     "Chainsaw Safety Basics",
+     "Heat Illness Prevention",
+     "Ticks, Bugs and Poison Plants",
+     "Pesticide Label Basics",
+     "Hearing Conservation",
+     "Wildfire Smoke Protection",
+     "Driver and Vehicle Safety"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Hand and Power Tools",
+     "Cargo Loading and Securing",
+     "Severe Weather and Natural Disasters",
+     "Cold Stress",
+     "Personal Protective Equipment",
+     "Safe Lifting and Ergonomics",
+     "Ladder Safety",
+     "Working Alone Safely",
+     "First Aid and CPR Awareness"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "schools",
+  "name": "Schools",
+  "blurb": "Teachers, aides, bus and lunch staff, custodians and early learning teams.",
+  "sample": {
+   "title": "Safe Supervision of Students",
+   "href": "/samples/safe-supervision-students"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Safe Supervision of Students",
+     "Mandated Reporter Training for Teachers and School Staff",
+     "Title IX for School Employees",
+     "Emergency Action Plans",
+     "Active Shooter Response",
+     "Bloodborne Pathogens",
+     "Workplace Violence and De-escalation",
+     "Data Privacy Basics"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Safe Sleep and Shaken Baby Prevention",
+     "Medicines and Allergies in Child Care",
+     "Safe Spaces and Emergency Plans in Child Care",
+     "Transporting Children Safely",
+     "Food Safety and Allergens",
+     "Cleaning and Chemical Safety",
+     "Slips, Trips and Falls",
+     "First Aid and CPR Awareness",
+     "Burnout and Bad Days"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "grocery-and-supermarkets",
+  "name": "Grocery and Supermarkets",
+  "blurb": "Cashiers, stockers, deli, bakery, produce and night crew.",
+  "sample": {
+   "title": "Grocery Food Safety",
+   "href": "/samples/grocery-food-safety"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Grocery Food Safety",
+     "Deli and Bakery Equipment Safety",
+     "Walk-In Coolers and Freezers",
+     "SNAP and WIC at Checkout",
+     "Box Cutter Safety",
+     "Falling Stock and Top Shelves",
+     "Slips, Trips and Falls",
+     "Cash Handling Basics"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Food Safety and Allergens",
+     "Kitchen Knife and Burn Safety",
+     "Cold Stress",
+     "Pallet Jacks and Carts",
+     "Safe Lifting and Ergonomics",
+     "Checking IDs and Serving Alcohol Responsibly",
+     "Helping Older Shoppers",
+     "When a Customer Goes Off",
+     "Security and Theft Awareness",
+     "Cleaning and Chemical Safety",
+     "Customer Service Basics"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "New York Retail Workplace Violence Prevention",
+     "California Workplace Violence Prevention"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "convenience-stores-and-gas-stations",
+  "name": "Convenience Stores and Gas Stations",
+  "blurb": "Clerks, cashiers and night shift at c-stores, gas stations and travel centers.",
+  "sample": {
+   "title": "Robbery Response",
+   "href": "/samples/robbery-response"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Robbery Response",
+     "Tobacco, Vape and Lottery Age Checks",
+     "Checking IDs and Serving Alcohol Responsibly",
+     "Gas Station Fuel Safety",
+     "Cash Handling Basics",
+     "Working Alone Safely",
+     "Card Payment Safety",
+     "Slips, Trips and Falls"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Security and Theft Awareness",
+     "Workplace Violence and De-escalation",
+     "Active Shooter Response",
+     "Food Safety and Allergens",
+     "Box Cutter Safety",
+     "Falling Stock and Top Shelves",
+     "Walk-In Coolers and Freezers",
+     "SNAP and WIC at Checkout",
+     "Human Trafficking Awareness",
+     "When a Customer Goes Off",
+     "Sleep, Shift Work and Mental Health"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "New York Retail Workplace Violence Prevention",
+     "California Workplace Violence Prevention"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Preventing Fraud and Theft from the Inside",
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "pharmacies-and-drugstores",
+  "name": "Pharmacies and Drugstores",
+  "blurb": "Pharmacy technicians, clerks, cashiers and front-store staff.",
+  "sample": {
+   "title": "Pharmacy Counter Privacy",
+   "href": "/samples/pharmacy-counter-privacy"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Pharmacy Counter Privacy",
+     "Preventing Drug Theft and Diversion",
+     "Selling Pseudoephedrine Cold Medicine",
+     "Helping Older Shoppers",
+     "HIPAA Basics",
+     "Robbery Response",
+     "When a Customer Goes Off",
+     "Card Payment Safety"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Sensitive Sales Conversations",
+     "Tobacco, Vape and Lottery Age Checks",
+     "Checking IDs and Serving Alcohol Responsibly",
+     "Cash Handling Basics",
+     "Infection Prevention and Hand Hygiene",
+     "Sharps and Needlestick Safety",
+     "Dementia Care Basics",
+     "Disability Etiquette and Accessibility",
+     "Calming Upset People Across Languages",
+     "Data Privacy Basics",
+     "Box Cutter Safety"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "New York Retail Workplace Violence Prevention",
+     "California Workplace Violence Prevention"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Preventing Fraud and Theft from the Inside",
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "cannabis-dispensaries",
+  "name": "Cannabis Dispensaries",
+  "blurb": "Budtenders, door checkers, cashiers and inventory staff at licensed dispensaries.",
+  "sample": {
+   "title": "Cannabis ID Checks and Purchase Limits",
+   "href": "/samples/cannabis-id-limits"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Cannabis ID Checks and Purchase Limits",
+     "Cannabis Product and Packaging Rules",
+     "Cash Handling Basics",
+     "Robbery Response",
+     "Preventing Fraud and Theft from the Inside",
+     "When a Customer Goes Off",
+     "Data Privacy Basics",
+     "Slips, Trips and Falls"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Customer Service Basics",
+     "Calming Upset People Across Languages",
+     "Workplace Violence and De-escalation",
+     "Active Shooter Response",
+     "Working Alone Safely",
+     "Safe Lifting and Ergonomics",
+     "Box Cutter Safety",
+     "Drugs, Alcohol and Fentanyl at Work",
+     "Emergency Action Plans",
+     "Card Payment Safety"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "New York Retail Workplace Violence Prevention",
+     "California Workplace Violence Prevention"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Cybersecurity for Managers and Shift Leads",
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "home-improvement-and-hardware",
+  "name": "Home Improvement and Hardware",
+  "blurb": "Floor staff, lumber and paint desk, receiving and lift drivers.",
+  "sample": {
+   "title": "Forklifts and Lifts Around Shoppers",
+   "href": "/samples/equipment-around-shoppers"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Forklifts and Lifts Around Shoppers",
+     "Cutting and Mixing Stations",
+     "Falling Stock and Top Shelves",
+     "Forklift and Powered Truck Safety",
+     "Ladder Safety",
+     "Pallet Jacks and Carts",
+     "Hazard Communication",
+     "Safe Lifting and Ergonomics"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Box Cutter Safety",
+     "Aerial and Scissor Lifts",
+     "Hand and Power Tools",
+     "Compressed Gas Cylinders",
+     "Spill Response and Cleanup",
+     "Struck-By and Caught-In Hazards",
+     "Lithium Battery Safety in Stores",
+     "Heat Illness Prevention",
+     "Cold Stress",
+     "Loading Dock and Pallet Jack Safety",
+     "Organized Retail Theft",
+     "Customer Service Basics"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "New York Retail Workplace Violence Prevention",
+     "California Workplace Violence Prevention"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "apparel-and-beauty",
+  "name": "Apparel and Beauty",
+  "blurb": "Sales associates, fitting room, beauty advisors and cashiers.",
+  "sample": {
+   "title": "Fitting Room Privacy and Safety",
+   "href": "/samples/fitting-room-privacy"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Fitting Room Privacy and Safety",
+     "Organized Retail Theft",
+     "Beauty Testers and Hygiene",
+     "Sensitive Sales Conversations",
+     "Customer Service Basics",
+     "Security and Theft Awareness",
+     "Card Payment Safety",
+     "Box Cutter Safety"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "When a Customer Goes Off",
+     "Calming Upset People Across Languages",
+     "Cash Handling Basics",
+     "Falling Stock and Top Shelves",
+     "Ladder Safety",
+     "Safe Lifting and Ergonomics",
+     "Slips, Trips and Falls",
+     "Disability Etiquette and Accessibility",
+     "Big Sale Days and Crowds",
+     "Cleaning and Chemical Safety",
+     "Words Matter: Inclusive Language"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "New York Retail Workplace Violence Prevention",
+     "California Workplace Violence Prevention"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "electronics-and-phone-stores",
+  "name": "Electronics and Phone Stores",
+  "blurb": "Sales, repair, activation and returns staff at electronics and carrier stores.",
+  "sample": {
+   "title": "Customer Phones and Account Security",
+   "href": "/samples/customer-device-privacy"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Customer Phones and Account Security",
+     "Selling Protection Plans Honestly",
+     "Lithium Battery Safety in Stores",
+     "Deepfake and Voice Clone Scams",
+     "Social Engineering and Tailgating",
+     "Organized Retail Theft",
+     "Card Payment Safety",
+     "When a Customer Goes Off"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Data Privacy Basics",
+     "Cybersecurity and Phishing",
+     "Passwords and Multi-Factor Authentication",
+     "Helping Older Shoppers",
+     "Robbery Response",
+     "Security and Theft Awareness",
+     "Big Sale Days and Crowds",
+     "Safe Lifting and Ergonomics",
+     "Box Cutter Safety",
+     "Customer Service Basics",
+     "Calming Upset People Across Languages"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "New York Retail Workplace Violence Prevention",
+     "California Workplace Violence Prevention"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Cybersecurity for Managers and Shift Leads",
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "big-box-and-warehouse-clubs",
+  "name": "Big Box and Warehouse Clubs",
+  "blurb": "Floor, stocking, receiving, front end and overnight crews.",
+  "sample": {
+   "title": "Big Sale Days and Crowds",
+   "href": "/samples/big-sale-crowds"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Big Sale Days and Crowds",
+     "Box Cutter Safety",
+     "Pallet Jacks and Carts",
+     "Ladder Safety",
+     "Forklifts and Lifts Around Shoppers",
+     "Falling Stock and Top Shelves",
+     "Safe Lifting and Ergonomics",
+     "Slips, Trips and Falls"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Forklift and Powered Truck Safety",
+     "Aerial and Scissor Lifts",
+     "Loading Dock and Pallet Jack Safety",
+     "Organized Retail Theft",
+     "Security and Theft Awareness",
+     "Cash Handling Basics",
+     "Lithium Battery Safety in Stores",
+     "Selling Protection Plans Honestly",
+     "Active Shooter Response",
+     "Emergency Action Plans",
+     "Helping Older Shoppers",
+     "Customer Service Basics"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "New York Retail Workplace Violence Prevention",
+     "California Workplace Violence Prevention"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "pet-stores",
+  "name": "Pet Stores",
+  "blurb": "Animal care, grooming desk, sales floor and cashiers.",
+  "sample": {
+   "title": "Handling Store Animals Safely",
+   "href": "/samples/store-animal-handling"
+  },
+  "paths": [
+   {
+    "name": "Crew",
+    "courses": [
+     "Handling Store Animals Safely",
+     "Animal Bites and Germs",
+     "Cleaning and Chemical Safety",
+     "Safe Lifting and Ergonomics",
+     "Slips, Trips and Falls",
+     "Customer Service Basics",
+     "Box Cutter Safety",
+     "Cash Handling Basics"
+    ]
+   },
+   {
+    "name": "Add-ons",
+    "courses": [
+     "Dog Bites and Field Safety",
+     "Infection Prevention and Hand Hygiene",
+     "Falling Stock and Top Shelves",
+     "Ladder Safety",
+     "Pallet Jacks and Carts",
+     "Spill Response and Cleanup",
+     "Card Payment Safety",
+     "When a Customer Goes Off",
+     "Helping Older Shoppers",
+     "First Aid and CPR Awareness"
+    ]
+   },
+   {
+    "name": "State required",
+    "courses": [
+     "New York Retail Workplace Violence Prevention",
+     "California Workplace Violence Prevention"
+    ]
+   },
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Leads add-ons",
+    "courses": [
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "state-and-city-training",
+  "name": "State and City Training",
+  "blurb": "Harassment, workplace violence and safety courses built around one state or city’s law. Each one shows a note to check the current rules.",
+  "sample": {
+   "title": "California Harassment Prevention for Employees",
+   "href": "/samples/harassment-prevention-ca"
+  },
+  "paths": [
+   {
+    "name": "Harassment by state",
+    "courses": [
+     "California Harassment Prevention for Employees",
+     "California Harassment Prevention for Supervisors",
+     "Chicago Harassment Prevention and Bystander Training",
+     "Chicago Harassment Prevention and Bystander Training for Supervisors",
+     "Colorado Harassment Prevention",
+     "Connecticut Harassment Prevention",
+     "DC Harassment Prevention for Tipped Workers",
+     "Delaware Harassment Prevention",
+     "Illinois Harassment Prevention",
+     "Illinois Harassment Prevention for Restaurants and Bars",
+     "Massachusetts Harassment Prevention",
+     "Maine Harassment Prevention",
+     "New Jersey Harassment Prevention",
+     "New York Harassment Prevention",
+     "New York City Harassment Prevention",
+     "Oregon Harassment Prevention",
+     "Rhode Island Harassment Prevention",
+     "Vermont Harassment Prevention",
+     "Washington Harassment Prevention for Isolated Workers"
+    ]
+   },
+   {
+    "name": "Workplace violence by state",
+    "courses": [
+     "California Workplace Violence Prevention",
+     "New York Retail Workplace Violence Prevention",
+     "Health Care Workplace Violence Prevention"
+    ]
+   },
+   {
+    "name": "California",
+    "courses": [
+     "Injury and Illness Prevention Program (California IIPP)",
+     "California Workplace Violence Prevention",
+     "Human Trafficking Awareness for Hotels and Motels (California)",
+     "Wildfire Smoke Protection",
+     "California Harassment Prevention for Employees",
+     "California Harassment Prevention for Supervisors"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "mandated-reporter",
+  "name": "Mandated Reporter",
+  "blurb": "Spotting and reporting child and elder abuse: a general course, state versions and role versions, plus a yearly refresher.",
+  "sample": {
+   "title": "Mandated Reporter Training",
+   "href": "/samples/mandated-reporter"
+  },
+  "paths": [
+   {
+    "name": "General",
+    "courses": [
+     "Mandated Reporter Training",
+     "Mandated Reporter Yearly Refresher"
+    ]
+   },
+   {
+    "name": "By state",
+    "courses": [
+     "California Mandated Reporter Training",
+     "Connecticut Mandated Reporter Training",
+     "Florida Mandated Reporter Training",
+     "Illinois Mandated Reporter Training",
+     "New York Mandated Reporter Training",
+     "Ohio Mandated Reporter Training",
+     "Pennsylvania Mandated Reporter Training",
+     "Texas Mandated Reporter Training"
+    ]
+   },
+   {
+    "name": "By role",
+    "courses": [
+     "Mandated Reporter Training for Child Care Providers",
+     "Mandated Reporter Training for Home Care and Senior Care Workers",
+     "Mandated Reporter Training for Faith Leaders and Volunteers",
+     "Mandated Reporter Training for Health Care Workers",
+     "Mandated Reporter Training for HR Professionals",
+     "Mandated Reporter Training for Supervisors and Managers",
+     "Mandated Reporter Training for Teachers and School Staff",
+     "Mandated Reporter Training for Coaches and Youth Workers"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "yearly-refreshers",
+  "name": "Yearly Refreshers",
+  "blurb": "Short yearly refreshers for training that comes back every year.",
+  "sample": {
+   "title": "Bloodborne Pathogens Yearly Refresher",
+   "href": "/samples/bloodborne-pathogens-yearly"
+  },
+  "paths": [
+   {
+    "name": "Safety refreshers",
+    "courses": [
+     "Bloodborne Pathogens Yearly Refresher",
+     "Fire Safety Yearly Refresher",
+     "Forklift Yearly Refresher",
+     "Hazard Communication Yearly Refresher",
+     "Hearing Conservation Yearly Refresher",
+     "Lockout/Tagout Yearly Refresher",
+     "Respiratory Protection Yearly Refresher"
+    ]
+   },
+   {
+    "name": "Other refreshers",
+    "courses": [
+     "Harassment Prevention Yearly Refresher",
+     "Mandated Reporter Yearly Refresher"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "shift-leads-and-managers",
+  "name": "Shift Leads and Managers",
+  "blurb": "For shift leads, supervisors and assistant managers in any industry: the basics, managing people, leadership styles and supervisor-only rules.",
+  "sample": {
+   "title": "Helping a Coworker Who’s Struggling",
+   "href": "/samples/helping-a-coworker"
+  },
+  "paths": [
+   {
+    "name": "Leads",
+    "courses": [
+     "Leading Your Friends",
+     "Running a Great Shift",
+     "Setting Clear Expectations",
+     "Training Someone on the Job",
+     "Giving Feedback That Lands",
+     "Recognizing Good Work",
+     "Delegating Without Dumping",
+     "Accountability Talks: Lateness, No-Shows and Slipping Work",
+     "Running a 5-Minute Safety Huddle",
+     "Handling an Injury Report"
+    ]
+   },
+   {
+    "name": "Managing people",
+    "courses": [
+     "Helping a Coworker Who’s Struggling",
+     "Reasonable Accommodations",
+     "Explaining Changes to Your Team",
+     "Coaching Your Crew",
+     "Scheduling Fairly",
+     "Handling a Complaint",
+     "Running Your First Performance Check-in",
+     "Documenting, Discipline and Letting Someone Go",
+     "Hiring and Interviewing Fairly",
+     "Employment Law Basics for Supervisors",
+     "Spotting and Preventing Burnout on Your Team",
+     "Leading Through a Crisis",
+     "Working Out a Conflict With a Coworker",
+     "Taking Feedback",
+     "Cybersecurity for Managers and Shift Leads",
+     "Forklift and Lift Evaluator Kit",
+     "Reasonable Suspicion Training for Supervisors (DOT)",
+     "Preventing Fraud and Theft from the Inside"
+    ]
+   },
+   {
+    "name": "Leadership styles",
+    "courses": [
+     "Find Your Leadership Style",
+     "Coaching Leadership Style",
+     "Servant Leadership Style",
+     "Democratic Leadership Style",
+     "Directive Leadership Style",
+     "Visionary Leadership Style",
+     "Switching Leadership Styles"
+    ]
+   },
+   {
+    "name": "Supervisor required",
+    "courses": [
+     "California Harassment Prevention for Supervisors",
+     "Chicago Harassment Prevention and Bystander Training for Supervisors",
+     "Mandated Reporter Training for Supervisors and Managers",
+     "Reasonable Suspicion Training for Supervisors (DOT)",
+     "Employment Law Basics for Supervisors",
+     "Forklift and Lift Evaluator Kit"
+    ]
+   }
+  ]
+ }
+]

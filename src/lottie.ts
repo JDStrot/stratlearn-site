@@ -16,7 +16,9 @@ export const LINKS = {
 };
 
 // The main next step on /courses, the packs and gym pages, and the homepage Lottie section.
-export const mainCta = { label: 'Book a call', href: LINKS.call, external: true };
+// Dec 1, 2026 (full library): the free sample courses are the main offer. No pilot or free trial.
+export const mainCta = { label: 'Try a free course from your industry', href: LINKS.packs, external: false };
+export const secondCta = { label: 'Book a call', href: LINKS.call, external: true };
 
 export const lottieIntro = {
   eyebrow: 'Lottie Courses by STRATLEARN',
@@ -27,10 +29,10 @@ export const lottieIntro = {
 };
 
 export const proof = [
-  { big: '125+', small: 'courses, live now' },
+  { big: '300+', small: 'courses, live now' },
   { big: '2', small: 'languages in every course (EN | ES)' },
   { big: '5–8 min', small: 'per course' },
-  { big: '5', small: 'packs with role-based paths' },
+  { big: '31', small: 'packs with role-based paths' },
 ];
 
 export const features = [
@@ -110,7 +112,7 @@ export const courses = [
 export const packsIntro = {
   headline: 'A ready-made path for every role.',
   body: 'Courses come in packs. Each pack has learning paths by role, so a new trainer, cook or cashier gets the right courses in the right order. Managers assign a pack or a path by role in a few taps.',
-  note: 'Built around the training topics OSHA and many states require. More industry packs are on the way.',
+  note: 'Every pack has a free sample course, no sign-up needed. Courses are built around the training topics OSHA and many states require.',
 };
 
 // "How it works" on /courses. Screenshots are real screens from learn.stratlearn.co and the courses.
@@ -155,7 +157,7 @@ export const howItWorks = {
 export const faq = [
   { q: 'Do workers need an email?', a: 'No. They sign in with a team code and PIN, or a QR badge.' },
   { q: 'Is it in Spanish?', a: 'Yes. Every course, with one tap.' },
-  { q: 'Can I cancel?', a: 'Yes, at the end of your term.' },
+  { q: 'Can I cancel?', a: 'Yes, at the end of your term. You can try a free sample course from every pack first, no sign-up needed.' },
   { q: "Does it cover California's required training?", a: "It includes courses built around California workplace violence (SB 553) and harassment prevention topics. Check with your own advisor on what your business needs." },
   { q: 'Can workers use a shared tablet?', a: "Yes, there's a tablet mode." },
 ];
@@ -190,6 +192,6 @@ export const pricing = {
   extras: [
     'Monthly billing: Essentials $3.49, Pro $5.99 per active worker per month.',
     'Single courses: $12 per worker, $19 for state-required courses.',
-    'Free forever: Find Your Leadership Style.',
+    'Free forever: Find Your Leadership Style, plus a free sample course from every pack.',
   ],
 };

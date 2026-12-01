@@ -1,12 +1,15 @@
 ---
 // Lottie Courses section. variant "home" = overview on the homepage, "full" = the /courses page.
-import { lottieIntro, proof, features, lottie, meetLottie, friends, pricing, freePreview, previewShots, courses, packsIntro, howItWorks, faq, closing, mainCta, LINKS } from '../lottie';
-import { packs, packCourseCount } from '../packs';
+import { lottieIntro, proof, features, lottie, meetLottie, friends, pricing, freePreview, previewShots, courses, packsIntro, howItWorks, faq, closing, mainCta, secondCta, LINKS } from '../lottie';
+import { packGroups, packCourseCount, PACK_COUNT } from '../packs';
+const mainPacks = packGroups[0].packs;
+const morePacks = PACK_COUNT - mainPacks.length;
 interface Props { variant?: 'home' | 'full' }
 const { variant = 'home' } = Astro.props;
 const full = variant === 'full';
 const HeadingTag = full ? 'h1' : 'h2';
 const ext = mainCta.external ? { target: '_blank', rel: 'noopener' } : {};
+const ext2 = secondCta.external ? { target: '_blank', rel: 'noopener' } : {};
 ---
 <div class="lottie">
   <!-- 1. Headline block -->
@@ -18,10 +21,10 @@ const ext = mainCta.external ? { target: '_blank', rel: 'noopener' } : {};
         <p class="lc-sub">{lottieIntro.subhead}</p>
         <div class="lc-ctas">
           <a href={mainCta.href} class="btn btn-primary" {...ext}>{mainCta.label}</a>
-          <a href={LINKS.freeCourse} class="btn btn-ghost">Try a free course</a>
+          <a href={secondCta.href} class="btn btn-ghost" {...ext2}>{secondCta.label}</a>
         </div>
         <p class="lc-links">
-          <a href={LINKS.packs}>See every pack and try a course <span aria-hidden="true">→</span></a>
+          <a href={LINKS.freeCourse}>Or play our free leadership course <span aria-hidden="true">→</span></a>
           <a href={LINKS.login}>Already a customer? Log in <span aria-hidden="true">→</span></a>
         </p>
       </div>
@@ -76,7 +79,7 @@ const ext = mainCta.external ? { target: '_blank', rel: 'noopener' } : {};
         </ul>
         <div class="lc-ctas">
           <a href={mainCta.href} class="btn btn-light" {...ext}>{mainCta.label}</a>
-          <a href={LINKS.login} class="btn btn-ghost-light">Log in</a>
+          <a href={secondCta.href} class="btn btn-ghost-light" {...ext2}>{secondCta.label}</a>
         </div>
       </div>
     </section>
@@ -196,7 +199,7 @@ const ext = mainCta.external ? { target: '_blank', rel: 'noopener' } : {};
           </div>
         </div>
         <ul class="pack-grid">
-          {packs.map((p) => (
+          {mainPacks.map((p) => (
             <li class="pack-tile">
               <h3><a href={`${LINKS.packs}#${p.slug}`}>{p.name}</a></h3>
               <p>{p.blurb}</p>
@@ -205,6 +208,7 @@ const ext = mainCta.external ? { target: '_blank', rel: 'noopener' } : {};
             </li>
           ))}
         </ul>
+        <p class="packs-more">Plus {morePacks} more packs, from grocery, schools and construction to state training and yearly refreshers.</p>
         <a href={LINKS.packs} class="btn btn-primary">See every pack and try a course</a>
       </div>
     </section>
@@ -227,7 +231,7 @@ const ext = mainCta.external ? { target: '_blank', rel: 'noopener' } : {};
           </div>
           <div>
             <ul>{pricing.lead.items.map((i) => <li>{i}</li>)}</ul>
-            <a href={mainCta.href} class="btn btn-light" {...ext}>{mainCta.label}</a>
+            <a href={LINKS.call} class="btn btn-light" target="_blank" rel="noopener">Book a call</a>
           </div>
         </article>
         <p class="founding-note">{pricing.foundingNote} Bigger team? Pay per worker:</p>
@@ -276,7 +280,7 @@ const ext = mainCta.external ? { target: '_blank', rel: 'noopener' } : {};
         <h2>{closing.headline}</h2>
         <div class="lc-ctas center">
           <a href={mainCta.href} class="btn btn-primary" {...ext}>{mainCta.label}</a>
-          <a href={LINKS.freeCourse} class="btn btn-ghost">Try a free course</a>
+          <a href={secondCta.href} class="btn btn-ghost" {...ext2}>{secondCta.label}</a>
         </div>
       </div>
     </section>
@@ -390,7 +394,9 @@ const ext = mainCta.external ? { target: '_blank', rel: 'noopener' } : {};
 
   /* Pack tiles */
   .packs-note { color: var(--muted); font-size: .95rem; }
+  .packs-more { color: var(--muted); margin: -0.5rem 0 1.4rem; }
   .pack-grid { list-style: none; padding: 0; margin: 2rem 0; display: grid; gap: 1rem; }
+  @media (min-width: 1100px) { .pack-grid.pack-grid { grid-template-columns: repeat(4, 1fr); } }
   .pack-tile { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 1.4rem 1.5rem; display: flex; flex-direction: column; gap: .5rem; }
   .pack-tile h3 { font-size: 1.5rem; }
   .pack-tile h3 a { color: inherit; text-decoration: none; }
