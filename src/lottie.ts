@@ -186,7 +186,7 @@ export const pricing = {
     },
     {
       name: 'Enterprise', price: 'From $5,000', unit: 'per year', note: '250+ workers',
-      items: ['Everything in Pro', 'Custom branding and a named contact', 'Multi-year terms'],
+      items: ['Everything in Pro', 'Fully custom training, built to your brand guidelines', 'Multi-year terms'],
     },
   ],
   extras: [] as string[],
