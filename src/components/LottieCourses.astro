@@ -233,32 +233,33 @@ const ext2 = secondCta.external ? { target: '_blank', rel: 'noopener' } : {};
         </div>
         <article class="lead-plan">
           <div>
-            <span class="soon">Founding price</span>
+            <span class="soon">Best for small teams</span>
             <h3>{pricing.lead.name}</h3>
             <p class="lead-note">{pricing.lead.note}</p>
-            <div class="plan-price light"><strong>{pricing.lead.price}</strong><s aria-label={`Normal price ${pricing.lead.was}`}>{pricing.lead.was}</s><span>{pricing.lead.unit}</span></div>
+            <div class="plan-price light"><strong>{pricing.lead.price}</strong><span>{pricing.lead.unit}</span></div>
           </div>
           <div>
             <ul>{pricing.lead.items.map((i) => <li>{i}</li>)}</ul>
             <a href={LINKS.call} class="btn btn-light" target="_blank" rel="noopener">Book a call</a>
           </div>
         </article>
-        <p class="founding-note">{pricing.foundingNote} Bigger team? Pay per worker:</p>
+        <p class="founding-note">{pricing.billingNote} Bigger team? Pay per worker:</p>
         <div class="plans">
           {pricing.plans.map((p) => (
             <article class="plan">
               <h3>{p.name}</h3>
-              <div class="plan-price"><strong>{p.price}</strong>{p.was && <s aria-label={`Normal price ${p.was}`}>{p.was}</s>}<span>{p.unit}</span></div>
+              <div class="plan-price"><strong>{p.price}</strong><span>{p.unit}</span></div>
               <p class="plan-note">{p.note}</p>
               <ul>{p.items.map((i) => <li>{i}</li>)}</ul>
               <a href={LINKS.call} target="_blank" rel="noopener" class="btn btn-ghost">Book a call</a>
             </article>
           ))}
         </div>
-        <ul class="extras">
-          {pricing.extras.map((e) => <li>{e}</li>)}
-        </ul>
-        <a href={LINKS.freeCourse} class="extras-link">Try the free course first <span aria-hidden="true">→</span></a>
+        {pricing.extras.length > 0 && (
+          <ul class="extras">
+            {pricing.extras.map((e) => <li>{e}</li>)}
+          </ul>
+        )}
       </div>
     </section>
   )}
@@ -454,7 +455,7 @@ const ext2 = secondCta.external ? { target: '_blank', rel: 'noopener' } : {};
   .extras { list-style: none; padding: 0; margin: 1.8rem 0 1rem; display: grid; gap: .5rem; color: var(--muted); font-size: .95rem; }
   .extras li { padding-left: 1.5rem; position: relative; }
   .extras li::before { content: '+'; position: absolute; left: 0; color: var(--violet); font-weight: 700; }
-  .extras-link { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; color: var(--violet); text-decoration: none; }
+  .extras-link { display: inline-block; margin-top: 1.5rem; font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; color: var(--violet); text-decoration: none; }
 
   /* Closing */
   .closing { text-align: center; display: grid; justify-items: center; gap: 1.4rem; }
