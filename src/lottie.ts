@@ -177,19 +177,17 @@ export const pricing = {
   },
   plans: [
     {
-      name: 'Pro', price: '$49', unit: 'per worker per year', note: '10 workers minimum',
+      name: 'Pro', price: '$49', unit: 'per worker per year', note: 'For 26 workers or more',
       items: ['Every course and every pack', 'Role-based learning paths', 'Manager dashboard, reports and reminders', 'Upload your own policies'],
     },
     {
-      name: 'Essentials', price: '$29', unit: 'per worker per year', note: '10 workers minimum',
-      items: ['Required training and core safety courses', 'One course pack', 'Extra packs $10 per worker per year'],
+      name: 'Essentials', price: '$29', unit: 'per worker per year', note: 'For 26 workers or more',
+      items: ['Required training and core safety courses', 'Three course packs of your choice', 'Extra packs $10 per worker per year'],
     },
     {
       name: 'Enterprise', price: 'From $5,000', unit: 'per year', note: '250+ workers',
       items: ['Everything in Pro', 'Custom branding and a named contact', 'Multi-year terms'],
     },
   ],
-  extras: [
-    'Single courses: $12 per worker, $19 for state-required courses.',
-  ],
+  extras: [] as string[],
 };
