@@ -164,24 +164,24 @@ export const faq = [
 
 export const closing = { headline: 'See it for yourself in six minutes.' };
 
-// Pricing, from Jesse's Dec 1, 2026 brief. Founding price is the main number; the normal price is crossed out.
+// Pricing. Annual billing only (Jesse, Dec 2, 2026). Founding prices are negotiated privately, never listed here.
 export const pricing = {
   eyebrow: 'Pricing',
   headline: 'Simple pricing. Spanish included.',
   sub: 'Every course comes in English and Spanish at no extra cost, with pearl badges and certificates. Seats are reusable: when someone leaves, their seat moves to the new hire.',
-  foundingNote: 'Founding prices: for our first 50 customers, locked for 2 years.',
+  billingNote: 'All plans are billed yearly.',
   lead: {
     name: 'Small Team', note: 'For small businesses, up to 25 workers',
-    price: '$590', was: '$890', unit: 'per year, flat',
+    price: '$890', unit: 'per year, flat',
     items: ['Everything in Pro', 'One flat price, no seat counting', 'Great for a single gym, café or shop'],
   },
   plans: [
     {
-      name: 'Pro', price: '$35', was: '$49', unit: 'per worker per year', note: '10 workers minimum',
+      name: 'Pro', price: '$49', unit: 'per worker per year', note: '10 workers minimum',
       items: ['Every course and every pack', 'Role-based learning paths', 'Manager dashboard, reports and reminders', 'Upload your own policies'],
     },
     {
-      name: 'Essentials', price: '$19', was: '$29', unit: 'per worker per year', note: '10 workers minimum',
+      name: 'Essentials', price: '$29', unit: 'per worker per year', note: '10 workers minimum',
       items: ['Required training and core safety courses', 'One course pack', 'Extra packs $10 per worker per year'],
     },
     {
@@ -190,8 +190,6 @@ export const pricing = {
     },
   ],
   extras: [
-    'Monthly billing: Essentials $3.49, Pro $5.99 per active worker per month.',
     'Single courses: $12 per worker, $19 for state-required courses.',
-    'Free forever: Find Your Leadership Style, plus a free sample course from every pack.',
   ],
 };
