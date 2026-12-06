@@ -66,15 +66,15 @@ const faq = [
   },
   {
     q: 'How long does access last?',
-    a: "One year from purchase, for one student. It's a one-time payment that never renews on its own. Renew before the year ends and the new year starts when the old one ends.",
+    a: "One year from purchase, for one student. It's a one-time purchase, not a membership: no recurring fees, and nothing is ever charged automatically. Access simply ends after the year. We email you before it ends, and if your student wants more time you can buy another year from your family page.",
   },
   {
     q: 'Can I see how my student is doing?',
     a: 'Yes. Your family page shows the courses your student has finished and their practice test scores. You can add another student there any time, at the same prices.',
   },
   {
-    q: "What if it isn't a fit?",
-    a: "Ask within 7 days of purchase for a full refund. Just reply to your receipt email or write to us. A refund ends the access it paid for.",
+    q: 'Can I get a refund?',
+    a: "All sales are final, so please try the free lesson first to make sure it's a fit. The one exception: if a student turns out to be under 13, we close the account and refund the purchase.",
   },
   {
     q: "What about my student's privacy?",
@@ -103,7 +103,7 @@ const faq = [
             <a href="#pricing" class="btn btn-primary">Buy for my student</a>
             <a href={FREE_LESSON} class="btn btn-ghost">Try a free lesson</a>
           </div>
-          <p class="tp-small">One-time payment for 1 year. No monthly fees. Ages 13+.</p>
+          <p class="tp-small">One-time purchase for 1 year, not a membership. No recurring fees. Ages 13+.</p>
         </div>
         <div class="tp-hero-media">
           <figure class="phone">
@@ -153,7 +153,7 @@ const faq = [
         <div class="tp-head">
           <span class="eyebrow">Pricing</span>
           <h2>One price. A full year.</h2>
-          <p>One-year access per student. One-time payment, no monthly fees, no auto-renewal.</p>
+          <p>One-year access per student. A one-time purchase, not a membership: no recurring fees, nothing charged automatically.</p>
         </div>
         <form class="tp-buy" action={BUY} method="get">
           <fieldset>
@@ -171,7 +171,7 @@ const faq = [
             </div>
           </fieldset>
           <button type="submit" class="btn btn-primary tp-buy-btn">Buy for my student</button>
-          <p class="tp-small">Secure checkout by Stripe: card, Apple Pay or Google Pay. Adding a second student later? Same prices, from your family page.</p>
+          <p class="tp-small">Secure checkout by Stripe: card, Apple Pay or Google Pay. All sales are final. Adding a second student later? Same prices, from your family page.</p>
           <p class="tp-small">♥ 10% of proceeds goes to <a href="https://swolremote.org" target="_blank" rel="noopener">Students Without Limits</a>.</p>
         </form>
       </div>
