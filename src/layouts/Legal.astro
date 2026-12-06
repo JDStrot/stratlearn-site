@@ -44,6 +44,9 @@ const { frontmatter } = Astro.props;
   .prose :global(li) { margin-bottom: .5rem; }
   .prose :global(li::marker) { color: var(--violet); }
   .prose :global(strong) { color: var(--plum); }
+  .prose :global(blockquote) { margin: 0 0 1.4rem; padding: .9rem 1.2rem; background: var(--mist); border-left: 4px solid var(--violet); border-radius: 10px; }
+  .prose :global(blockquote p) { margin: 0; }
+  .prose :global(h2[id]) { scroll-margin-top: 90px; }
   .prose :global(.table-scroll) { overflow-x: auto; margin: 1.2rem 0 1.6rem; }
   .prose :global(table) { width: 100%; border-collapse: collapse; font-size: .98rem; }
   .prose :global(th) { text-align: left; font-family: var(--caps); text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; color: var(--plum); background: var(--mist); padding: .8rem 1rem; }

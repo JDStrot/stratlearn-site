@@ -2,7 +2,7 @@
 layout: ../layouts/Legal.astro
 title: Privacy Policy
 description: What information the STRATLEARN learning platform collects, why, and who can see it.
-updated: November 29, 2026
+updated: December 6, 2026
 ---
 
 This policy explains what information the STRATLEARN learning platform at learn.stratlearn.co collects, why, and who can see it. It is run by STRATLEARN LLC.
@@ -60,13 +60,30 @@ Information is sent over encrypted connections and stored with access controls t
 
 ## Children
 
-The Service is not meant for children under 13, and we don't knowingly collect their information.
+The Service is not meant for children under 13, and we don't knowingly collect their information. If we learn we have, we delete it. Students 13 to 17 can use SAT and ACT prep with a parent's consent (below).
+
+<h2 id="students-under-18">Students under 18 (SAT and ACT prep)</h2>
+
+> **Draft for lawyer review.** This section covers STRATLEARN SAT & ACT Prep and is not final until reviewed by a lawyer.
+
+A parent or guardian buys SAT and ACT prep for their student and gives consent when they buy. We record that consent: the time, the parent's email, and the version of this policy. For these Family accounts:
+
+- **Only students 13 and older.** We ask for the student's birth year when the parent buys. If the student is under 13, we stop the purchase before any payment. If we later learn a student is under 13, we delete the account and refund the purchase. This keeps us outside the Children's Online Privacy Protection Act (COPPA).
+- **We collect as little as possible.** From the parent: name, email, and payment confirmation (card details go straight to our payment processor, Stripe; we never see or store full card numbers). From the student: first name, last initial (their sign-in name is made from these), birth year, an optional email, and their course progress, scores, time spent and certificates. We don't collect a student's phone number, address, photo, school or school ID.
+- **No selling, no sharing, no ads.** We never sell or share student information, never use it for advertising or to build profiles, and have no ad trackers on learning pages.
+- **No marketing to students.** Students only get sign-in and course emails. Receipts, renewal notices and any other messages go to the parent.
+- **Nothing public.** Students can't post public share cards for badges or ranks, have no public profile, can't send free-text messages to staff ("Ask a trainer" is off for Family accounts; questions go through the parent), and are never on a leaderboard outside their own family. Certificate check pages show only the student's first name and last initial.
+- **The parent is in control.** On the family page, the parent can see their student's progress and practice test scores, download all of the student's data, and delete the student's account at any time. Deleting removes it from the app right away and from any backups within 30 days. We keep only the payment record (amount and date), which tax law requires, with the student's details removed.
+- **How long we keep it.** While access is active, and for up to [2] years after it ends so a renewing student keeps their progress, unless the parent deletes it sooner.
+- **California and other state laws.** We do not sell or share personal information of anyone, and we never do so for consumers under 16 (California Consumer Privacy Act). Parents and students in California and other states with privacy laws can ask to see, correct or delete their information using [Contact us](/#contact) or the family page, and we won't treat them differently for asking. California students under 18 can ask us to remove anything they posted, though students can't post anything public on the Service.
+- **When a school buys (FERPA).** If a school or district buys test prep for its students, student records are education records under the Family Educational Rights and Privacy Act. We act as a "school official" under the school's direct control, use the records only to provide the Service to the school, don't re-disclose them, and return or delete them when the school asks or the contract ends. Parents of those students should make requests through the school.
 
 ## Service providers we use
 
 - **Supabase**: database, sign-in and file storage
 - **Vercel**: website hosting and scheduled jobs
 - **Resend**: sending sign-in links, reminders and reports by email
+- **Stripe**: card payments for family purchases (we never see full card numbers)
 - **Anthropic (Claude)**: AI help drafting custom courses from employer materials, only when an employer orders custom content
 
 ## Changes and contact
