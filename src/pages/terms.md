@@ -2,7 +2,7 @@
 layout: ../layouts/Legal.astro
 title: Terms of Service
 description: The terms that cover use of the STRATLEARN learning platform.
-updated: November 29, 2026
+updated: December 6, 2026
 ---
 
 These terms cover your use of the STRATLEARN learning platform at learn.stratlearn.co (the "Service"), run by STRATLEARN LLC ("STRATLEARN", "we", "us"). By signing in or using the Service you agree to them. If your employer signed a separate agreement with us, that agreement wins where the two differ.
@@ -12,7 +12,9 @@ These terms cover your use of the STRATLEARN learning platform at learn.stratlea
 - **Clients** are the businesses that buy the Service for their teams. Their **managers** use the manager console.
 - **Learners** are the workers a client adds so they can take training.
 
-Learners must be at least 13 years old. Learners under 18 use the Service only because their employer added them, and the employer is responsible for any consent their state requires.
+- **Families** are parents or guardians who buy STRATLEARN SAT & ACT Prep for a student. The parent is the buyer; the student is the learner. See [Students under 18](#students-under-18).
+
+Learners must be at least 13 years old. Learners under 18 who work for a client use the Service only because their employer added them, and the employer is responsible for any consent their state requires.
 
 ## Your account
 
@@ -51,9 +53,23 @@ Clients own the policies, documents, logos and learner information they add. The
 - The client owns its source materials and the content of its custom course that is specific to the client. STRATLEARN keeps its platform, characters (including Lottie and friends), artwork, templates and course designs, and licenses them to the client for use with its custom course.
 - We use the client's materials only to build that client's courses, and delete our working copies within 90 days after the client approves the course, unless the client asks us to keep them for updates.
 
+<h2 id="students-under-18">Students under 18 (SAT and ACT prep)</h2>
+
+> **Draft for lawyer review.** This section covers STRATLEARN SAT & ACT Prep and is not final until reviewed by a lawyer.
+
+- **Who can buy.** Only a parent or legal guardian who is 18 or older can buy SAT and ACT prep for a student. By buying, you confirm you are the student's parent or guardian, that the student is 13 or older, and that you give consent for them to use the Service under these terms and our [Privacy Policy](/privacy#students-under-18). We record that consent (the time, your email and the policy version).
+- **No students under 13.** We don't sell to or knowingly collect information from children under 13. If we learn that a student is under 13, we delete their account and refund the purchase.
+- **Your responsibilities.** You are responsible for your student's use of the Service and for keeping their sign-in link, QR code and PIN private. Your student must follow the acceptable use rules above.
+- **What you get.** Access to the paths you bought (SAT, ACT or both) for one year from purchase, for one student. Access can't be moved to another student. Renewing before the year ends adds a year on top. Purchases are one-time payments and never renew automatically.
+- **Refunds.** If you're not happy, ask within [7] days of purchase for a full refund. After that, purchases aren't refundable, except where the law requires. A refund ends the access it paid for; your student's records stay until you delete them.
+- **Giving back.** STRATLEARN gives 10% of proceeds (the amount paid, less refunds) from every SAT and ACT prep purchase to Students Without Limits (swolremote.org). This is STRATLEARN's gift, not a donation by you, so it isn't tax-deductible for you. [Confirm with the charity and a lawyer before launch: written agreement and any state registration.]
+- **Your controls.** On your family page you can see your student's progress, download their data, and delete their account at any time.
+- **Not affiliated.** SAT is a trademark of the College Board and ACT is a trademark of ACT, Inc. Neither is affiliated with or endorses STRATLEARN. Practice questions are our own, and score estimates are estimates, not a promise of any score on the real test.
+- **Schools and tutoring centers** that buy test prep for their students sign a separate order form. When a school buys, it controls the student records and is responsible for any parent consent the law requires (see the Privacy Policy, including FERPA).
+
 ## Fees
 
-Clients pay the fees in their order form or plan. Unless the order form says otherwise, fees are billed ahead of time, are not refundable for a term already started, and may change at renewal with 30 days' notice. Seats can be moved from someone who left to someone new.
+Families pay the price shown at checkout (see [Students under 18](#students-under-18)). Clients pay the fees in their order form or plan. Unless the order form says otherwise, fees are billed ahead of time, are not refundable for a term already started, and may change at renewal with 30 days' notice. Seats can be moved from someone who left to someone new.
 
 ## Availability and changes
 
