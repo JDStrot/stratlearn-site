@@ -23,7 +23,7 @@ const paths = [
       'Digital SAT math, grammar and reading lessons',
       'Desmos calculator tips that save time',
       '2 full adaptive practice tests',
-      'A score estimate on the 1600 scale',
+      'Practice score estimates on the 400-1600 scale. Not official scores.',
     ],
     art: { src: '/test-prep/prep-sat-practice-test-1.jpg', alt: 'SAT Practice Test 1 course art' },
   },
@@ -36,7 +36,7 @@ const paths = [
       'Math, English, reading, Science and essay lessons',
       'Extra ACT math: logs, matrices, unit circle',
       '2 full practice tests',
-      'Section scores from 1 to 36, plus a composite',
+      'Practice score estimates on the 1-36 scale, with a composite. Not official scores.',
     ],
     art: { src: '/test-prep/prep-act-practice-test-1.jpg', alt: 'ACT Practice Test 1 course art' },
   },
@@ -85,7 +85,7 @@ const faq = [
 ---
 <Base
   title="SAT & ACT Prep"
-  description="STRATLEARN SAT & ACT Prep: self-paced lessons, 4 full practice tests, score estimates, and lessons picked for each student's weakest skills. One year of access for $99, or $149 for both."
+  description="STRATLEARN SAT & ACT Prep: self-paced lessons, 4 full practice tests, practice score estimates, and lessons picked for each student's weakest skills. One year of access for $99, or $149 for both."
   image="/test-prep/prep-sat-practice-test-1.jpg"
 >
   <Header cta="/#contact" />
@@ -97,7 +97,7 @@ const faq = [
           <span class="eyebrow">STRATLEARN SAT &amp; ACT Prep</span>
           <h1>SAT &amp; ACT Prep, built to actually <em>stick</em>.</h1>
           <p class="tp-sub">
-            Self-paced lessons, 4 full practice tests, score estimates, and lessons picked for each student's weakest skills.
+            Self-paced lessons, 4 full practice tests, practice score estimates, and lessons picked for each student's weakest skills.
           </p>
           <div class="tp-ctas">
             <a href="#pricing" class="btn btn-primary">Buy for my student</a>
@@ -114,7 +114,7 @@ const faq = [
       <div class="wrap">
         <ul class="tp-proof" aria-label="At a glance">
           <li><strong>4</strong><span>full practice tests</span></li>
-          <li><strong>1600 · 36</strong><span>SAT and ACT score estimates</span></li>
+          <li><strong><span class="nw">400-1600 ·</span> <span class="nw">1-36</span></strong><span>Practice score estimates. Not official scores.</span></li>
           <li><strong>13-15</strong><span>hours per path, at their own pace</span></li>
           <li><strong>1 year</strong><span>of access per student</span></li>
         </ul>
@@ -143,6 +143,7 @@ const faq = [
             </article>
           ))}
         </div>
+        <p class="tp-note">Practice score estimates on the 400-1600 (SAT) and 1-36 (ACT) scales. Not official scores.</p>
         <p class="tp-note">Not sure which test? Both paths start with a short "SAT or ACT?" lesson, or get both and decide later.</p>
       </div>
     </section>
@@ -289,6 +290,7 @@ const faq = [
   .tp-proof li { display: grid; gap: .2rem; }
   .tp-proof strong { font-family: var(--serif); font-weight: 400; font-size: 2.2rem; line-height: 1; color: #fff; }
   .tp-proof span { font-size: .9rem; color: var(--lilac); }
+  .tp-proof strong .nw { font-size: inherit; color: inherit; white-space: nowrap; }
 
   /* Section heads */
   .tp-head { max-width: 44rem; margin-bottom: 2.2rem; }
