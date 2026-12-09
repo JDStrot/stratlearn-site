@@ -167,7 +167,7 @@ const ext2 = secondCta.external ? { target: '_blank', rel: 'noopener' } : {};
       {courses.map((c) => (
         <li class="course-card">
           <div class="course-art">
-            <img src={c.image.src} alt={c.image.alt} width="800" height="410" loading="lazy" />
+            <img src={c.image.src} alt={c.image.alt} width="944" height="590" loading="lazy" />
             {(c.free || c.sample) && <span class="free-tag">{c.free ? 'Free preview' : 'Free sample'}</span>}
           </div>
           <div class="course-body">
@@ -352,9 +352,9 @@ const ext2 = secondCta.external ? { target: '_blank', rel: 'noopener' } : {};
   .course-row { list-style: none; margin: 0; padding: 0 16px 1rem; display: grid; grid-auto-flow: column; grid-auto-columns: 82%; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 16px; -webkit-overflow-scrolling: touch; }
   .course-card { scroll-snap-align: start; background: #fff; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; }
   .course-art { position: relative; }
-  .course-art img { width: 100%; aspect-ratio: 800 / 410; object-fit: cover; }
-  .free-tag { position: absolute; top: 12px; left: 12px; background: var(--plum); color: #fff; font-family: var(--caps); font-weight: 600; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; padding: .45rem .7rem .35rem; border-radius: 999px; }
-  .course-body { padding: 1.3rem 1.4rem 1.5rem; display: flex; flex-direction: column; gap: .4rem; flex: 1; }
+  .course-art img { width: 100%; aspect-ratio: 944 / 590; object-fit: cover; }
+  .free-tag { position: absolute; bottom: 0; left: 1.4rem; transform: translateY(50%); box-shadow: 0 0 0 3px #fff; background: var(--plum); color: #fff; font-family: var(--caps); font-weight: 600; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; padding: .45rem .7rem .35rem; border-radius: 999px; }
+  .course-body { padding: 1.7rem 1.4rem 1.5rem; display: flex; flex-direction: column; gap: .4rem; flex: 1; }
   .course-meta { font-family: var(--caps); font-weight: 600; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--violet); }
   .course-body h3 { font-size: 1.45rem; }
   .course-body p { color: var(--muted); font-size: .96rem; margin: 0; flex: 1; }
