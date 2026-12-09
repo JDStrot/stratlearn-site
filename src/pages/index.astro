@@ -29,8 +29,8 @@ const services = [
     icon: '/icons/icon-workshops.svg',
     title: 'Workshops & Team Building',
     body: 'Hands-on workshops and team events, Pilates included.',
-    href: '/pilates-daddy',
-    cta: 'See events',
+    href: '#contact',
+    cta: 'Plan an event',
   },
 ];
 
@@ -79,17 +79,25 @@ const topics = ['Fractional L&D Consultant', 'Lottie Courses', 'Custom eLearning
 
     <LottieCourses variant="home" />
 
-    <section class="section pd-teaser">
-      <div class="wrap pd-grid">
-        <img src="/pilates-daddy/shirt.jpg" alt="Pilates Daddy logo on Jesse's shirt, framed by a Pilates ring" width="1400" height="803" class="pd-logo" loading="lazy" />
+    <section id="test-prep" class="section tp-teaser">
+      <div class="wrap tp-grid">
+        <div class="tp-art">
+          <img src="/test-prep/prep-sat-practice-test-1.jpg" alt="SAT Practice Test 1 course art" width="984" height="616" loading="lazy" />
+          <img src="/test-prep/prep-act-practice-test-1.jpg" alt="ACT Practice Test 1 course art" width="984" height="616" loading="lazy" />
+        </div>
         <div>
-          <span class="eyebrow">Workshops &amp; Events</span>
-          <h2>Team building, with a little more core.</h2>
+          <span class="eyebrow">For families</span>
+          <h2>SAT &amp; ACT Prep, built to actually stick.</h2>
           <p>
-            Pilates Daddy brings high-energy Pilates sessions to your offsite, wellness day or team event. Every level
-            welcome, good music guaranteed.
+            Game-style lessons and full practice tests for the Digital SAT and the ACT, for students 13 and older.
+            Practice score estimates on the <span class="nw">400–1600</span> (SAT) and <span class="nw">1–36</span> (ACT) scales. Not official scores.
           </p>
-          <a href="/pilates-daddy" class="btn btn-ghost">Meet Pilates Daddy</a>
+          <ul class="tp-prices" aria-label="Prices">
+            <li><strong>$99</strong> SAT or ACT</li>
+            <li><strong>$149</strong> both</li>
+            <li>One-time · 1 year of access</li>
+          </ul>
+          <a href="/test-prep" class="btn btn-primary">See SAT &amp; ACT Prep</a>
         </div>
       </div>
     </section>
@@ -113,7 +121,7 @@ const topics = ['Fractional L&D Consultant', 'Lottie Courses', 'Custom eLearning
             sticky training, so what your team learns doesn't go in one ear and out the other.
           </p>
           <p>
-            Outside the boardroom, Jesse teaches Pilates and Sculpt classes in San Diego as Pilates Daddy.
+            Outside the boardroom, Jesse teaches Pilates and Sculpt classes in San Diego as <a class="quiet-link" href="/pilates-daddy">Pilates Daddy</a>.
           </p>
           <ul class="badges" aria-label="Recognition">
             <li>Stevie Award, Gold · 2024</li>
@@ -202,9 +210,17 @@ const topics = ['Fractional L&D Consultant', 'Lottie Courses', 'Custom eLearning
   .headshot { margin-top: 2rem; border-radius: 20px; aspect-ratio: 1 / 1; object-fit: cover; width: 100%; max-width: 360px; box-shadow: 0 30px 60px -30px rgba(64,2,101,.45); }
   .badges { list-style: none; padding: 0; margin: 1.6rem 0 0; display: flex; flex-wrap: wrap; gap: .6rem; }
   .badges li { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; color: var(--plum); background: #fff; border: 1px solid var(--lilac); padding: .55rem .9rem .45rem; border-radius: 999px; }
-  .pd-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 4rem; align-items: center; }
-  .pd-logo { width: 100%; border-radius: 22px; box-shadow: 0 30px 60px -30px rgba(64,2,101,.5); }
-  .pd-teaser p { color: var(--muted); font-size: 1.15rem; margin: 1.2rem 0 2rem; }
+  .quiet-link { color: inherit; text-decoration: none; }
+  .quiet-link:hover, .quiet-link:focus-visible { color: var(--violet); text-decoration: underline; text-underline-offset: 3px; }
+  .nw { white-space: nowrap; }
+  .tp-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 4rem; align-items: center; }
+  .tp-art { display: grid; gap: 1rem; }
+  .tp-art img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 30px 60px -30px rgba(64,2,101,.5); }
+  .tp-art img:nth-child(2) { width: 88%; margin: -3.5rem 0 0 auto; position: relative; }
+  .tp-teaser p { color: var(--muted); font-size: 1.15rem; margin: 1.2rem 0 1.2rem; }
+  .tp-prices { list-style: none; padding: 0; margin: 0 0 1.8rem; display: flex; flex-wrap: wrap; gap: .6rem; }
+  .tp-prices li { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; color: var(--plum); background: var(--mist); padding: .55rem .9rem .45rem; border-radius: 999px; }
+  .tp-prices strong { font-size: .9rem; letter-spacing: .04em; margin-right: .25rem; }
 
   .contact { background: linear-gradient(135deg, var(--plum), #2a0143 70%); color: #efe7ff; }
   .contact h2 { color: #fff; margin-bottom: 1.2rem; }
@@ -214,7 +230,7 @@ const topics = ['Fractional L&D Consultant', 'Lottie Courses', 'Custom eLearning
   .contact-copy .btn { margin-top: 1rem; }
 
   @media (max-width: 960px) {
-    .split, .contact-grid, .pd-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .split, .contact-grid, .tp-grid { grid-template-columns: 1fr; gap: 2.5rem; }
     .cards { grid-template-columns: 1fr; max-width: 560px; gap: .75rem; }
   }
   @media (max-width: 640px) {
