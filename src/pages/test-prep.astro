@@ -81,6 +81,20 @@ const faq = [
     a: "We collect as little as we can: a first name, last initial, birth year and an optional email. No ads, no trackers, and we never sell or share student data. You can download or delete your student's data from your family page.",
     link: { href: '/privacy#students-under-18', label: 'Students under 18 in our Privacy Policy' },
   },
+  {
+    q: 'Who is Students Without Limits?',
+    a: 'Students Without Limits is a 501(c)(3) nonprofit in San Diego. It gives legal, mental health and education support to underserved immigrant and minority teens, many of whom will be the first in their family to go to college.',
+    link: { href: 'https://studentswithoutlimits.org', label: 'Visit studentswithoutlimits.org', external: true },
+  },
+  {
+    q: 'How much of my purchase goes to the nonprofit, and when?',
+    a: 'STRATLEARN gives 10% of what you pay (less any refunds) from every SAT and ACT prep purchase to Students Without Limits. We send it within 90 days of your purchase.',
+  },
+  {
+    q: 'Is my purchase tax-deductible?',
+    a: "No. The 10% is STRATLEARN's gift to Students Without Limits, not a donation by you, so it isn't tax-deductible for you. If you'd like to give on your own, you can donate to them directly.",
+    link: { href: 'https://studentswithoutlimits.org', label: 'Learn more about Students Without Limits', external: true },
+  },
 ];
 ---
 <Base
@@ -173,7 +187,7 @@ const faq = [
           </fieldset>
           <button type="submit" class="btn btn-primary tp-buy-btn">Buy for my student</button>
           <p class="tp-small">Secure checkout by Stripe: card, Apple Pay or Google Pay. All sales are final. Adding a second student later? Same prices, from your family page.</p>
-          <p class="tp-small">♥ 10% of proceeds goes to <a href="https://swolremote.org" target="_blank" rel="noopener">Students Without Limits</a>.</p>
+          <p class="tp-small">♥ 10% of proceeds goes to <a href="https://studentswithoutlimits.org" target="_blank" rel="noopener">Students Without Limits</a>.</p>
         </form>
       </div>
     </section>
@@ -226,7 +240,7 @@ const faq = [
           {faq.map((f) => (
             <details>
               <summary>{f.q}</summary>
-              <p>{f.a} {f.link && <a href={f.link.href}>{f.link.label}</a>}</p>
+              <p>{f.a} {f.link && (f.link.external ? <a href={f.link.href} target="_blank" rel="noopener">{f.link.label}</a> : <a href={f.link.href}>{f.link.label}</a>)}</p>
             </details>
           ))}
         </div>
