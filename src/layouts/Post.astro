@@ -26,7 +26,7 @@ const ctas = post.audience === 'teams'
       secondary: { label: 'Buy for my student', href: '/test-prep#pricing', external: false },
     };
 ---
-<Base title={post.title} description={post.description}>
+<Base title={post.title} description={post.description} image={`/insights/${post.slug}.jpg`}>
   <Header cta={post.audience === 'teams' ? '/courses#contact' : '/test-prep#pricing'} />
   <main id="main" class="post">
     <header class="post-hero">
@@ -42,6 +42,9 @@ const ctas = post.audience === 'teams'
           <strong>{post.hook.stat}</strong>
           <p>{post.hook.text} <a href={post.hook.source.href} target="_blank" rel="noopener">{post.hook.source.label}</a></p>
         </aside>
+      </div>
+      <div class="wrap art-wrap">
+        <img class="art" src={`/insights/${post.slug}.jpg`} alt={post.art} width="1600" height="700" />
       </div>
     </header>
 
@@ -99,6 +102,8 @@ const ctas = post.audience === 'teams'
   @media (max-width: 560px) { .hook { grid-template-columns: 1fr; gap: .5rem; } }
   .hook a { display: block; font-size: .82rem; color: var(--muted); margin-top: .35rem; }
 
+  .art-wrap { max-width: 1000px; margin-top: 2rem; }
+  .art { width: 100%; border-radius: 24px; box-shadow: 0 30px 60px -40px rgba(64,2,101,.45); }
   .prose { padding-top: 2.2rem; padding-bottom: 3rem; }
   .prose :global(h2) { font-size: clamp(1.9rem, 3.6vw, 2.4rem); margin: 2.6rem 0 1rem; }
   .prose :global(h3) { font-size: 1.45rem; margin: 1.8rem 0 .6rem; }
