@@ -9,7 +9,7 @@
 // - Test prep: "Practice score estimates ... Not official scores." Speak to parents, never market to students.
 // - Every number has a linked source. Vendor surveys are named as vendor research.
 
-export type Audience = 'teams' | 'families';
+export type Audience = 'teams' | 'students';
 
 export interface Source { label: string; href: string; note?: string }
 
@@ -28,8 +28,8 @@ export interface Post {
 }
 
 export const AUDIENCES: Record<Audience, { label: string; eyebrow: string }> = {
-  teams: { label: 'For teams', eyebrow: 'Frontline training' },
-  families: { label: 'For families', eyebrow: 'SAT & ACT Prep' },
+  teams: { label: 'Training for Teams', eyebrow: 'Frontline training' },
+  students: { label: 'Studying for Students', eyebrow: 'SAT & ACT Prep' },
 };
 
 export const posts: Post[] = [
@@ -48,7 +48,7 @@ export const posts: Post[] = [
       source: { label: 'Training magazine, 2025 Training Industry Report', href: 'https://trainingmag.com/2025-training-industry-report' },
     },
     jesse:
-      "The fastest way to waste a training budget is to build from scratch what already exists, and the second fastest is to buy a library nobody finishes. I've spent my career designing training for people who don't sit at desks. My advice: buy the common topics, build what makes you different, and keep every course short enough to finish on a break.",
+      "The fastest way to waste a training budget is to build from scratch what already exists, and the second fastest is to buy a library nobody finishes. I've spent my career designing training for people who don't sit at desks. My advice: buy the common topics, build what makes you different, and keep every course short enough to fit into the workday.",
     sources: [
       { label: 'Training magazine, 2025 Training Industry Report', href: 'https://trainingmag.com/2025-training-industry-report', note: 'U.S. organizations with 100+ employees, surveyed April to July 2025' },
       { label: 'Kahoot!, 360 Frontline Workers Report (Sept 30, 2026)', href: 'https://kahoot.com/blog/2026/09/30/report-more-than-half-of-frontline-workers-asked-to-perform-tasks-without-training/', note: 'Vendor survey of 4,000 frontline workers in the US and UK' },
@@ -61,7 +61,7 @@ export const posts: Post[] = [
     description:
       'Both tests changed recently. A side-by-side guide for parents to the 2027 SAT and ACT: length, sections, pacing, score scales and spring test dates, plus a simple way to pick one.',
     date: '2027-01-07',
-    audience: 'families',
+    audience: 'students',
     minutes: 7,
     pillar: true,
     hook: {

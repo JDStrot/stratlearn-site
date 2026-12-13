@@ -15,7 +15,7 @@ import { livePosts, AUDIENCES, formatDate, isScheduled } from '../../data/insigh
         <div class="filters" role="group" aria-label="Filter posts">
           <button type="button" data-f="all" aria-pressed="true">All</button>
           <button type="button" data-f="teams" aria-pressed="false">{AUDIENCES.teams.label}</button>
-          <button type="button" data-f="families" aria-pressed="false">{AUDIENCES.families.label}</button>
+          <button type="button" data-f="students" aria-pressed="false">{AUDIENCES.students.label}</button>
         </div>
       </div>
     </header>
@@ -55,7 +55,7 @@ import { livePosts, AUDIENCES, formatDate, isScheduled } from '../../data/insigh
     history.replaceState(null, '', b.dataset.f === 'all' ? location.pathname : `?for=${b.dataset.f}`);
   }));
   const q = new URLSearchParams(location.search).get('for');
-  if (q === 'teams' || q === 'families') apply(q);
+  if (q === 'teams' || q === 'students') apply(q);
 </script>
 
 <style>
