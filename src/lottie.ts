@@ -165,29 +165,31 @@ export const faq = [
 export const closing = { headline: 'See it for yourself in six minutes.' };
 
 // Pricing. Annual billing only (Jesse, Dec 2, 2026). Founding prices are negotiated privately, never listed here.
+// Dec 13, 2026 (Jesse): path-based plans. Every plan = Core (compliance, safety, leadership) + 1 industry path.
+// No plan sells the full library. Small Team $890 up to 30 workers; Standard $29/worker for 31+; extra path $8/worker.
 export const pricing = {
   eyebrow: 'Pricing',
-  headline: 'Simple pricing. Spanish included.',
-  sub: 'Every course comes in English and Spanish at no extra cost, with pearl badges and certificates. Seats are reusable: when someone leaves, their seat moves to the new hire.',
+  headline: 'Pick your path. Simple pricing.',
+  sub: 'Every plan includes the Core courses for compliance, safety and leadership, plus one industry path: a full course pack, like Fitness and Gyms or Restaurants. Every course comes in English and Spanish, with pearl badges and certificates. Seats are reusable: when someone leaves, their seat moves to the new hire.',
   billingNote: 'All plans are billed yearly.',
   lead: {
-    name: 'Small Team', note: 'For small businesses, up to 25 workers',
+    name: 'Small Team', note: 'For small businesses, up to 30 workers',
     price: '$890', unit: 'per year, flat',
-    items: ['Everything in Pro', 'One flat price, no seat counting', 'Great for a single gym, café or shop'],
+    items: ['Core courses: compliance, safety and leadership', 'One industry path of your choice', 'One flat price, no seat counting', 'Great for a single gym, café or shop'],
   },
   plans: [
     {
-      name: 'Pro', price: '$49', unit: 'per worker per year', note: 'For 26 workers or more',
-      items: ['Every course and every pack', 'Role-based learning paths', 'Manager dashboard, reports and reminders', 'Upload your own policies'],
+      name: 'Standard', price: '$29', unit: 'per worker per year', note: 'For 31 workers or more',
+      items: ['Core courses: compliance, safety and leadership', 'One industry path of your choice', 'Manager dashboard, reports and reminders', 'Upload your own policies'],
     },
     {
-      name: 'Essentials', price: '$29', unit: 'per worker per year', note: 'For 26 workers or more',
-      items: ['Required training and core safety courses', 'Three course packs of your choice', 'Extra packs $10 per worker per year'],
+      name: 'Extra paths', price: '$8', unit: 'per worker per year, per path', note: 'For mixed teams, like a gym with a café',
+      items: ['Add another industry path to any plan', 'Role-based learning paths inside each one', 'Assign each path to the right team'],
     },
     {
       name: 'Enterprise', price: 'From $5,000', unit: 'per year', note: '250+ workers',
-      items: ['Everything in Pro', 'Fully custom training, built to your brand guidelines', 'Multi-year terms'],
+      items: ['Everything in Standard', 'Fully custom training, built to your brand guidelines', 'Multi-year terms'],
     },
   ],
-  extras: [] as string[],
+  extras: ['SCORM add-on: play the courses inside your own HR system or LMS. Same plan prices, plus a one-time $500 setup.'] as string[],
 };
