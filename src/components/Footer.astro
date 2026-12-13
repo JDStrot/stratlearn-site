@@ -1,5 +1,6 @@
 ---
 import { SITE } from '../site';
+import { livePosts } from '../data/insights';
 ---
 <footer class="footer">
   <div class="wrap footer-inner">
@@ -10,6 +11,7 @@ import { SITE } from '../site';
       <a href="/courses/packs">Course packs</a>
       <a href="/preview">Free course</a>
       <a href="/test-prep">SAT &amp; ACT Prep</a>
+      {livePosts.length > 0 && <a href="/insights">Insights</a>}
       <a href="https://learn.stratlearn.co">Log in</a>
       <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
     </nav>
