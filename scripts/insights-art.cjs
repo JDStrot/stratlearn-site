@@ -96,7 +96,7 @@ const scenes = {
       ${text(510, 230, 30, 'DIGITAL SAT', { fill: P.violet, font: caps, weight: 700, ls: 6 })}
       <rect x="220" y="430" width="230" height="110" rx="20" fill="${P.lilac}"/>${text(335, 495, 34, 'Module 1')}
       <rect x="570" y="300" width="230" height="240" rx="20" fill="${P.violet}"/>${text(685, 430, 34, 'Module 2', { fill: '#fff' })}
-      <path d="M470,470 C520,470 520,380 550,380" stroke="${P.plum}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M540,364 L560,380 L540,396" stroke="${P.plum}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+      <path d="M468,485 C515,485 503,380 542,380" stroke="${P.plum}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M536,364 L558,380 L536,396 Z" fill="${P.plum}" stroke="${P.plum}" stroke-width="4" stroke-linejoin="round"/>`,
   },
 };
 
