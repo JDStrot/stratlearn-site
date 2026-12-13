@@ -1,0 +1,128 @@
+---
+// One Insights post, built on the STRAT + CTA formula:
+// Stat hook · Trusted sources · Real scenario (in the body) · At-a-glance infographic (in the body)
+// · Take it from Jesse (credentials box) · two CTAs for the post's audience.
+import Base from './Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { AUDIENCES, formatDate, isScheduled, type Post } from '../data/insights';
+import { LINKS, mainCta } from '../lottie';
+
+interface Props { post: Post }
+const { post } = Astro.props;
+const aud = AUDIENCES[post.audience];
+
+const ctas = post.audience === 'teams'
+  ? {
+      headline: 'See what your crew would take.',
+      body: 'Every pack has a free sample course, no sign-up needed. Or book a 30-minute call with Jesse to pick packs and paths for your roles.',
+      primary: { label: mainCta.label, href: mainCta.href, external: false },
+      secondary: { label: 'Book a call', href: LINKS.call, external: true },
+    }
+  : {
+      headline: 'Try a lesson before you decide.',
+      body: 'Open a free SAT & ACT Prep lesson, no sign-up needed. When you are ready, one purchase gives your student a full year.',
+      primary: { label: 'Try a free lesson', href: '/samples/linear-equations-and-slope.html', external: false },
+      secondary: { label: 'Buy for my student', href: '/test-prep#pricing', external: false },
+    };
+---
+<Base title={post.title} description={post.description}>
+  <Header cta={post.audience === 'teams' ? '/courses#contact' : '/test-prep#pricing'} />
+  <main id="main" class="post">
+    <header class="post-hero">
+      <div class="wrap narrow">
+        <a class="crumb" href="/insights">Insights</a>
+        <span class="eyebrow">{aud.eyebrow}{post.pillar ? ' · Guide' : ''}</span>
+        <h1>{post.title}</h1>
+        <p class="meta">
+          {isScheduled(post) && <span class="sched">Scheduled</span>}
+          <span>{formatDate(post.date)}</span><span aria-hidden="true">·</span><span>{post.minutes} min read</span><span aria-hidden="true">·</span><span>By Jesse Stråt</span>
+        </p>
+        <aside class="hook" aria-label="Key number">
+          <strong>{post.hook.stat}</strong>
+          <p>{post.hook.text} <a href={post.hook.source.href} target="_blank" rel="noopener">{post.hook.source.label}</a></p>
+        </aside>
+      </div>
+    </header>
+
+    <article class="wrap narrow prose">
+      <slot />
+
+      <aside class="jesse" aria-label="About the author">
+        <img src="/photos/jesse-headshot-square.jpg" alt="Jesse Stråt" width="240" height="240" />
+        <div>
+          <span class="eyebrow">Take it from Jesse</span>
+          <p>{post.jesse}</p>
+          <ul class="awards" aria-label="Awards">
+            <li>Stevie® Gold, Learning &amp; Development Professional of the Year 2024</li>
+            <li>OnCon Icon Top 100 L&amp;D Professional, 2024–2026</li>
+            <li>San Diego Business Journal 40 Under 40, 2026</li>
+          </ul>
+        </div>
+      </aside>
+
+      <section class="sources" aria-labelledby="sources-h">
+        <h2 id="sources-h">Sources</h2>
+        <ol>
+          {post.sources.map((s) => (
+            <li><a href={s.href} target="_blank" rel="noopener">{s.label}</a>{s.note && <span>. {s.note}.</span>}</li>
+          ))}
+        </ol>
+      </section>
+    </article>
+
+    <section class="post-cta">
+      <div class="wrap narrow">
+        <h2>{ctas.headline}</h2>
+        <p>{ctas.body}</p>
+        <div class="post-cta-btns">
+          <a href={ctas.primary.href} class="btn btn-primary" target={ctas.primary.external ? '_blank' : undefined} rel={ctas.primary.external ? 'noopener' : undefined}>{ctas.primary.label}</a>
+          <a href={ctas.secondary.href} class="btn btn-ghost" target={ctas.secondary.external ? '_blank' : undefined} rel={ctas.secondary.external ? 'noopener' : undefined}>{ctas.secondary.label}</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Base>
+
+<style>
+  .narrow { max-width: 800px; }
+  .post-hero { background: linear-gradient(180deg, var(--mist), var(--paper)); padding: clamp(2.5rem, 6vw, 4.5rem) 0 2rem; }
+  .crumb { display: inline-block; font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: .72rem; color: var(--plum); text-decoration: none; margin-bottom: 1.4rem; }
+  .crumb::before { content: '← '; }
+  .post-hero h1 { font-size: clamp(2.3rem, 5vw, 3.7rem); }
+  .meta { display: flex; flex-wrap: wrap; gap: .5rem; color: var(--muted); font-size: .95rem; margin: 1.2rem 0 1.8rem; }
+  .sched { background: var(--plum); color: #fff; font-family: var(--caps); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; padding: .2rem .6rem .1rem; border-radius: 999px; }
+  .hook { display: grid; grid-template-columns: auto 1fr; gap: 1.2rem; align-items: center; background: #fff; border: 1px solid var(--line); border-left: 6px solid var(--violet); border-radius: var(--radius); padding: 1.2rem 1.4rem; }
+  .hook strong { font-family: var(--serif); font-weight: 400; font-size: clamp(2.8rem, 7vw, 3.8rem); color: var(--violet); line-height: 1; }
+  .hook p { margin: 0; font-size: 1.05rem; }
+  @media (max-width: 560px) { .hook { grid-template-columns: 1fr; gap: .5rem; } }
+  .hook a { display: block; font-size: .82rem; color: var(--muted); margin-top: .35rem; }
+
+  .prose { padding-top: 2.2rem; padding-bottom: 3rem; }
+  .prose :global(h2) { font-size: clamp(1.9rem, 3.6vw, 2.4rem); margin: 2.6rem 0 1rem; }
+  .prose :global(h3) { font-size: 1.45rem; margin: 1.8rem 0 .6rem; }
+  .prose :global(ul), .prose :global(ol) { padding-left: 1.3rem; margin: 0 0 1.2rem; }
+  .prose :global(li) { margin-bottom: .5rem; }
+  .prose :global(li::marker) { color: var(--violet); }
+  .prose :global(strong) { color: var(--plum); }
+  .prose :global(.scenario) { background: var(--mist); border-radius: var(--radius); padding: 1.2rem 1.4rem; margin: 0 0 1.4rem; font-size: 1.08rem; }
+  .prose :global(.scenario p:last-child) { margin: 0; }
+  .prose :global(sup a) { text-decoration: none; font-size: .75em; }
+
+  .jesse { display: grid; grid-template-columns: 96px 1fr; gap: 1.4rem; margin: 3rem 0 2rem; padding: 1.6rem; background: var(--mist); border-radius: 20px; }
+  .jesse img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; border: 3px solid #fff; }
+  .jesse .eyebrow { margin-bottom: .6rem; }
+  .jesse :global(p) { font-size: 1.05rem; }
+  .awards { list-style: none; padding: 0 !important; margin: 1rem 0 0 !important; display: grid; gap: .3rem; font-size: .88rem; color: var(--plum); }
+  .awards li { margin: 0 !important; padding-left: 1.4rem; position: relative; }
+  .awards li::before { content: '✦'; position: absolute; left: 0; color: var(--violet); }
+  @media (max-width: 560px) { .jesse { grid-template-columns: 1fr; } }
+
+  .sources h2 { font-size: 1.5rem !important; margin-top: 2rem !important; }
+  .sources ol { font-size: .9rem; color: var(--muted); }
+
+  .post-cta { background: var(--mist); padding: clamp(3rem, 7vw, 5rem) 0; text-align: center; }
+  .post-cta p { color: var(--muted); font-size: 1.1rem; max-width: 36rem; margin: 1rem auto 1.6rem; }
+  .post-cta-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; }
+</style>

@@ -1,0 +1,81 @@
+---
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import { livePosts, AUDIENCES, formatDate, isScheduled } from '../../data/insights';
+---
+<Base title="Insights" description="Guides, comparisons and research from STRATLEARN on frontline training, eLearning and SAT & ACT prep. Every number is sourced.">
+  <Header />
+  <main id="main" class="ins">
+    <header class="ins-hero">
+      <div class="wrap">
+        <span class="eyebrow">Insights</span>
+        <h1>Training that works, backed by the numbers.</h1>
+        <p>Guides and comparisons from Jesse Stråt and the STRATLEARN team. Every stat is sourced and linked.</p>
+        <div class="filters" role="group" aria-label="Filter posts">
+          <button type="button" data-f="all" aria-pressed="true">All</button>
+          <button type="button" data-f="teams" aria-pressed="false">{AUDIENCES.teams.label}</button>
+          <button type="button" data-f="families" aria-pressed="false">{AUDIENCES.families.label}</button>
+        </div>
+      </div>
+    </header>
+    <section class="wrap">
+      {livePosts.length === 0 && <p class="empty">New posts are on the way.</p>}
+      <ul class="cards">
+        {livePosts.map((p) => (
+          <li data-aud={p.audience}>
+            <a href={`/insights/${p.slug}`} class="card">
+              <div class="card-stat">
+                <b>{p.hook.stat}</b>
+                <span>{AUDIENCES[p.audience].eyebrow}</span>
+              </div>
+              <div class="card-body">
+                <span class="card-meta">{isScheduled(p) && <em>Scheduled · </em>}{formatDate(p.date)} · {p.minutes} min read</span>
+                <h2>{p.title}</h2>
+                <p>{p.description}</p>
+              </div>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </main>
+  <Footer />
+</Base>
+
+<script>
+  const btns = document.querySelectorAll<HTMLButtonElement>('.filters button');
+  const items = document.querySelectorAll<HTMLElement>('.cards li');
+  const apply = (f: string) => {
+    btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.f === f)));
+    items.forEach((li) => { li.hidden = f !== 'all' && li.dataset.aud !== f; });
+  };
+  btns.forEach((b) => b.addEventListener('click', () => {
+    apply(b.dataset.f!);
+    history.replaceState(null, '', b.dataset.f === 'all' ? location.pathname : `?for=${b.dataset.f}`);
+  }));
+  const q = new URLSearchParams(location.search).get('for');
+  if (q === 'teams' || q === 'families') apply(q);
+</script>
+
+<style>
+  .ins-hero { background: linear-gradient(180deg, var(--mist), var(--paper)); padding: clamp(3rem, 7vw, 5rem) 0 2.4rem; }
+  .ins-hero h1 { font-size: clamp(2.5rem, 5.4vw, 4rem); max-width: 16ch; }
+  .ins-hero p { color: var(--muted); font-size: 1.15rem; max-width: 40rem; margin: 1rem 0 1.6rem; }
+  .filters { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .filters button { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .1em; font-size: .75rem; padding: .65rem 1.1rem .55rem; border-radius: 999px; border: 1.5px solid var(--plum); color: var(--plum); background: transparent; cursor: pointer; }
+  .filters button[aria-pressed='true'], .filters button:hover { background: var(--plum); color: #fff; }
+  .cards { list-style: none; padding: 0; margin: 1rem 0 clamp(4rem, 9vw, 6rem); display: grid; gap: 1.2rem; }
+  .card { display: grid; grid-template-columns: 1fr; grid-template-rows: auto 1fr; text-decoration: none; color: inherit; background: #fff; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; transition: transform .15s, box-shadow .15s; height: 100%; }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 24px 50px -30px rgba(64,2,101,.4); }
+  .card-stat { background: var(--mist); padding: 1.4rem 1.6rem; display: flex; justify-content: space-between; align-items: end; gap: 1rem; }
+  .card-stat b { font-family: var(--serif); font-weight: 400; font-size: 3rem; line-height: 1; color: var(--violet); }
+  .card-stat span { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: .7rem; color: var(--plum); text-align: right; }
+  .card-body { padding: 1.4rem 1.6rem 1.6rem; }
+  .card-meta { font-size: .85rem; color: var(--muted); }
+  .card-meta em { font-style: normal; color: var(--violet); font-weight: 600; }
+  .card h2 { font-size: 1.7rem; margin: .4rem 0 .6rem; }
+  .card p { color: var(--muted); margin: 0; font-size: .98rem; }
+  .empty { color: var(--muted); padding: 2rem 0 5rem; }
+  @media (min-width: 800px) { .cards { grid-template-columns: repeat(2, 1fr); } }
+</style>

@@ -1,0 +1,15 @@
+---
+import Post from '../../layouts/Post.astro';
+import { livePosts } from '../../data/insights';
+
+// Post bodies: src/insights/<slug>.astro
+const bodies = import.meta.glob('../../insights/*.astro', { eager: true }) as Record<string, { default: any }>;
+
+export function getStaticPaths() {
+  return livePosts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const Body = bodies[`../../insights/${post.slug}.astro`].default;
+---
+<Post post={post}><Body /></Post>
