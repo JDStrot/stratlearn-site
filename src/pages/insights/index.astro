@@ -25,9 +25,10 @@ import { livePosts, AUDIENCES, formatDate, isScheduled } from '../../data/insigh
         {livePosts.map((p) => (
           <li data-aud={p.audience}>
             <a href={`/insights/${p.slug}`} class="card">
-              <div class="card-stat">
-                <b>{p.hook.stat}</b>
-                <span>{AUDIENCES[p.audience].eyebrow}</span>
+              <div class="card-art">
+                <img src={`/insights/${p.slug}.jpg`} alt={p.art} width="1600" height="700" loading="lazy" />
+                <span class="card-tag">{AUDIENCES[p.audience].eyebrow}</span>
+                <b class="card-num">{p.hook.stat}</b>
               </div>
               <div class="card-body">
                 <span class="card-meta">{isScheduled(p) && <em>Scheduled · </em>}{formatDate(p.date)} · {p.minutes} min read</span>
@@ -68,10 +69,11 @@ import { livePosts, AUDIENCES, formatDate, isScheduled } from '../../data/insigh
   .cards { list-style: none; padding: 0; margin: 1rem 0 clamp(4rem, 9vw, 6rem); display: grid; gap: 1.2rem; }
   .card { display: grid; grid-template-columns: 1fr; grid-template-rows: auto 1fr; text-decoration: none; color: inherit; background: #fff; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; transition: transform .15s, box-shadow .15s; height: 100%; }
   .card:hover { transform: translateY(-2px); box-shadow: 0 24px 50px -30px rgba(64,2,101,.4); }
-  .card-stat { background: var(--mist); padding: 1.4rem 1.6rem; display: flex; justify-content: space-between; align-items: end; gap: 1rem; }
-  .card-stat b { font-family: var(--serif); font-weight: 400; font-size: 3rem; line-height: 1; color: var(--violet); }
-  .card-stat span { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: .7rem; color: var(--plum); text-align: right; }
-  .card-body { padding: 1.4rem 1.6rem 1.6rem; }
+  .card-art { position: relative; background: var(--mist); }
+  .card-art img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; }
+  .card-tag { position: absolute; top: 1rem; left: 1rem; background: #fff; color: var(--plum); font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .66rem; padding: .4rem .7rem .3rem; border-radius: 999px; }
+  .card-num { position: absolute; bottom: -1.2rem; left: 1.6rem; background: var(--violet); color: #fff; font-family: var(--serif); font-weight: 400; font-size: 1.9rem; line-height: 1; padding: .45rem .8rem .35rem; border-radius: 14px; }
+  .card-body { padding: 2rem 1.6rem 1.6rem; }
   .card-meta { font-size: .85rem; color: var(--muted); }
   .card-meta em { font-style: normal; color: var(--violet); font-weight: 600; }
   .card h2 { font-size: 1.7rem; margin: .4rem 0 .6rem; }
