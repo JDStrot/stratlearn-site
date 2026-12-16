@@ -128,6 +128,29 @@ const topics = ['Pilates event', 'Wellness day', 'Private or small group session
       </div>
     </section>
 
+    <section id="original-34" class="section soft download">
+      <div class="wrap download-grid">
+        <a class="download-preview" href="/pilates-daddy/pilates-daddy-the-original-34.pdf" download aria-label="Download The Original 34 (PDF)">
+          <img src="/pilates-daddy/original-34-preview.jpg" alt="Preview of The Original 34: Joseph Pilates' 34 classical mat exercises with reps, level and a cue for each" width="935" height="1210" loading="lazy" />
+        </a>
+        <div>
+          <span class="eyebrow">Free download</span>
+          <h2>The <em>Original</em> 34.</h2>
+          <p class="download-copy">Joseph Pilates' classical mat order on one page, from The Hundred to The Push Up. Reps, level and a short cue for every exercise, so you can practice between classes.</p>
+          <ul class="ticks">
+            <li>All 34 classical mat exercises, in order</li>
+            <li>Beginner, intermediate and advanced marked</li>
+            <li>Print it and keep it by your mat</li>
+          </ul>
+          <a href="/pilates-daddy/pilates-daddy-the-original-34.pdf" class="btn btn-primary dl" download>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            Download the PDF
+          </a>
+          <p class="download-note">Free, no sign-up. PDF, 1 page.</p>
+        </div>
+      </div>
+    </section>
+
     <section id="book" class="section contact">
       <div class="wrap contact-grid">
         <div>
@@ -212,6 +235,15 @@ const topics = ['Pilates event', 'Wellness day', 'Private or small group session
   .price-extra strong { font-family: var(--caps); font-weight: 600; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--violet); }
   .price-extra span { color: var(--muted); }
   .price li::before { content: '✦'; position: absolute; left: 0; color: var(--violet); }
+  .download-grid { display: grid; grid-template-columns: minmax(0, 400px) 1fr; gap: 4rem; align-items: center; justify-content: center; }
+  .download-preview { display: block; border-radius: 14px; overflow: hidden; box-shadow: 0 40px 80px -40px rgba(64,2,101,.55); transform: rotate(-2deg); transition: transform .2s; background: #fff; }
+  .download-preview:hover { transform: rotate(0) translateY(-4px); }
+  .download-preview img { display: block; width: 100%; height: auto; }
+  .download h2 em { font-style: italic; color: var(--violet); }
+  .download-copy { color: var(--muted); font-size: 1.15rem; margin: 1.2rem 0 0; max-width: 34rem; }
+  .download .ticks { margin: 1.4rem 0 1.8rem; }
+  .dl { gap: .6rem; }
+  .download-note { color: var(--muted); font-size: .9rem; margin: .8rem 0 0; }
   .contact-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 4rem; align-items: start; }
 
   .mvv { margin-top: clamp(2.5rem, 5vw, 3.5rem); display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
@@ -229,7 +261,8 @@ const topics = ['Pilates event', 'Wellness day', 'Private or small group session
   }
   @media (max-width: 960px) {
     .offers, .mvv { grid-template-columns: 1fr; gap: .9rem; }
-    .why, .contact-grid, .media-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .why, .contact-grid, .media-grid, .download-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .download-preview { max-width: 340px; margin: 0 auto; width: 100%; }
     .video-wrap, .ring { max-width: 380px; margin: 0 auto; width: 100%; }
   }
 </style>
