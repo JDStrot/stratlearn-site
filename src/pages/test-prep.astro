@@ -8,7 +8,6 @@ import { SITE } from '../site';
 
 const BUY = 'https://learn.stratlearn.co/family/buy';
 const FREE_LESSON = '/samples/linear-equations-and-slope.html';
-const HOURS = "about 18–21 hours, including 4 practice tests";
 
 // Course counts come from the LMS pack "test-prep-sat-act" (courses/catalog.json):
 // SAT = everything except the ACT-only courses; ACT = everything except the SAT-only ones.
@@ -18,7 +17,7 @@ const paths = [
     id: 'sat',
     name: 'SAT Path',
     courses: 41,
-    lead: 'For the Digital SAT.',
+    price: '$149',
     items: [
       'Digital SAT math, grammar and reading lessons',
       'Desmos calculator tips that save time',
@@ -31,7 +30,7 @@ const paths = [
     id: 'act',
     name: 'ACT Path',
     courses: 49,
-    lead: 'For the ACT.',
+    price: '$149',
     items: [
       'Math, English, reading, Science and essay lessons',
       'Extra ACT math: logs, matrices, unit circle',
@@ -42,14 +41,8 @@ const paths = [
   },
 ];
 
-const plans = [
-  { id: 'sat', name: 'SAT', price: '$149', note: 'One path' },
-  { id: 'act', name: 'ACT', price: '$149', note: 'One path' },
-  { id: 'both', name: 'SAT + ACT', price: '$249', note: 'Not sure which test? Get both.', flag: 'Best value' },
-];
-
 const steps = [
-  { title: 'Pick a test', body: 'SAT, ACT or both, then tap "Buy for my student".' },
+  { title: 'Pick a test', body: 'SAT, ACT or both, then tap the buy button.' },
   { title: 'One short form', body: "Your name and email, your student's first name, last initial and birth year, plus their email if they have one." },
   { title: 'Pay securely', body: 'Stripe checkout with card, Apple Pay or Google Pay. No account needed first.' },
   { title: 'Start right away', body: 'Your student gets a sign-in link by email, or you get a QR code and PIN to hand them.' },
@@ -82,18 +75,9 @@ const faq = [
     link: { href: '/privacy#students-under-18', label: 'Students under 18 in our Privacy Policy' },
   },
   {
-    q: 'Who is Students Without Limits?',
-    a: 'Students Without Limits is a 501(c)(3) nonprofit in San Diego. It gives legal, mental health and education support to underserved immigrant and minority teens, many of whom will be the first in their family to go to college.',
+    q: 'How does my purchase help Students Without Limits?',
+    a: "Students Without Limits is a 501(c)(3) nonprofit in San Diego that gives legal, mental health and education support to underserved immigrant and minority teens. STRATLEARN gives them 10% of what you pay (less any refunds), within 90 days of your purchase. It's our gift, not a donation by you, so it isn't tax-deductible for you.",
     link: { href: 'https://studentswithoutlimits.org', label: 'Visit studentswithoutlimits.org', external: true },
-  },
-  {
-    q: 'How much of my purchase goes to the nonprofit, and when?',
-    a: 'STRATLEARN gives 10% of what you pay (less any refunds) from every SAT and ACT prep purchase to Students Without Limits. We send it within 90 days of your purchase.',
-  },
-  {
-    q: 'Is my purchase tax-deductible?',
-    a: "No. The 10% is STRATLEARN's gift to Students Without Limits, not a donation by you, so it isn't tax-deductible for you. If you'd like to give on your own, you can donate to them directly.",
-    link: { href: 'https://studentswithoutlimits.org', label: 'Learn more about Students Without Limits', external: true },
   },
 ];
 ---
@@ -135,60 +119,55 @@ const faq = [
       </div>
     </section>
 
-    <!-- Paths -->
-    <section id="paths" class="section soft">
+    <!-- Free lesson -->
+    <section id="free-lesson" class="section soft">
+      <div class="wrap tp-free">
+        <figure class="phone small">
+          <img src="/test-prep/lesson-start.jpg" alt="Start screen of the free Linear Equations and Slope lesson" width="520" height="1125" loading="lazy" />
+        </figure>
+        <div>
+          <span class="eyebrow">Free lesson</span>
+          <h2>Try one before you buy.</h2>
+          <p class="tp-free-p">
+            <strong>Linear Equations and Slope</strong> is the most tested idea on SAT and ACT math. Five short lessons and a
+            final check, about 12 minutes. No sign-up, works on any phone.
+          </p>
+          <a href={FREE_LESSON} class="btn btn-primary">Try a free lesson</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Choose and buy: one choice, with the price on it -->
+    <section id="pricing" class="section">
       <div class="wrap">
         <div class="tp-head">
-          <span class="eyebrow">Two paths</span>
+          <span class="eyebrow">Choose and buy</span>
           <h2>Pick the test. We'll cover the rest.</h2>
-          <p>Each path has short lessons with practice questions and full practice tests. After each test, a "Study next" list points your student to the courses for their weakest skills.</p>
+          <p>One year of access for one student. It's a one-time purchase, not a membership. After each practice test, a "Study next" list points your student to the courses for their weakest skills.</p>
         </div>
         <div class="tp-paths">
           {paths.map((p) => (
             <article class="tp-path">
               <img src={p.art.src} alt={p.art.alt} width="944" height="590" loading="lazy" />
               <div class="tp-path-body">
-                <h3>{p.name}</h3>
-                <p class="tp-meta">{p.courses} courses · {HOURS}</p>
-                <p class="tp-lead">{p.lead}</p>
+                <div class="tp-path-top"><h3>{p.name}</h3><strong>{p.price}</strong></div>
+                <p class="tp-meta">{p.courses} courses</p>
                 <ul class="tick">{p.items.map((i) => <li>{i}</li>)}</ul>
-                <a href={`${BUY}?plan=${p.id}`} class="btn btn-ghost" data-pick={p.id}>Choose {p.id.toUpperCase()}</a>
+                <a href={`${BUY}?plan=${p.id}`} class="btn btn-ghost">Buy {p.id.toUpperCase()} for my student</a>
               </div>
             </article>
           ))}
-        </div>
-        <p class="tp-note">Practice score estimates on the 400–1600 (SAT) and 1–36 (ACT) scales. Not official scores.</p>
-        <p class="tp-note">Not sure which test? Both paths start with a short "SAT or ACT?" lesson, or get both and decide later.</p>
-      </div>
-    </section>
-
-    <!-- Pricing -->
-    <section id="pricing" class="section">
-      <div class="wrap">
-        <div class="tp-head">
-          <span class="eyebrow">Pricing</span>
-          <h2>One price. A full year.</h2>
-          <p>One-year access per student. A one-time purchase, not a membership: no recurring fees, nothing charged automatically.</p>
-        </div>
-        <form class="tp-buy" action={BUY} method="get">
-          <fieldset>
-            <legend class="sr-only">Which test?</legend>
-            <div class="tp-plans">
-              {plans.map((p) => (
-                <label class={`tp-plan ${p.flag ? 'is-featured' : ''}`}>
-                  <input type="radio" name="plan" value={p.id} checked={p.id === 'both'} />
-                  {p.flag && <span class="tp-flag">{p.flag}</span>}
-                  <span class="tp-plan-name">{p.name}</span>
-                  <span class="tp-price"><strong>{p.price}</strong><span>/ student / year</span></span>
-                  <span class="tp-plan-note">{p.note}</span>
-                </label>
-              ))}
+          <article class="tp-both">
+            <div>
+              <span class="tp-flag">Best value</span>
+              <div class="tp-path-top"><h3>SAT + ACT</h3><strong>$249</strong></div>
+              <p>Not sure which test? Get both. Each path starts with a short "SAT or ACT?" lesson.</p>
             </div>
-          </fieldset>
-          <button type="submit" class="btn btn-primary tp-buy-btn">Buy for my student</button>
-          <p class="tp-small">Secure checkout by Stripe: card, Apple Pay or Google Pay. All sales are final. Adding a second student later? Same prices, from your family page.</p>
-          <p class="tp-small">♥ 10% of proceeds goes to <a href="https://studentswithoutlimits.org" target="_blank" rel="noopener">Students Without Limits</a>.</p>
-        </form>
+            <a href={`${BUY}?plan=both`} class="btn btn-primary">Buy both for my student</a>
+          </article>
+        </div>
+        <p class="tp-small">Secure checkout by Stripe: card, Apple Pay or Google Pay. All sales are final. Same prices if you add a second student later.</p>
+        <p class="tp-small">♥ 10% of proceeds goes to <a href="https://studentswithoutlimits.org" target="_blank" rel="noopener">Students Without Limits</a>.</p>
       </div>
     </section>
 
@@ -207,24 +186,6 @@ const faq = [
           ))}
         </ol>
         <p class="tp-how-note">Then you get a receipt by email and a simple family page to follow progress: courses finished and practice test scores.</p>
-      </div>
-    </section>
-
-    <!-- Free lesson -->
-    <section id="free-lesson" class="section soft">
-      <div class="wrap tp-free">
-        <figure class="phone small">
-          <img src="/test-prep/lesson-start.jpg" alt="Start screen of the free Linear Equations and Slope lesson" width="520" height="1125" loading="lazy" />
-        </figure>
-        <div>
-          <span class="eyebrow">Free lesson</span>
-          <h2>Try one before you buy.</h2>
-          <p class="tp-free-p">
-            <strong>Linear Equations and Slope</strong> is the most tested idea on SAT and ACT math. Five short lessons and a
-            final check, about 12 minutes. No sign-up, works on any phone.
-          </p>
-          <a href={FREE_LESSON} class="btn btn-primary">Try a free lesson</a>
-        </div>
       </div>
     </section>
 
@@ -252,7 +213,6 @@ const faq = [
         <h2>Give them a plan that sticks.</h2>
         <div class="tp-ctas center">
           <a href="#pricing" class="btn btn-light">Buy for my student</a>
-          <a href={FREE_LESSON} class="btn btn-ghost-light">Try a free lesson</a>
         </div>
         <p class="tp-fine">
           SAT is a trademark of the College Board and ACT is a trademark of ACT, Inc. Neither is affiliated with or endorses
@@ -264,24 +224,9 @@ const faq = [
   <Footer />
 </Base>
 
-<script>
-  // "Choose SAT / ACT" on a path card picks that plan in Pricing and scrolls there (no JS: it links to the order page).
-  document.querySelectorAll<HTMLAnchorElement>('[data-pick]').forEach((a) => {
-    a.addEventListener('click', (e) => {
-      const radio = document.querySelector<HTMLInputElement>(`input[name="plan"][value="${a.dataset.pick}"]`);
-      if (!radio) return;
-      e.preventDefault();
-      radio.checked = true;
-      document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      radio.focus({ preventScroll: true });
-    });
-  });
-</script>
-
 <style>
-  .section { padding: clamp(4rem, 9vw, 7rem) 0; }
+  .section { padding: clamp(3rem, 7vw, 5.5rem) 0; }
   .soft { background: var(--mist); }
-  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .tp h1 em, .tp h2 em { font-style: italic; color: var(--violet); }
   .tp-small { color: var(--muted); font-size: .95rem; margin: 1rem 0 0; }
   .tp-ctas { display: flex; flex-wrap: wrap; gap: .8rem; }
@@ -317,29 +262,17 @@ const faq = [
   .tp-path-body { padding: 1.5rem 1.5rem 1.7rem; display: flex; flex-direction: column; gap: .4rem; flex: 1; }
   .tp-path h3 { font-size: 2rem; }
   .tp-meta { font-family: var(--caps); font-weight: 600; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--violet); margin: 0; }
-  .tp-lead { color: var(--muted); margin: .3rem 0 .2rem; }
   .tick { list-style: none; padding: 0; margin: 0 0 1.4rem; display: grid; gap: .55rem; flex: 1; align-content: start; }
   .tick li { padding-left: 1.5rem; position: relative; }
   .tick li::before { content: '✦'; position: absolute; left: 0; color: var(--violet); font-size: .85rem; top: .1rem; }
   .tp-path .btn { align-self: flex-start; }
-  .tp-note { color: var(--muted); margin: 1.6rem 0 0; }
-
-  /* Pricing */
-  .tp-buy fieldset { border: 0; padding: 0; margin: 0; }
-  .tp-plans { display: grid; gap: 1rem; }
-  .tp-plan { position: relative; display: grid; gap: .35rem; background: #fff; border: 2px solid var(--line); border-radius: 20px; padding: 1.5rem 1.5rem 1.4rem 3.6rem; cursor: pointer; transition: border-color .15s, box-shadow .15s, background .15s; }
-  .tp-plan input { position: absolute; left: 1.4rem; top: 1.7rem; width: 1.25rem; height: 1.25rem; accent-color: var(--plum); margin: 0; }
-  .tp-plan:hover { border-color: var(--lilac); }
-  .tp-plan:has(input:checked) { border-color: var(--plum); background: var(--mist); box-shadow: 0 30px 60px -38px rgba(64,2,101,.5); }
-  .tp-plan:has(input:focus-visible) { outline: 3px solid var(--lilac); outline-offset: 3px; }
-  .tp-plan-name { font-family: var(--serif); font-size: 1.8rem; line-height: 1.1; color: var(--plum); }
-  .tp-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: .4rem; }
-  .tp-price strong { font-family: var(--serif); font-weight: 400; font-size: 2.8rem; line-height: 1; color: var(--plum); }
-  .tp-price span { color: var(--muted); font-size: .9rem; }
-  .tp-plan-note { font-family: var(--caps); font-weight: 600; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--violet); }
-  .tp-flag { position: absolute; top: -12px; right: 1.2rem; background: var(--violet); color: #fff; font-family: var(--caps); font-weight: 600; font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; padding: .4rem .7rem .3rem; border-radius: 999px; }
-  .tp-plan.is-featured { border-color: var(--violet); }
-  .tp-buy-btn { margin-top: 1.5rem; width: 100%; justify-content: center; font-size: .95rem; padding: 1.15rem 1.6rem 1.05rem; }
+  .tp-path-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .tp-path-top strong { font-family: var(--serif); font-weight: 400; font-size: 2.6rem; line-height: 1; color: var(--plum); }
+  .tp-both { background: var(--mist); border: 2px solid var(--violet); border-radius: 20px; padding: 1.6rem 1.5rem; display: grid; gap: 1.2rem; justify-items: start; align-items: center; }
+  .tp-both h3 { font-size: 2rem; }
+  .tp-both .tp-path-top { justify-content: flex-start; gap: 1.4rem; }
+  .tp-both p { color: var(--muted); margin: .5rem 0 0; }
+  .tp-flag { display: inline-block; margin-bottom: .8rem; background: var(--violet); color: #fff; font-family: var(--caps); font-weight: 600; font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; padding: .4rem .7rem .3rem; border-radius: 999px; }
 
   /* How it works: light lavender cards on dark purple */
   .tp-how { background: linear-gradient(135deg, var(--plum), #2a0143 70%); color: #efe7ff; }
@@ -370,10 +303,13 @@ const faq = [
   /* Closing */
   .tp-closing { background: linear-gradient(135deg, var(--plum), #2a0143 70%); color: #efe7ff; text-align: center; }
   .tp-closing h2 { color: #fff; margin-bottom: 1.8rem; }
-  .btn-ghost-light { border-color: var(--lilac); color: #fff; background: transparent; }
-  .btn-ghost-light:hover { background: var(--lilac); color: var(--plum); }
   .tp-fine { color: #bfb2d6; font-size: .82rem; max-width: 44rem; margin: 2.5rem auto 0; }
 
+  @media (max-width: 719px) {
+    .tp-steps li { grid-template-columns: 1.9rem 1fr; column-gap: .9rem; padding: 1.1rem 1.2rem; }
+    .tp-steps p { grid-column: 2; }
+    .tp-free .phone { width: 170px; }
+  }
   @media (max-width: 480px) {
     .tp-hero-media .phone { width: 210px; }
     .tp-ctas .btn { flex: 1 1 100%; justify-content: center; }
@@ -382,11 +318,7 @@ const faq = [
   @media (min-width: 720px) {
     .tp-paths { grid-template-columns: repeat(2, 1fr); }
     .tp-steps { grid-template-columns: repeat(2, 1fr); }
-    .tp-plans { grid-template-columns: repeat(3, 1fr); }
-    .tp-plan { padding: 1.6rem 1.5rem 1.5rem 3.4rem; }
-    .tp-buy-btn { width: auto; }
-    .tp-buy { display: grid; justify-items: center; text-align: center; }
-    .tp-buy fieldset { width: 100%; text-align: left; }
+    .tp-both { grid-column: 1 / -1; grid-template-columns: 1fr auto; padding: 1.8rem 2rem; }
   }
   @media (min-width: 961px) {
     .tp-hero-grid { grid-template-columns: 1.2fr .8fr; gap: 4rem; }

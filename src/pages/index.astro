@@ -1,134 +1,100 @@
 ---
+// Homepage: leads with Lottie's Lake. Choosing courses, pricing and FAQ live on /courses;
+// Jesse's bio and services live on /about.
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ContactForm from '../components/ContactForm.astro';
-import LottieCourses from '../components/LottieCourses.astro';
 import { SITE } from '../site';
+import { lottieIntro, proof, howItWorks, lottie, meetLottie, friends, mainCta, secondCta } from '../lottie';
 
-// Service copy: Jesse's three offerings. Body text is a first draft; edit freely.
-const services = [
-  {
-    n: '01',
-    icon: '/icons/icon-consultant.svg',
-    title: 'Fractional L&D Consultant',
-    body: 'Senior L&D leadership, without the full-time hire.',
-    href: '#contact',
-    cta: 'Let\'s talk',
-  },
-  {
-    n: '02',
-    icon: '/icons/icon-elearning.svg',
-    title: 'eLearning Library',
-    body: '300+ game-style Lottie Courses in 31 packs, in English and Spanish.',
-    href: '/courses',
-    cta: 'See the courses',
-  },
-  {
-    n: '03',
-    icon: '/icons/icon-workshops.svg',
-    title: 'Workshops & Team Building',
-    body: 'Hands-on workshops and team events, Pilates included.',
-    href: '#contact',
-    cta: 'Plan an event',
-  },
-];
-
-const topics = ['Fractional L&D Consultant', 'Lottie Courses', 'Custom eLearning', 'Workshops & Team Building', 'Pilates event', 'Something else'];
+const topics = ["Lottie's Lake courses", 'Custom eLearning', 'Fractional L&D Consultant', 'Workshops & Team Building', 'Something else'];
 ---
 <Base>
   <Header />
 
   <main id="main">
     <section class="hero">
-      <span class="spark sp1" aria-hidden="true">✦</span>
-      <span class="spark sp2" aria-hidden="true">✦</span>
-      <span class="spark sp3" aria-hidden="true">✦</span>
-      <div class="wrap hero-inner">
-        <img class="hero-script" src="/brand/script-dk.png" alt="The Strategic Learning Co." width="1000" height="160" />
-        <h1>Learning with a <em>strategy</em> behind it.</h1>
-        <p class="lede">
-          STRATLEARN helps companies build teams that grow: fractional L&amp;D consulting,
-          ready-to-launch eLearning, and workshops people actually enjoy.
-        </p>
-        <div class="hero-ctas">
-          <a href="#contact" class="btn btn-primary">Let's talk</a>
-          <a href="#services" class="btn btn-ghost">Our services</a>
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">{lottieIntro.eyebrow}</span>
+          <h1>{lottieIntro.headline}</h1>
+          <p class="lede">{lottieIntro.subhead}</p>
+          <div class="ctas">
+            <a href={mainCta.href} class="btn btn-primary">{mainCta.label}</a>
+            <a href={secondCta.href} class="btn btn-ghost" target="_blank" rel="noopener">{secondCta.label}</a>
+          </div>
         </div>
+        <figure class="device phone">
+          <img src={lottieIntro.image.src} alt={lottieIntro.image.alt} width="520" height="1125" />
+        </figure>
       </div>
-    </section>
-
-    <section id="services" class="section soft">
       <div class="wrap">
-        <span class="eyebrow">Services</span>
-        <h2 class="section-title">Three ways we help your people grow.</h2>
-        <div class="cards">
-          {services.map((s) => (
-            <a class="card" href={s.href}>
-              <img class="card-icon" src={s.icon} alt="" width="500" height="500" loading="lazy" />
-              <div class="card-body">
-                <h3>{s.title}</h3>
-                <p>{s.body}</p>
-                <span class="card-link">{s.cta} <span aria-hidden="true">→</span></span>
-              </div>
-            </a>
-          ))}
+        <ul class="proof" aria-label="Lottie's Lake at a glance">
+          {proof.map((p) => <li><strong>{p.big}</strong><span>{p.small}</span></li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section soft">
+      <div class="wrap">
+        <h2>{howItWorks.headline}</h2>
+      </div>
+      <ol class="how-steps">
+        {howItWorks.steps.map((s, i) => (
+          <li class="how-step">
+            <div class={`how-media ${s.character ? 'is-character' : ''}`}>
+              {s.character
+                ? <img class="character" src={s.image.src} alt={s.image.alt} width="440" height="376" loading="lazy" />
+                : <figure class="device phone small"><img src={s.image.src} alt={s.image.alt} width="390" height="844" loading="lazy" /></figure>}
+            </div>
+            <h3><span class="how-n">{i + 1}</span> {s.title}</h3>
+            <p>{s.body}</p>
+          </li>
+        ))}
+      </ol>
+      <div class="wrap how-manager">
+        <p><strong>{howItWorks.manager.title}</strong> {howItWorks.manager.body}</p>
+        <a href="/courses" class="btn btn-primary">See courses and pricing</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap meet">
+        <img class="meet-img" src={lottie.src} alt={lottie.alt} width="440" height="393" loading="lazy" />
+        <div>
+          <span class="eyebrow">{meetLottie.eyebrow}</span>
+          <h2>{meetLottie.headline}</h2>
+          <p>{meetLottie.body}</p>
+          <ul class="friends" aria-label="Lottie's pond friends">
+            {friends.map((f) => (
+              <li><img src={f.src} alt="" width="160" height="160" loading="lazy" /><span><strong>{f.name}</strong> {f.kind}</span></li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
 
-    <LottieCourses variant="home" />
-
-    <section id="test-prep" class="section tp-teaser">
+    <section id="test-prep" class="section soft tp-teaser">
       <div class="wrap tp-grid">
-        <div class="tp-art">
-          <img src="/test-prep/prep-sat-practice-test-1.jpg" alt="SAT Practice Test 1 course art" width="984" height="616" loading="lazy" />
-          <img src="/test-prep/prep-act-practice-test-1.jpg" alt="ACT Practice Test 1 course art" width="984" height="616" loading="lazy" />
-        </div>
+        <img class="tp-img" src="/test-prep/prep-sat-practice-test-1.jpg" alt="SAT Practice Test 1 course art" width="984" height="616" loading="lazy" />
         <div>
           <span class="eyebrow">For families</span>
-          <h2>SAT &amp; ACT Prep, built to actually stick.</h2>
-          <p>
-            Game-style lessons and 4 full practice tests each for the Digital SAT and the ACT, for students 13 and older.
-            Practice score estimates on the <span class="nw">400–1600</span> (SAT) and <span class="nw">1–36</span> (ACT) scales. Not official scores.
-          </p>
-          <ul class="tp-prices" aria-label="Prices">
-            <li><strong>$149</strong> SAT or ACT</li>
-            <li><strong>$249</strong> both</li>
-            <li>One-time · 1 year of access</li>
-          </ul>
-          <a href="/test-prep" class="btn btn-primary">See SAT &amp; ACT Prep</a>
+          <h2>Lottie does SAT &amp; ACT Prep, too.</h2>
+          <p>Game-style lessons and 4 full practice tests for each exam, for students 13 and older. From $149 for a full year, one-time.</p>
+          <a href="/test-prep" class="btn btn-ghost">See SAT &amp; ACT Prep</a>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section soft">
-      <div class="wrap split">
+    <section id="about" class="section">
+      <div class="wrap jesse">
+        <img src="/photos/jesse-headshot-square.jpg" alt="Jesse Stråt, founder of STRATLEARN" width="700" height="700" loading="lazy" />
         <div>
-          <span class="eyebrow">About</span>
-          <div class="about-title"><h2>Meet Jesse Stråt.</h2><img class="about-icon" src="/icons/icon-learning.svg" alt="" width="500" height="500" loading="lazy" /></div>
-          <img class="headshot" src="/photos/jesse-headshot-square.jpg" alt="Jesse Stråt, founder of STRATLEARN" width="700" height="700" loading="lazy" />
-        </div>
-        <div class="split-body">
-          <p>
-            Jesse Stråt is an award-winning Learning &amp; Development executive. Jesse won Gold at the Stevie Awards
-            as Learning or Training Professional of the Year (2024), has been named an OnCon Icon Top 100 L&amp;D
-            Professional three years running (2024, 2025 and 2026), and is a San Diego Business Journal 40 Under 40
-            honoree for 2026.
-          </p>
-          <p>
-            Jesse is driven to create learning people actually want to take. That means humor, real stories and
-            sticky training, so what your team learns doesn't go in one ear and out the other.
-          </p>
-          <p>
-            Outside the boardroom, Jesse teaches Pilates and Sculpt classes in San Diego as <a class="quiet-link" href="/pilates-daddy">Pilates Daddy</a>.
-          </p>
-          <ul class="badges" aria-label="Recognition">
-            <li>Stevie Award, Gold · 2024</li>
-            <li>OnCon Icon Top 100 · 2024–2026</li>
-            <li>SDBJ 40 Under 40 · 2026</li>
-            <li>San Diego, CA</li>
-          </ul>
+          <span class="eyebrow">Who's behind it</span>
+          <h2>Built by Jesse Stråt.</h2>
+          <p>Jesse is an award-winning Learning &amp; Development executive who also works with companies directly, through fractional L&amp;D, custom courses and workshops.</p>
+          <a href="/about" class="btn btn-ghost">Work with Jesse</a>
         </div>
       </div>
     </section>
@@ -138,7 +104,7 @@ const topics = ['Fractional L&D Consultant', 'Lottie Courses', 'Custom eLearning
         <div class="contact-copy">
           <span class="eyebrow light">Get in touch</span>
           <h2>Let's build something your team will use.</h2>
-          <p>Tell us a little about your goals and we'll reply within one business day.</p>
+          <p>Tell us about your team and we'll reply within one business day.</p>
           <p>Prefer email? <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
           {SITE.calLink && (
             <button type="button" class="btn btn-light" data-cal-link={SITE.calLink} data-cal-config='{"layout":"month_view"}'>
@@ -162,80 +128,77 @@ const topics = ['Fractional L&D Consultant', 'Lottie Courses', 'Custom eLearning
 </Base>
 
 <style>
-  .hero { position: relative; overflow: hidden; text-align: center; padding: clamp(4rem, 9vw, 7.5rem) 0 clamp(3rem, 6vw, 4.5rem); background:
-    radial-gradient(50rem 26rem at 50% -10%, rgba(197,168,245,.5), transparent 65%),
-    radial-gradient(30rem 20rem at 0% 100%, rgba(107,57,177,.08), transparent 60%),
-    radial-gradient(30rem 20rem at 100% 100%, rgba(107,57,177,.08), transparent 60%); }
-  .hero-inner { display: flex; flex-direction: column; align-items: center; }
-  .hero-script { width: min(340px, 78%); height: auto; margin-bottom: 1.6rem; }
-  .hero h1 { max-width: 14ch; }
-  .hero h1 em { font-style: italic; color: var(--violet); }
-  .lede { font-size: 1.25rem; color: var(--muted); max-width: 36rem; margin: 1.6rem auto 2.2rem; }
-  .hero-ctas { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
-  .spark { position: absolute; color: var(--lilac); pointer-events: none; }
-  .sp1 { top: 18%; left: 12%; font-size: 2rem; }
-  .sp2 { top: 34%; right: 11%; font-size: 2.6rem; color: #d9c6fa; }
-  .sp3 { top: 58%; left: 20%; font-size: 1.1rem; }
-  @media (max-width: 760px) {
-        .sp2 { top: 3%; right: 8%; font-size: 1.8rem; } .sp1 { top: 4%; left: 8%; font-size: 1.3rem; } .sp3 { display: none; }
-  }
-
-  .section { padding: clamp(4rem, 9vw, 7rem) 0; }
+  .section { padding: clamp(3rem, 7vw, 5.5rem) 0; }
   .section.soft { background: var(--mist); }
-  .section-title { max-width: 40rem; margin-bottom: 3rem; }
+  .hero { padding: clamp(2.75rem, 6vw, 5rem) 0 clamp(2.5rem, 5vw, 4rem); background: radial-gradient(50rem 28rem at 100% 0%, rgba(197,168,245,.4), transparent 60%); }
+  .hero-grid { display: grid; gap: 2.5rem; align-items: center; justify-items: center; }
+  .hero-grid > div { justify-self: start; }
+  .hero h1 { font-size: clamp(2.7rem, 6.2vw, 4.9rem); max-width: 12ch; }
+  .lede { font-size: 1.2rem; color: var(--muted); max-width: 34rem; margin: 1.3rem 0 2rem; }
+  .ctas { display: flex; flex-wrap: wrap; gap: .8rem; }
 
-  /* Services: compact so visitors reach the Lottie Courses quickly */
-  #services { padding: clamp(2.75rem, 5vw, 4rem) 0; }
-  #services .section-title { margin: .4rem 0 1.75rem; font-size: clamp(1.7rem, 3.2vw, 2.4rem); max-width: none; }
-  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-  .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.3rem; display: flex; align-items: flex-start; gap: 1rem; color: inherit; text-decoration: none; transition: border-color .2s, transform .2s, box-shadow .2s; }
-  .card:hover { border-color: var(--lilac); transform: translateY(-3px); box-shadow: 0 18px 36px -24px rgba(64,2,101,.45); }
-  .card-icon { width: 56px; height: 56px; flex: none; }
-  .card-body { display: flex; flex-direction: column; min-width: 0; }
-  .card h3 { margin: 0 0 .35rem; font-size: 1.3rem; line-height: 1.15; }
-  .card p { color: var(--muted); font-size: .95rem; line-height: 1.45; margin: 0 0 .6rem; }
-  .card-link { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .7rem; color: var(--violet); margin-top: auto; }
-  .card:hover .card-link { color: var(--plum); }
+  /* Device frames */
+  .device { margin: 0; }
+  .device img { display: block; width: 100%; height: auto; }
+  .phone { width: min(260px, 70vw); padding: 10px; border-radius: 42px; background: #1b0a2b; box-shadow: 0 40px 70px -35px rgba(64,2,101,.6), inset 0 0 0 2px #3a2255; position: relative; }
+  .phone img { border-radius: 32px; }
+  .phone::before { content: ''; position: absolute; top: 18px; left: 50%; transform: translateX(-50%); width: 70px; height: 18px; border-radius: 10px; background: #1b0a2b; z-index: 1; }
+  .phone.small { width: 200px; padding: 8px; border-radius: 34px; }
+  .phone.small img { border-radius: 26px; }
+  .phone.small::before { top: 14px; width: 54px; height: 14px; }
 
-  .split { display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items: start; }
-  #about .split-body { padding-top: 3.2rem; }
-  @media (max-width: 960px) { #about .split-body { padding-top: 0; } }
-  .split-body { font-size: 1.15rem; color: var(--muted); }
-  .ticks { list-style: none; padding: 0; margin: 0 0 2rem; display: grid; gap: .6rem; }
-  .ticks li { padding-left: 1.8rem; position: relative; color: var(--ink); }
-  .ticks li::before { content: '✦'; position: absolute; left: 0; color: var(--violet); }
+  /* Proof strip */
+  .proof { list-style: none; margin: 3rem 0 0; padding: 1.6rem 1.4rem; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem 1rem; background: var(--plum); border-radius: 20px; color: #efe7ff; }
+  .proof li { display: grid; gap: .2rem; }
+  .proof strong { font-family: var(--serif); font-weight: 400; font-size: 2.4rem; line-height: 1; color: #fff; }
+  .proof span { font-size: .9rem; color: var(--lilac); }
 
-  .about-title { display: flex; align-items: center; gap: 1rem; }
-  .about-icon { width: 84px; height: 84px; flex: none; margin-top: -1.2rem; }
-  .headshot { margin-top: 2rem; border-radius: 20px; aspect-ratio: 1 / 1; object-fit: cover; width: 100%; max-width: 360px; box-shadow: 0 30px 60px -30px rgba(64,2,101,.45); }
-  .badges { list-style: none; padding: 0; margin: 1.6rem 0 0; display: flex; flex-wrap: wrap; gap: .6rem; }
-  .badges li { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; color: var(--plum); background: #fff; border: 1px solid var(--lilac); padding: .55rem .9rem .45rem; border-radius: 999px; }
-  .quiet-link { color: inherit; text-decoration: none; }
-  .quiet-link:hover, .quiet-link:focus-visible { color: var(--violet); text-decoration: underline; text-underline-offset: 3px; }
-  .nw { white-space: nowrap; }
-  .tp-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 4rem; align-items: center; }
-  .tp-art { display: grid; gap: 1rem; }
-  .tp-art img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 30px 60px -30px rgba(64,2,101,.5); }
-  .tp-art img:nth-child(2) { width: 88%; margin: -3.5rem 0 0 auto; position: relative; }
-  .tp-teaser p { color: var(--muted); font-size: 1.15rem; margin: 1.2rem 0 1.2rem; }
-  .tp-prices { list-style: none; padding: 0; margin: 0 0 1.8rem; display: flex; flex-wrap: wrap; gap: .6rem; }
-  .tp-prices li { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; color: var(--plum); background: var(--mist); padding: .55rem .9rem .45rem; border-radius: 999px; }
-  .tp-prices strong { font-size: .9rem; letter-spacing: .04em; margin-right: .25rem; }
+  .how-steps { list-style: none; margin: 2rem auto 0; padding: 0 16px 1rem; display: grid; grid-auto-flow: column; grid-auto-columns: 78%; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 16px; }
+  .how-step { scroll-snap-align: start; background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 1.4rem; }
+  .how-media { display: flex; justify-content: center; align-items: flex-start; height: 260px; overflow: hidden; margin: -1.4rem -1.4rem 1.2rem; padding-top: 1.4rem; background: linear-gradient(180deg, #f5f0ff, #fff); border-radius: 20px 20px 0 0; }
+  .how-media.is-character { align-items: center; }
+  .character { width: auto; max-height: 200px; }
+  .how-step h3 { font-size: 1.45rem; display: flex; align-items: center; gap: .6rem; margin-bottom: .5rem; }
+  .how-n { flex: none; font-family: var(--caps); font-weight: 700; font-size: .75rem; color: #fff; background: var(--plum); border-radius: 999px; width: 1.8rem; height: 1.8rem; display: grid; place-items: center; }
+  .how-step p { color: var(--muted); margin: 0; }
+  .how-manager { margin-top: 1.4rem; display: grid; gap: 1.2rem; justify-items: start; }
+  .how-manager p { margin: 0; font-size: 1.1rem; color: var(--muted); max-width: 40rem; }
+  .how-manager strong { color: var(--plum); }
+
+  .meet { display: grid; gap: 2rem; align-items: center; }
+  .meet-img { width: min(280px, 60vw); justify-self: center; }
+  .meet h2, .jesse h2 { margin-bottom: 1rem; }
+  .meet p, .jesse p, .tp-teaser p { color: var(--muted); font-size: 1.15rem; max-width: 36rem; }
+  .friends { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem .8rem; }
+  .friends li { display: grid; justify-items: center; text-align: center; gap: .3rem; font-size: .88rem; color: var(--muted); }
+  .friends img { width: 72px; height: 72px; object-fit: contain; }
+  .friends strong { color: var(--plum); }
+  @media (min-width: 720px) { .friends { grid-template-columns: repeat(6, 1fr); } }
+
+
+  .tp-grid { display: grid; gap: 2rem; align-items: center; }
+  .tp-img { width: 100%; border-radius: 18px; box-shadow: 0 30px 60px -30px rgba(64,2,101,.5); }
+  .tp-teaser p { margin: 1rem 0 1.5rem; }
+  .jesse { display: grid; gap: 1.8rem; align-items: center; }
+  .jesse img { width: min(220px, 55vw); border-radius: 20px; }
+  .jesse p { margin-bottom: 1.5rem; }
 
   .contact { background: linear-gradient(135deg, var(--plum), #2a0143 70%); color: #efe7ff; }
   .contact h2 { color: #fff; margin-bottom: 1.2rem; }
   .contact a:not(.btn) { color: var(--lilac); }
   .eyebrow.light { color: var(--lilac); }
-  .contact-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 4rem; align-items: start; }
+  .contact-grid { display: grid; gap: 2.5rem; align-items: start; }
   .contact-copy .btn { margin-top: 1rem; }
 
-  @media (max-width: 960px) {
-    .split, .contact-grid, .tp-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-    .cards { grid-template-columns: 1fr; max-width: 560px; gap: .75rem; }
-  }
-  @media (max-width: 640px) {
-    .card { padding: 1rem 1.1rem; gap: .9rem; }
-    .card-icon { width: 48px; height: 48px; }
-    .card h3 { font-size: 1.2rem; }
+  @media (min-width: 961px) {
+    .hero-grid { grid-template-columns: 1.2fr 1fr; gap: 4rem; }
+    .proof { grid-template-columns: repeat(4, 1fr); padding: 2rem 2.4rem; }
+    .how-steps { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); grid-auto-columns: auto; overflow: visible; max-width: var(--wrap); padding: 0 24px; gap: 1.25rem; }
+    .how-manager { grid-template-columns: 1fr auto; align-items: center; margin-top: 2rem; }
+    .meet { grid-template-columns: .8fr 1.2fr; gap: 4rem; }
+    .tp-grid { grid-template-columns: 1fr 1.1fr; gap: 4rem; }
+    .jesse { grid-template-columns: 260px 1fr; gap: 4rem; }
+    .jesse img { width: 100%; }
+    .contact-grid { grid-template-columns: 1fr 1.1fr; gap: 4rem; }
   }
 </style>

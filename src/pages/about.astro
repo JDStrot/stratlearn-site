@@ -1,0 +1,130 @@
+---
+// About Jesse, and the services Jesse offers directly (consulting, custom courses, workshops).
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ContactForm from '../components/ContactForm.astro';
+import { SITE } from '../site';
+
+const services = [
+  { icon: '/icons/icon-consultant.svg', title: 'Fractional L&D Consultant', body: 'Senior L&D leadership, without the full-time hire.', topic: 'Fractional L&D Consultant', cta: "Let's talk" },
+  { icon: '/icons/icon-elearning.svg', title: 'Custom eLearning', body: "Courses made for your company and brand, when the library isn't enough.", topic: 'Custom eLearning', cta: 'Ask about a course' },
+  { icon: '/icons/icon-workshops.svg', title: 'Workshops & Team Building', body: 'Hands-on workshops and team events, Pilates included.', topic: 'Workshops & Team Building', cta: 'Plan an event' },
+];
+const topics = [...services.map((s) => s.topic), 'Pilates event', "Lottie's Lake courses", 'Something else'];
+---
+<Base
+  title="About Jesse Stråt"
+  description="Meet Jesse Stråt, the award-winning L&D executive behind STRATLEARN and Lottie's Lake. Fractional L&D consulting, custom eLearning, workshops and team building."
+  image="/photos/jesse-headshot-square.jpg"
+>
+  <Header cta="#contact" />
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <img class="script" src="/brand/script-dk.png" alt="The Strategic Learning Co." width="1000" height="160" />
+          <h1>Learning with a <em>strategy</em> behind it.</h1>
+          <p class="bio">
+            Jesse Stråt is an award-winning Learning &amp; Development executive and the founder of STRATLEARN. Jesse is driven to
+            create learning people actually want to take. That means humor, real stories and sticky training, so what your team
+            learns doesn't go in one ear and out the other.
+          </p>
+          <p class="bio">
+            Outside the boardroom, Jesse teaches Pilates and Sculpt classes in San Diego as <a class="quiet-link" href="/pilates-daddy">Pilates Daddy</a>.
+          </p>
+          <ul class="badges" aria-label="Recognition">
+            <li>Stevie Award, Gold · 2024</li>
+            <li>OnCon Icon Top 100 · 2024–2026</li>
+            <li>SDBJ 40 Under 40 · 2026</li>
+          </ul>
+        </div>
+        <img class="headshot" src="/photos/jesse-headshot-square.jpg" alt="Jesse Stråt, founder of STRATLEARN" width="700" height="700" />
+      </div>
+    </section>
+
+    <section id="services" class="section soft">
+      <div class="wrap">
+        <span class="eyebrow">Services</span>
+        <h2>Three ways to work with Jesse.</h2>
+        <div class="cards">
+          {services.map((s) => (
+            <a class="card" href="#contact" data-topic={s.topic}>
+              <img class="card-icon" src={s.icon} alt="" width="500" height="500" loading="lazy" />
+              <div class="card-body">
+                <h3>{s.title}</h3>
+                <p>{s.body}</p>
+                <span class="card-link">{s.cta} <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <span class="eyebrow light">Get in touch</span>
+          <h2>Tell Jesse what you're working on.</h2>
+          <p>You'll hear back within one business day.</p>
+          <p>Prefer email? <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+        </div>
+        <ContactForm formName="about" topics={topics} />
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Base>
+
+<script>
+  // A service card picks its topic in the form below.
+  document.querySelectorAll<HTMLAnchorElement>('[data-topic]').forEach((a) => {
+    a.addEventListener('click', () => {
+      const select = document.querySelector<HTMLSelectElement>('#contact select[name=topic]');
+      if (select) select.value = a.dataset.topic!;
+    });
+  });
+</script>
+
+<style>
+  .section { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+  .section.soft { background: var(--mist); }
+  .hero { padding: clamp(2.75rem, 6vw, 5rem) 0; background: radial-gradient(50rem 28rem at 100% 0%, rgba(197,168,245,.4), transparent 60%); }
+  .hero-grid { display: grid; gap: 2.5rem; align-items: center; }
+  .script { width: min(280px, 70%); margin-bottom: 1.4rem; }
+  .hero h1 { font-size: clamp(2.7rem, 5.6vw, 4.4rem); max-width: 14ch; margin-bottom: 1.4rem; }
+  .hero h1 em { font-style: italic; color: var(--violet); }
+  .bio { font-size: 1.15rem; color: var(--muted); max-width: 38rem; }
+  .headshot { border-radius: 20px; width: 100%; max-width: 400px; box-shadow: 0 30px 60px -30px rgba(64,2,101,.45); }
+  .badges { list-style: none; padding: 0; margin: 1.6rem 0 0; display: flex; flex-wrap: wrap; gap: .6rem; }
+  .badges li { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; color: var(--plum); background: #fff; border: 1px solid var(--lilac); padding: .55rem .9rem .45rem; border-radius: 999px; }
+  .quiet-link { color: inherit; text-decoration: none; }
+  .quiet-link:hover, .quiet-link:focus-visible { color: var(--violet); text-decoration: underline; text-underline-offset: 3px; }
+  #services h2 { margin-bottom: 1.75rem; }
+  .cards { display: grid; gap: .75rem; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.3rem; display: flex; align-items: flex-start; gap: 1rem; color: inherit; text-decoration: none; transition: border-color .2s, transform .2s, box-shadow .2s; }
+  .card:hover { border-color: var(--lilac); transform: translateY(-3px); box-shadow: 0 18px 36px -24px rgba(64,2,101,.45); }
+  .card-icon { width: 56px; height: 56px; flex: none; }
+  .card-body { display: flex; flex-direction: column; min-width: 0; }
+  .card h3 { margin: 0 0 .35rem; font-size: 1.3rem; line-height: 1.15; }
+  .card p { color: var(--muted); font-size: .95rem; line-height: 1.45; margin: 0 0 .6rem; }
+  .card-link { font-family: var(--caps); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .7rem; color: var(--violet); margin-top: auto; }
+  .card:hover .card-link { color: var(--plum); }
+
+  .contact { background: linear-gradient(135deg, var(--plum), #2a0143 70%); color: #efe7ff; }
+  .contact h2 { color: #fff; margin-bottom: 1.2rem; }
+  .contact a:not(.btn) { color: var(--lilac); }
+  .eyebrow.light { color: var(--lilac); }
+  .contact-grid { display: grid; gap: 2.5rem; align-items: start; }
+  .contact-copy .btn { margin-top: 1rem; }
+
+  @media (min-width: 961px) {
+    .hero-grid { grid-template-columns: 1.3fr 1fr; gap: 4rem; }
+    .headshot { justify-self: end; }
+    .cards { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .contact-grid { grid-template-columns: 1fr 1.1fr; gap: 4rem; }
+  }
+</style>

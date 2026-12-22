@@ -1,29 +1,13 @@
 ---
-// One course pack: name, one-line description, sample course button, and courses grouped by learning path.
+// The courses in one pack, grouped by learning path.
 // Paths show as tabs when JavaScript runs, and as a plain list of paths when it doesn't.
 import type { Pack } from '../packs';
-import { packCourseCount } from '../packs';
-// compact: a smaller card whose course lists open from a "See all courses" toggle.
-interface Props { pack: Pack; headingLevel?: 'h2' | 'h3'; showHeader?: boolean; compact?: boolean }
-const { pack, headingLevel = 'h2', showHeader = true, compact = false } = Astro.props;
-const H = headingLevel;
-const PathH = headingLevel === 'h2' ? 'h3' : 'h4';
+interface Props { pack: Pack; headingLevel?: 'h3' | 'h4' }
+const { pack, headingLevel = 'h4' } = Astro.props;
+const PathH = headingLevel;
 const id = (i: number) => `${pack.slug}-path-${i}`;
 ---
-<section id={pack.slug} class:list={['pack', { compact }]} data-pack>
-  {showHeader && (
-    <div class="pack-head">
-      <div>
-        <H class="pack-name">{pack.name}</H>
-        <p class="pack-blurb">{pack.blurb}</p>
-        <span class="pack-meta">{packCourseCount(pack)} courses · {pack.paths.length} learning {pack.paths.length === 1 ? 'path' : 'paths'}</span>
-      </div>
-      <a class="btn btn-primary" href={pack.sample.href}>Try a sample course</a>
-    </div>
-  )}
-  {showHeader && <p class="sample-line">Free sample: <a href={pack.sample.href}>{pack.sample.title}</a>. No sign-in needed.</p>}
-  <details class="lists" open={!compact}>
-  <summary>See all {packCourseCount(pack)} courses by learning path</summary>
+<div class="pack" data-pack>
   {pack.paths.length > 1 && (
     <div class="path-tabs" role="tablist" aria-label={`${pack.name} learning paths`} hidden>
       {pack.paths.map((p, i) => (
@@ -43,8 +27,7 @@ const id = (i: number) => `${pack.slug}-path-${i}`;
       </div>
     ))}
   </div>
-  </details>
-</section>
+</div>
 
 <script>
   document.querySelectorAll<HTMLElement>('[data-pack]').forEach((pack) => {
@@ -71,22 +54,6 @@ const id = (i: number) => `${pack.slug}-path-${i}`;
 </script>
 
 <style>
-  .pack { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.4rem, 4vw, 2.4rem); scroll-margin-top: 96px; }
-  .pack-head { display: grid; gap: 1.2rem; align-items: start; }
-  .pack-name { font-size: clamp(1.9rem, 4vw, 2.6rem); }
-  .lists > summary { display: none; }
-  .pack.compact { padding: 1.3rem 1.4rem; border-radius: 18px; }
-  .pack.compact .pack-name { font-size: 1.55rem; }
-  .pack.compact .pack-blurb { font-size: .98rem; }
-  .pack.compact .pack-head { grid-template-columns: 1fr; gap: .9rem; }
-  .pack.compact .sample-line { margin: .7rem 0 .4rem; }
-  .pack.compact .lists > summary { display: list-item; cursor: pointer; font-family: var(--caps); font-weight: 600; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--violet); padding: .4rem 0; }
-  .pack.compact .lists[open] > summary { margin-bottom: 1rem; }
-  .pack.compact .course-list { columns: 1 !important; }
-  .pack-blurb { color: var(--muted); font-size: 1.08rem; margin: .6rem 0 .6rem; max-width: 40rem; }
-  .pack-meta { font-family: var(--caps); font-weight: 600; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--violet); }
-  .pack-head .btn { justify-self: start; }
-  .sample-line { color: var(--muted); font-size: .92rem; margin: .9rem 0 1.4rem; }
   .path-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.2rem; }
   .path-tabs button { font: inherit; font-family: var(--caps); font-weight: 600; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; border: 1.5px solid var(--line); background: var(--paper); color: var(--plum); border-radius: 999px; padding: .6rem .95rem .5rem; cursor: pointer; }
   .path-tabs button span { color: var(--muted); margin-left: .25rem; }
@@ -103,7 +70,6 @@ const id = (i: number) => `${pack.slug}-path-${i}`;
   .course-list li.is-sample { font-weight: 600; color: var(--plum); }
   .try { margin-left: .6rem; font-family: var(--caps); font-weight: 600; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: #fff; background: var(--violet); border-radius: 999px; padding: .25rem .55rem .2rem; text-decoration: none; white-space: nowrap; }
   @media (min-width: 720px) {
-    .pack-head { grid-template-columns: 1fr auto; }
     .course-list { columns: 2; }
   }
   @media (min-width: 1000px) { .course-list { columns: 3; } }

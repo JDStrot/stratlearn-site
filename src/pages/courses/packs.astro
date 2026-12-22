@@ -4,7 +4,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import PackSection from '../../components/PackSection.astro';
 import CallBand from '../../components/CallBand.astro';
-import { packGroups, COURSE_COUNT, PACK_COUNT } from '../../packs';
+import { packGroups, packCourseCount, COURSE_COUNT, PACK_COUNT } from '../../packs';
 import { LINKS } from '../../lottie';
 ---
 <Base
@@ -12,41 +12,40 @@ import { LINKS } from '../../lottie';
   description={`${COURSE_COUNT} short courses in English and Spanish, in ${PACK_COUNT} packs with role-based learning paths. Try a free sample course from every pack.`}
   image="/lottie/course-art-find-your-leadership-style.jpg"
 >
-  <Header />
+  <Header cta="/courses#contact" />
   <main id="main">
     <section class="packs-hero">
       <div class="wrap">
         <a class="back" href="/courses"><span aria-hidden="true">←</span> Lottie Courses</a>
         <span class="eyebrow">Course packs</span>
         <h1>Find your industry. Try a course free.</h1>
-        <p class="lead">{COURSE_COUNT} courses in {PACK_COUNT} packs. Each pack has learning paths by role, so every worker gets the right courses in the right order. Every course is in English and Spanish, and most take 5 to 8 minutes.</p>
-        <p class="small">Every pack has a free sample course. No sign-up or card needed. Courses are built around the training topics OSHA and many states require.</p>
-        <div class="ctas">
-          <a href={LINKS.call} class="btn btn-ghost" target="_blank" rel="noopener">Book a call</a>
-        </div>
-        <nav class="jump" aria-label="Jump to a pack">
-          {packGroups.map((g) => (
-            <div class="jump-group">
-              <span class="jump-title">{g.title}</span>
-              <div class="jump-links">{g.packs.map((p) => <a href={`#${p.slug}`}>{p.name}</a>)}</div>
-            </div>
-          ))}
-        </nav>
+        <p class="lead">{COURSE_COUNT} short courses in {PACK_COUNT} packs, in English and Spanish. Play a free sample from any pack, or open one to see every course by role. No sign-up or card needed.</p>
       </div>
     </section>
-    {packGroups.map((g, gi) => (
-      <section id={g.id} class:list={['group', { alt: gi % 2 === 1 }]}>
-        <div class="wrap">
-          <div class="group-head">
+    <section class="packs">
+      <div class="wrap">
+        {packGroups.map((g) => (
+          <div id={g.id} class="group">
             <h2>{g.title}</h2>
-            <p>{g.blurb}</p>
+            <ul class="rows">
+              {g.packs.map((p) => (
+                <li id={p.slug} class="row">
+                  <details>
+                    <summary><h3>{p.name}</h3><span class="count">{packCourseCount(p)} courses</span></summary>
+                    <div class="row-body">
+                      <p>{p.blurb} {p.slug === 'fitness-and-gyms' && <a href="/courses/gyms">See the gyms page</a>}</p>
+                      <PackSection pack={p} />
+                    </div>
+                  </details>
+                  <a class="sample" href={p.sample.href} aria-label={`Play the free sample from ${p.name}: ${p.sample.title}`}>Try free</a>
+                </li>
+              ))}
+            </ul>
           </div>
-          <div class:list={['pack-stack', { cards: gi > 0 }]}>
-            {g.packs.map((p) => <PackSection pack={p} headingLevel="h3" compact={gi > 0} />)}
-          </div>
-        </div>
-      </section>
-    ))}
+        ))}
+        <p class="small">Courses are built around the training topics OSHA and many states require.</p>
+      </div>
+    </section>
     <CallBand />
   </main>
   <Footer />
@@ -56,19 +55,34 @@ import { LINKS } from '../../lottie';
   .back { display: inline-block; margin-bottom: 1.4rem; font-family: var(--caps); font-weight: 600; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; }
   h1 { font-size: clamp(2.4rem, 6vw, 4rem); max-width: 48rem; }
   .lead { font-size: 1.18rem; color: var(--muted); max-width: 42rem; margin: 1.2rem 0 .6rem; }
-  .small { color: var(--muted); font-size: .95rem; max-width: 42rem; }
-  .ctas { margin-top: 1.2rem; }
-  .jump { display: grid; gap: 1.1rem; margin-top: 2rem; }
-  .jump-title { display: block; font-family: var(--caps); font-weight: 600; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--violet); margin-bottom: .5rem; }
-  .jump-links { display: flex; flex-wrap: wrap; gap: .45rem; }
-  .jump a { background: #fff; border: 1px solid var(--line); color: var(--plum); border-radius: 999px; padding: .45rem .85rem; font-size: .9rem; font-weight: 500; text-decoration: none; }
-  .jump a:hover { border-color: var(--violet); }
-  .group { padding: clamp(3rem, 6vw, 4.5rem) 0; }
-  .group.alt { background: var(--mist); }
-  .group-head { margin-bottom: 1.8rem; }
-  .group-head p { color: var(--muted); font-size: 1.08rem; max-width: 40rem; margin: .6rem 0 0; }
-  .pack-stack { display: grid; gap: 1.5rem; }
-  .pack-stack.cards { gap: 1rem; align-items: start; }
-  @media (min-width: 720px) { .pack-stack.cards { grid-template-columns: repeat(2, 1fr); } }
-  @media (min-width: 1100px) { .pack-stack.cards { grid-template-columns: repeat(3, 1fr); } }
+  .small { color: var(--muted); font-size: .95rem; margin: 2rem 0 0; }
+  .packs { padding: 0 0 clamp(3rem, 6vw, 4.5rem); }
+  .group + .group { margin-top: 2.5rem; }
+  .group h2 { font-size: clamp(1.7rem, 3.2vw, 2.3rem); margin-bottom: .9rem; }
+  .rows { list-style: none; margin: 0; padding: 0; background: #fff; border: 1px solid var(--line); border-radius: 20px; }
+  .row { position: relative; scroll-margin-top: 110px; }
+  .row + .row { border-top: 1px solid var(--line); }
+  .row summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: .9rem; min-height: 60px; padding: .7rem 8rem .7rem 1.2rem; border-radius: 20px; }
+  .row summary::-webkit-details-marker { display: none; }
+  .row summary::before { content: '+'; flex: none; width: 1rem; text-align: center; color: var(--violet); font-weight: 700; font-size: 1.2rem; }
+  .row details[open] > summary::before { content: '–'; }
+  .row summary:hover h3 { color: var(--violet); }
+  .row h3 { font-size: 1.35rem; }
+  .count { margin-left: auto; color: var(--muted); font-size: .92rem; white-space: nowrap; }
+  .sample { position: absolute; top: 12px; right: 1rem; font-family: var(--caps); font-weight: 600; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; color: var(--plum); background: var(--mist); border-radius: 999px; padding: .65rem 1rem .5rem; line-height: 1; }
+  .sample:hover { background: var(--plum); color: #fff; }
+  .row-body { padding: .3rem 1.2rem 1.6rem; }
+  .row-body p { color: var(--muted); max-width: 44rem; }
+  @media (max-width: 640px) { .count { display: none; } .row summary { padding-right: 7.2rem; } .row h3 { font-size: 1.25rem; } }
 </style>
+
+<script>
+  // A link to one pack (/courses/packs#retail) opens that pack.
+  const openFromHash = () => {
+    const row = location.hash && document.getElementById(location.hash.slice(1));
+    const d = row && row.querySelector<HTMLDetailsElement>(':scope > details');
+    if (d) { d.open = true; row.scrollIntoView(); }
+  };
+  openFromHash();
+  addEventListener('hashchange', openFromHash);
+</script>

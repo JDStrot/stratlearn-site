@@ -9,28 +9,21 @@ import { SITE } from '../site';
 const offers = [
   {
     icon: '/pilates-daddy/icon-ball.png',
-    title: 'Team Pilates events',
-    body: 'A high-energy group class for your office, offsite or team event. Mat-based, every level welcome, and set to a soundtrack people talk about after.',
+    title: 'Team events',
+    price: '$150', unit: 'per event',
+    body: 'A high-energy group class for your office, offsite or party. Choose mat Pilates or a Sculpt and strength class. For a full wellness day, pair it with a STRATLEARN workshop and ask for a quote.',
   },
   {
     icon: '/pilates-daddy/icon-circle.png',
-    title: 'Wellness days',
-    body: 'Pair Pilates with a STRATLEARN workshop for a day that works the mind and the core. Great for kickoffs and team resets.',
+    title: 'Private groups',
+    price: '$150', unit: 'per event',
+    body: 'A class for you, your friends or a small team, in Pilates or Sculpt, built around your goals.',
   },
   {
     icon: '/pilates-daddy/icon-dumbbells.png',
-    title: 'Private & small group',
-    body: 'Personal sessions for individuals, friends or small teams, built around your goals, from core strength to full-body conditioning.',
-  },
-  {
-    icon: '/pilates-daddy/icon-ball.png',
     title: 'Online classes',
-    body: 'Live virtual Pilates and Sculpt classes for remote teams and private groups, taught over Zoom. All you need is a mat and a little floor space.',
-  },
-  {
-    icon: '/pilates-daddy/icon-dumbbells.png',
-    title: 'Sculpt and strength classes',
-    body: 'Functional strength and HIIT-style fitness classes for teams, events and small groups.',
+    price: '$75', unit: 'per session',
+    body: 'Live Pilates and Sculpt over Zoom for up to 10 people. All you need is a mat and a little floor space.',
   },
 ];
 
@@ -70,6 +63,7 @@ const topics = ['Pilates event', 'Wellness day', 'Private or small group session
               <img src={o.icon} alt="" width="500" height="500" loading="lazy" />
               <div>
                 <h3>{o.title}</h3>
+                <div class="offer-price"><strong>{o.price}</strong> {o.unit}</div>
                 <p>{o.body}</p>
               </div>
             </article>
@@ -86,12 +80,8 @@ const topics = ['Pilates event', 'Wellness day', 'Private or small group session
         <div>
           <span class="eyebrow">See it in action</span>
           <h2>Modern movement, <em>maximum</em> fun.</h2>
-          <p class="media-copy">From rooftops to studios, every class is built to move you, challenge you and leave you smiling. Follow along for class drops, events and behind-the-scenes.</p>
+          <p class="media-copy">From rooftops to studios, every class is built to move you, challenge you and leave you smiling. Follow <a href={SITE.pilatesInstagram} target="_blank" rel="noopener">@yourpilatesdaddy</a> for class drops and events.</p>
           <img class="rooftop" src="/pilates-daddy/rooftop-class.jpg" alt="Jesse leading a rooftop Pilates class in downtown San Diego" width="1200" height="1500" loading="lazy" />
-          <a href={SITE.pilatesInstagram} class="btn btn-primary ig" target="_blank" rel="noopener">
-            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-            Follow @yourpilatesdaddy
-          </a>
         </div>
       </div>
     </section>
@@ -108,11 +98,9 @@ const topics = ['Pilates event', 'Wellness day', 'Private or small group session
             built to be fun, clear and something you'll remember.
           </p>
           <ul class="ticks">
-            <li>Pilates and Sculpt classes, taught in San Diego</li>
             <li>Every level welcome, with modifications for most exercises</li>
             <li>Custom mixes that keep the room moving</li>
             <li>Mat-based, so we can set up almost anywhere</li>
-            <li>Pairs with STRATLEARN workshops for a full team day</li>
           </ul>
         </div>
       </div>
@@ -166,27 +154,10 @@ const topics = ['Pilates event', 'Wellness day', 'Private or small group session
         <div>
           <span class="eyebrow light">Book Pilates Daddy</span>
           <h2>Bring the energy to your next event.</h2>
-          <div class="price">
-            <strong class="price-label">In person</strong>
-            <div class="price-amount">$150 <span>per event</span></div>
-            <ul>
-              <li>Includes instructor, class and music</li>
-              <li>I travel anywhere in San Diego</li>
-              <li>Bring your own mats and props</li>
-            </ul>
-            <div class="price-extra">
-              <strong>Extra, priced on request</strong>
-              <span>Mats, props or studio space. Tick what you need in the form and I'll send a quote.</span>
-            </div>
-          </div>
-          <div class="price">
-            <strong class="price-label">Online</strong>
-            <div class="price-amount">$75 <span>per session</span></div>
-            <ul>
-              <li>Up to 10 participants</li>
-              <li>Live over Zoom</li>
-            </ul>
-          </div>
+          <ul class="includes">
+            <li>In person, anywhere in San Diego: instructor, class and music included</li>
+            <li>Bring your own mats and props, or tick what you need and I'll send a quote</li>
+          </ul>
           <p>Share your date, group size and location, and I'll reply within one business day.</p>
           <p>Prefer email? <a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
         </div>
@@ -214,9 +185,9 @@ const topics = ['Pilates event', 'Wellness day', 'Private or small group session
   @keyframes twinkle { 50% { opacity: 1; transform: scale(1.2) rotate(15deg); } }
   @media (prefers-reduced-motion: reduce) { .sparkle { animation: none; } }
 
-  .section { padding: clamp(4rem, 9vw, 7rem) 0; }
+  .section { padding: clamp(3rem, 7vw, 5.5rem) 0; }
   .section.soft { background: var(--mist); }
-  .section-title { max-width: 40rem; margin-bottom: 3rem; }
+  .section-title { max-width: 40rem; margin-bottom: 2rem; }
 
   .offers { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.25rem; }
   .offers > .offer { flex: 0 1 calc((100% - 2.5rem) / 3); }
@@ -224,6 +195,8 @@ const topics = ['Pilates event', 'Wellness day', 'Private or small group session
   .offer:hover { transform: translateY(-3px); border-color: var(--lilac); }
   .offer img { width: 64px; height: 64px; object-fit: contain; }
   .offer h3 { font-size: 1.4rem; margin: .2rem 0 .4rem; }
+  .offer-price { color: var(--muted); font-size: .95rem; margin-bottom: .5rem; }
+  .offer-price strong { font-family: var(--serif); font-weight: 400; font-size: 2rem; line-height: 1; color: var(--plum); }
   .offer p { color: var(--muted); margin: 0; font-size: .97rem; }
 
   .why { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 4rem; align-items: center; }
@@ -239,23 +212,15 @@ const topics = ['Pilates event', 'Wellness day', 'Private or small group session
   .media h2 em { font-style: italic; color: var(--violet); }
   .media-copy { color: var(--muted); font-size: 1.15rem; margin: 1.2rem 0 1.6rem; max-width: 34rem; }
   .rooftop { width: 100%; max-width: 520px; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 8%; border-radius: 18px; margin-bottom: 1.8rem; }
-  .ig { gap: .6rem; }
   .ring { width: 100%; border-radius: 22px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 48% 50%; box-shadow: 0 30px 60px -30px rgba(64,2,101,.45); }
   .ticks { margin-top: 1.6rem; }
   .contact { background: linear-gradient(135deg, var(--plum), #2a0143 70%); color: #efe7ff; }
   .contact h2 { color: #fff; margin-bottom: 1.2rem; }
   .contact a:not(.btn) { color: var(--lilac); }
+  .includes { list-style: none; padding: 0; margin: 0 0 1.4rem; display: grid; gap: .7rem; }
+  .includes li { padding-left: 1.7rem; position: relative; }
+  .includes li::before { content: '✦'; position: absolute; left: 0; color: var(--lilac); }
   .eyebrow.light { color: var(--lilac); }
-  .price { background: var(--mist); color: var(--ink); box-shadow: 0 30px 60px -35px rgba(0,0,0,.55); border-radius: 18px; padding: 1.6rem 1.8rem; margin: .4rem 0 1.6rem; }
-  .price-label { display: block; font-family: var(--caps); font-weight: 600; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--violet); margin-bottom: .5rem; }
-  .price-amount { font-family: var(--serif); font-size: 3.4rem; line-height: 1; color: var(--plum); }
-  .price-amount span { font-family: var(--caps); font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; color: var(--violet); margin-left: .4rem; }
-  .price ul { list-style: none; padding: 0; margin: 1.1rem 0 0; display: grid; gap: .5rem; }
-  .price li { padding-left: 1.6rem; position: relative; }
-  .price-extra { margin-top: 1.2rem; padding-top: 1.1rem; border-top: 1px dashed var(--lilac); display: grid; gap: .3rem; }
-  .price-extra strong { font-family: var(--caps); font-weight: 600; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--violet); }
-  .price-extra span { color: var(--muted); }
-  .price li::before { content: '✦'; position: absolute; left: 0; color: var(--violet); }
   .download-grid { display: grid; grid-template-columns: minmax(0, 400px) 1fr; gap: 4rem; align-items: center; justify-content: center; }
   .download-preview { display: block; border-radius: 14px; overflow: hidden; box-shadow: 0 40px 80px -40px rgba(64,2,101,.55); transform: rotate(-2deg); transition: transform .2s; background: #fff; }
   .download-preview:hover { transform: rotate(0) translateY(-4px); }
@@ -278,8 +243,6 @@ const topics = ['Pilates event', 'Wellness day', 'Private or small group session
   .mvv-card.light p { color: var(--plum); }
   .mvv-card.light p em { color: var(--violet); }
   .mvv-card p b { font-family: var(--sans); font-weight: 500; font-size: .86em; letter-spacing: -.01em; }
-  @media (max-width: 720px) {
-  }
   @media (max-width: 960px) {
     .offers, .mvv { grid-template-columns: 1fr; gap: .9rem; }
     .offers > .offer { flex-basis: 100%; }
