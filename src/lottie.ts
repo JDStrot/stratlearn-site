@@ -1,4 +1,4 @@
-// Lottie Courses content, from Jesse's website-copy.md (sections 2 to 4).
+// Lottie's Lake content, from Jesse's website-copy.md (sections 2 to 4).
 // Updated to Jesse's Dec 1, 2026 brief: the platform is live at learn.stratlearn.co.
 // Say "built around the training topics OSHA and many states require".
 // Don't add "OSHA certified", "compliant" or "meets legal requirements".
@@ -6,7 +6,7 @@
 
 const IMG = '/lottie/';
 
-// Links used across the Lottie Courses pages.
+// Links used across the Lottie's Lake pages.
 export const LINKS = {
   login: 'https://learn.stratlearn.co',
   help: 'https://learn.stratlearn.co/help',
@@ -21,7 +21,7 @@ export const mainCta = { label: 'Try a free course from your industry', href: LI
 export const secondCta = { label: 'Book a call', href: LINKS.call, external: true };
 
 export const lottieIntro = {
-  eyebrow: 'Lottie\'s Lake by STRATLEARN',
+  eyebrow: 'Lottie\'s Lake · Frontline training courses',
   headline: 'Training your crew will actually finish.',
   subhead:
     'Short, game-style courses in English and Spanish, built for frontline teams on their phones. Five to eight minutes, real situations, and a pearl at the end.',

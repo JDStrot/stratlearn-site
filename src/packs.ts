@@ -1,4 +1,4 @@
-// Lottie Courses packs and learning paths, as live on learn.stratlearn.co (Dec 1, 2026: 309 courses, 31 packs).
+// Lottie's Lake packs and learning paths, as live on learn.stratlearn.co (Dec 1, 2026: 309 courses, 31 packs).
 // The lists come from src/data/course-packs-full-list.md (exported by the LMS project).
 // To update: replace that .md, put any new sample files in public/samples/, run `npm run packs`,
 // then place any new pack in a group below (new packs land in "More industries" by default).
