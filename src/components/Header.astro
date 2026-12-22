@@ -3,11 +3,10 @@ import { livePosts } from '../data/insights';
 interface Props { cta?: string }
 const { cta = '#contact' } = Astro.props;
 const links = [
-  { href: '/#services', label: 'Services' },
   { href: '/courses', label: 'Courses' },
   // Insights shows once at least one post is live.
   ...(livePosts.length ? [{ href: '/insights', label: 'Insights' }] : []),
-  { href: '/#about', label: 'About' },
+  { href: '/about', label: 'About' },
 ];
 ---
 <a class="skip" href="#main">Skip to content</a>
