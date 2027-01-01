@@ -17,14 +17,14 @@ export const LINKS = {
 
 // The main next step on /courses, the packs and gym pages, and the homepage Lottie section.
 // Dec 1, 2026 (full library): the free sample courses are the main offer. No pilot or free trial.
-export const mainCta = { label: 'Try a free course from your industry', href: LINKS.packs, external: false };
+export const mainCta = { label: 'Try a free course', href: LINKS.packs, external: false };
 export const secondCta = { label: 'Book a call', href: LINKS.call, external: true };
 
 export const lottieIntro = {
   eyebrow: 'Lottie\'s Lake · Frontline training courses',
   headline: 'Training your crew will actually finish.',
   subhead:
-    'Short, game-style courses in English and Spanish, built for frontline teams on their phones. Five to eight minutes, real situations, and a pearl at the end.',
+    'Short, game-style courses in English and Spanish, built for frontline teams on their phones. Five to eight minutes, real situations, and a pearl at the end. Try one free from your industry, no sign-up needed.',
   image: { src: IMG + 'phone-1-title-screen.jpg', alt: 'Phone showing the start screen of the course Find Your Leadership Style' },
 };
 
